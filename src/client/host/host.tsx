@@ -188,7 +188,21 @@ function JoinPanel({ state }: { state: HostState }) {
   );
 }
 
-function AnswerGrid({ state }: { state: ScreenState }) {
+/**
+ * The four answers.
+ *
+ * `chosen` is the followed table's own pick, and it is only ever set on a
+ * watch screen. The big screen passes nothing, because it belongs to the room
+ * and not to a table: with `chosen` undefined every branch below collapses to
+ * what it did before.
+ *
+ * On a watch screen it is the point of the whole page. The pill above already
+ * said "B is in", but a teammate reading four options off a phone should not
+ * have to map a letter back onto a row -- their own handset tints the row, and
+ * two screens at one table disagreeing about something that simple is the kind
+ * of thing that gets read as the app being broken.
+ */
+function AnswerGrid({ state, chosen }: { state: ScreenState; chosen?: number }) {
   const q = state.question;
   const reveal = state.reveal;
   if (!q?.choices) return null;
@@ -196,10 +210,15 @@ function AnswerGrid({ state }: { state: ScreenState }) {
     <div class="answers">
       {q.choices.map((choice, i) => {
         const correct = reveal?.answerIndex === i;
+        // Their pick, once it is wrong and the room knows. Same order the
+        // handset uses: correct wins over wrong where a team got it right.
+        const chosenWrong = !!reveal && chosen === i && !correct;
         return (
           <div
             key={i}
-            class={`answer${correct ? ' is-correct' : ''}${reveal && !correct ? ' is-muted' : ''}`}
+            class={`answer${correct ? ' is-correct' : ''}${chosenWrong ? ' is-wrong' : ''}${
+              chosen === i ? ' is-chosen' : ''
+            }${reveal && !correct && chosen !== i ? ' is-muted' : ''}`}
             data-slot={i}
           >
             <Badge slot={i} />
@@ -715,7 +734,7 @@ function App() {
               style={{ maxHeight: '38vh', maxWidth: '90%', margin: '0 auto', borderRadius: '16px', display: 'block' }}
             />
           )}
-          <AnswerGrid state={state} />
+          <AnswerGrid state={state} chosen={followed?.choiceIndex} />
           {state.phase === 'question' && <AnsweredStrip state={state} />}
           {state.phase === 'locked' && (
             <div class="stack" style={{ gap: '14px' }}>

@@ -228,7 +228,13 @@ input:focus { border-color: var(--brass); outline: none; }
 .answer[data-slot="2"] { --slot: var(--c); }
 .answer[data-slot="3"] { --slot: var(--d); }
 
-.answer[aria-pressed="true"] {
+/* The team's own pick, tinted in that slot's own colour.
+   `aria-pressed` on the handset, where these are real buttons the table taps;
+   a class on the watch screen, where they are divs nobody can press and the
+   ARIA state would be a lie about something not interactive. The same tint
+   either way, because two screens at one table are looking at one answer. */
+.answer[aria-pressed="true"],
+.answer.is-chosen {
   background: color-mix(in srgb, var(--slot) 20%, var(--surface));
   border-color: var(--slot);
 }
