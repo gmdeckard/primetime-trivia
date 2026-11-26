@@ -407,6 +407,57 @@ internet-hosted setup, but it is worth saying plainly: if the rec center's uplin
 is down there is no game, and the fallback is the local-network setup in
 [HOSTING.md](HOSTING.md) with a travel router in the bag.
 
+## The Azure box, and why it is sized the way it is
+
+`trivia.gmdeckard.com` runs on `trivia-rm` in resource group `trivia-rg`:
+Ubuntu 24.04, **Standard_D2as_v5** (2 vCPU, 8 GiB), one Standard static public
+IP, auto-shutdown on a nightly schedule, started by hand before a night with
+`az vm start -g trivia-rg -n trivia-rm`.
+
+Four of those choices are not obvious, and each one was arrived at the hard way.
+
+**Not a burstable B-series, even though the game would fit in one.** The server
+is 121 MB at a hundred players, so a 1 GiB burstable box is ample on paper. Two
+things kill it. A B-series runs at a low baseline CPU and spends banked credits
+to go faster, and **deallocating the VM wipes the bank**: a box that is off
+between nights starts every night with only the small per-core starting grant
+and then throttles, during exactly the hours it is being used. The second is
+that the box has to be sized for the tooling and not the workload. A VS Code
+Remote-SSH session puts a Node server and every enabled extension on the far
+end, and that alone uses more than a gigabyte, so 1 GiB swap-thrashes before
+the game has done anything. 8 GiB and a non-burstable size make both problems
+go away for a few cents an hour.
+
+**The public IP is mandatory, not a convenience.** Azure retired default
+outbound access, so a new VM in a new VNet has no route to the internet at all
+without an explicit egress path. `cloudflared` has to dial out or nothing works,
+and the alternatives are a NAT Gateway or a load balancer at many times the
+price. The IP bills whether the VM is running or deallocated, which means
+switching the box off saves the compute and nothing else.
+
+**`PORT` has to be passed at install time**, because the port decides what the
+generated systemd unit asks for:
+
+```bash
+sudo PORT=8080 ./scripts/install-service.sh
+```
+
+Install with the default and the unit holds `CAP_NET_BIND_SERVICE` for a
+privileged port no tunnelled box ever needs. Editing the env file afterwards
+changes the port but leaves the capability behind.
+
+**The `.deb` is `amd64` here**, not the `arm64` in the tunnel section above,
+which was written for the Jetson.
+
+One trap for the second deploy rather than the first: `install-service.sh`
+updates itself with `git fetch` and `git reset --hard` run **as the app user**,
+and both lines end in `|| true`. If the repo needs credentials and they belong
+to root rather than to that user, the fetch fails, the failure is swallowed, and
+the script rebuilds the old code behind a cheerful success banner. Authenticate
+as the app user, run `gh auth setup-git` so plain `git` can see the credential
+too, and check the short HEAD the script prints at step 2/5 against what you
+pushed. That printed hash is the only honest proof of which code is running.
+
 ## Day to day
 
 ```bash

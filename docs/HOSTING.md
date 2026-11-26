@@ -20,28 +20,37 @@ what you do on the night.
 
 ### The way it runs now: the server is on the internet
 
-The game answers at **`trivia.gmdeckard.com`**, and at
-**`trivia2.gmdeckard.com`** as the second way in. Both are reached from the
-internet through a Cloudflare Tunnel. The laptop in the room is only a browser
-pointed at one of them, and the phones reach it over the clubhouse wifi. **This
-needs working internet in the room**, and nothing else: no router to carry in,
-no address to read out.
+The game answers at two addresses, each one a box, both reached from the
+internet through a Cloudflare Tunnel:
 
-There are two boxes behind those two names, and either can run a night:
+- **`https://trivia.gmdeckard.com`** is an Ubuntu VM in Azure (`trivia-rm` in
+  resource group `trivia-rg`). Switched off between nights.
+- **`https://trivia2.gmdeckard.com`** is the Jetson Orin Nano at home. Also off
+  between nights, and switched on by hand.
 
-- **`trivia.gmdeckard.com`** is a small Ubuntu VM in Azure, sized for this game
-  and nothing else. It is switched off between nights, which is why it costs
-  cents a month rather than dollars.
-- **`trivia2.gmdeckard.com`** is the Jetson Orin Nano at home. No bill at all,
-  and it is the answer when the VM will not start or the Azure bill is not worth
-  it for one night.
+The laptop in the room is only a browser pointed at one of them, and the phones
+reach it over the clubhouse wifi. **This needs working internet in the room**,
+and nothing else: no router to carry in, no address to read out.
+
+### They are two boxes, not a pair
+
+Worth being blunt about, because the word "fallback" oversells it. Each box
+keeps its own teams, scores and question rotation in its own `data/` folder.
+They do not share anything and neither knows the other exists. So:
+
+- **One box runs the night, and you pick which one before it starts.**
+- **Swapping boxes is starting the night over**, not failing over. Every phone
+  in the room rejoins at a different address and the scores are gone. That is a
+  decision you make at six o'clock when a box will not come up, not at half
+  past eight when it falls over.
+
+What you never have to do is remember which box is behind which name. Each box
+knows only its own, so the QR code on the big screen always matches the screen
+it is printed on. Open a box's address and everything on it agrees.
 
 **Neither box is on all week, so one thing does have to be started.** That is
 the one real cost of this arrangement and it is covered under *Every night*
-below. Whichever box you start, the address you open is the one to use: the big
-screen works out its own name, so the QR code the room scans always matches the
-screen it is printed on. You never have to remember which box is behind which
-name.
+below.
 
 **The box stays home.** It is tempting to carry the Jetson to the venue since it
 is small, but there is no reason to: the phones reach it through the tunnel
@@ -84,17 +93,24 @@ game does not care.
 
 ### On the hosted box
 
-**Start the box, an hour before and not at seven o'clock.** Both boxes are off
-between nights, so this is the step that the night actually depends on.
+**Pick a box and start it, an hour before and not at seven o'clock.** Both
+boxes are off between nights, so this is the step the night actually depends on,
+and the choice is made now because changing it later means starting over.
 
-For the Azure VM: start it from the Azure portal, or
-`az vm start -g <group> -n <vm>`, and give it two or three minutes. For the
-Jetson: switch it on and give it a minute. Either way the service starts itself
-on boot, so there is no command to type on the box.
+For the Jetson: switch it on and give it a minute. For the Azure VM: start it
+from the Azure portal, or
 
-Then open the big screen address — `https://trivia.gmdeckard.com` for the VM,
-`https://trivia2.gmdeckard.com` for the Jetson — and check it loads and shows a
-room code. That check is the whole point of doing this early.
+```bash
+az vm start -g trivia-rg -n trivia-rm
+```
+
+and give it two or three minutes. Either way both services start themselves on
+boot, so there is no command to type on the box once it is up.
+
+Then open that box's big screen address — `https://trivia2.gmdeckard.com` for
+the Jetson, `https://trivia.gmdeckard.com` for the VM — and check it loads and
+shows a room code. That check is the whole point of doing this early: it is
+cheap to switch boxes now and expensive later.
 
 **A page that says `Error 530` means no box is running behind that name.** It
 comes from Cloudflare, not from the game, and between nights it is the expected
@@ -417,11 +433,15 @@ working internet, or the box is down. Check your own phone on the same wifi
 first: if that loads the join page, it is their device, and the fix is usually
 to turn wifi off and on.
 
-If no phone can load it, try the other name — `trivia2.gmdeckard.com` if you
-were on `trivia`, or the other way round — and start that box if it is off. That
-is what the second name is for. A night already in progress does not survive the
-move: the other box has its own teams and scores, so this is a restart, not a
-failover. Tell the room, and see [DEPLOYMENT.md](DEPLOYMENT.md).
+If no phone can load it, the box is down and **the night does not survive
+moving to the other one**. The other box has its own teams and scores, so going
+there means a fresh night at a different address: tell the room, get the new
+address on the big screen, and have everyone rejoin. Scores from the game so far
+are gone unless you wrote them down.
+
+That is worth knowing in advance rather than discovering it at half past eight,
+and it is why the box gets started and checked an hour early. See
+[DEPLOYMENT.md](DEPLOYMENT.md).
 
 **Players get "can't reach this page", on a laptop.** They are on a different
 wifi network, or the network has client isolation on. Check the first; if the
