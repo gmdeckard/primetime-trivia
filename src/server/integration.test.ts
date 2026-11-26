@@ -27,7 +27,7 @@ class Client {
   private waiters: Array<{ match: (s: never) => boolean; resolve: (s: never) => void }> = [];
   closed: Promise<number>;
   identity?: { playerId: string; token: string };
-  teamQr?: { url: string; qrSvg: string };
+  teamQr?: { teamId: string; url: string; qrSvg: string };
   /** Server-side refusals. A gate that is never seen to refuse is not a gate. */
   errors: string[] = [];
 
@@ -37,7 +37,7 @@ class Client {
     this.socket.on('message', (raw) => {
       const msg = JSON.parse(String(raw)) as ServerMessage;
       if (msg.t === 'identity') this.identity = { playerId: msg.playerId, token: msg.token };
-      if (msg.t === 'team_qr') this.teamQr = { url: msg.url, qrSvg: msg.qrSvg };
+      if (msg.t === 'team_qr') this.teamQr = { teamId: msg.teamId, url: msg.url, qrSvg: msg.qrSvg };
       if (msg.t === 'error') this.errors.push(msg.message);
       if (msg.t !== 'state') return;
       this.states.push(msg.state);
@@ -100,11 +100,21 @@ class Client {
     return this.states.length;
   }
 
-  /** Resolve on the `team_qr` answer, past or future. */
-  async nextTeamQr(timeoutMs = 4000): Promise<{ url: string; qrSvg: string }> {
+  /**
+   * Resolve on the `team_qr` answer, past or future.
+   *
+   * `match` is there for the second one. A device that takes a new seat is
+   * minted a new code, and without a predicate this returns the one already
+   * cached -- so an assertion about the new code would pass against the very
+   * code the test is trying to prove superseded.
+   */
+  async nextTeamQr(
+    match: (qr: { teamId: string; url: string; qrSvg: string }) => boolean = () => true,
+    timeoutMs = 4000,
+  ): Promise<{ teamId: string; url: string; qrSvg: string }> {
     const deadline = Date.now() + timeoutMs;
     for (;;) {
-      if (this.teamQr) return this.teamQr;
+      if (this.teamQr && match(this.teamQr)) return this.teamQr;
       if (Date.now() > deadline) throw new Error('timed out waiting for the team QR');
       await new Promise((r) => setTimeout(r, 25));
     }
@@ -664,6 +674,96 @@ test('a teammate can scan a team code and follow that table', async () => {
   teammate.close();
   stranger.close();
   guesser.close();
+  phone.close();
+  mc.close();
+});
+
+/*
+ * Value: protects=the team QR surviving a reset -- that a device which takes a
+ *   new seat after `Reset everything` is minted a new watch code, and that the
+ *   reply naming its team is what lets the screen tell the two apart;
+ *   fails_when=`teamId` is dropped from the team_qr reply, or watchCodeFor
+ *   stops following the player's current seat. Both leave the server answering
+ *   correctly-shaped nonsense: the phone keeps rendering the QR from before
+ *   the reset, and every teammate who scans it is told the game has finished
+ *   while the table's own screen looks fine. That is the bug this came from,
+ *   and it is invisible from the main screen -- the room reports it as "the
+ *   view-only screen is broken";
+ *   why_new=the existing team-code test resets the night as its last act, to
+ *   watch a follower get dropped. Nothing takes a seat on the other side of a
+ *   reset, which is where the stale code comes from;
+ *   seam=none, a real websocket against the built server;
+ *   no_claim=says nothing about what the player screen renders. The render
+ *   guard in player.tsx is the actual fix for the reported bug and there is no
+ *   player-render test in this suite to hold it; this pins the contract the
+ *   guard reads.
+ */
+test('a seat taken after a reset is minted a new team QR', async () => {
+  const token = ((await (
+    await fetch(`${BASE}/api/control/login`, {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({ password: PASSWORD }),
+    })
+  ).json()) as { token: string }).token;
+
+  const mc = new Client();
+  await mc.open();
+  mc.send({ t: 'hello', role: 'control', token });
+  const firstRoom = (await mc.next<{ role: string; roomCode: string }>((s) => s.role === 'control', 'control state')).roomCode;
+
+  const phone = new Client();
+  await phone.open();
+  phone.send({ t: 'hello', role: 'player' });
+  await phone.next<PlayerState>((s) => !!s.me?.playerId, 'phone identity');
+  phone.send({ t: 'join', roomCode: firstRoom, name: 'Before The Reset', kind: 'team' });
+  await phone.next<PlayerState>((s) => !!s.me.teamId, 'seated');
+  phone.send({ t: 'team_qr' });
+  const first = await phone.nextTeamQr();
+  const firstCode = new URL(first.url).searchParams.get('team');
+  assert.ok(firstCode, 'the first seat has a code');
+  assert.ok(first.teamId, 'and the reply says which team it is for');
+
+  // The MC clears the night between sittings. Everything the old code named
+  // is gone, including the team it belonged to.
+  mc.send({ t: 'reset_night' });
+  const secondRoom = (await mc.next<{ role: string; roomCode: string }>(
+    (s) => s.role === 'control' && !!s.roomCode && s.roomCode !== firstRoom,
+    'a new room code',
+  )).roomCode;
+
+  // The same handset, on the same socket, never reloaded. This is what the
+  // room actually does: the screen says the code is wrong, somebody reads the
+  // new one off the big screen and types it in, and the main screen is working
+  // again -- which is exactly why the stale QR beside it goes unnoticed.
+  await phone.next<PlayerState>((s) => !s.me.teamId, 'the seat went with the night');
+  phone.send({ t: 'join', roomCode: secondRoom, name: 'After The Reset', kind: 'team' });
+  await phone.next<PlayerState>((s) => s.me.teamName === 'After The Reset' && !!s.me.teamId, 'seated again');
+  phone.send({ t: 'team_qr' });
+  const second = await phone.nextTeamQr((qr) => qr.teamId !== first.teamId);
+  const secondCode = new URL(second.url).searchParams.get('team');
+
+  assert.notEqual(second.teamId, first.teamId, 'a new seat is a new team');
+  assert.notEqual(secondCode, firstCode, 'and a new team is a new code');
+
+  // The two halves of the point. The code from before the reset opens nothing,
+  // which is why a screen still showing it is broken for every teammate; the
+  // one minted after it opens the table.
+  const stale = new Client();
+  await stale.open();
+  stale.send({ t: 'hello', role: 'watch', teamCode: firstCode! });
+  await stale.nextError('finished');
+  assert.equal(stale.stateCount, 0, 'the code from the old night is sent nothing');
+
+  const fresh = new Client();
+  await fresh.open();
+  fresh.send({ t: 'hello', role: 'watch', teamCode: secondCode! });
+  const following = await fresh.next<WatchState>((s) => s.role === 'watch' && !!s.team, 'the new table');
+  assert.equal(following.team?.name, 'After The Reset', 'the new code follows the new seat');
+  assert.deepEqual(fresh.errors, [], 'and is not asked for anything else');
+
+  fresh.close();
+  stale.close();
   phone.close();
   mc.close();
 });

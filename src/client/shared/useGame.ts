@@ -28,8 +28,13 @@ export function useGame<S extends GameState>(
    * Kept here rather than in the snapshot because it never changes while a
    * team holds its seat, and the SVG is a kilobyte and a half that would
    * otherwise be re-sent to every phone on every flush of every question.
+   *
+   * The seat is the lifetime, and it can end without this device asking: a
+   * reset builds new teams with new codes. So the message names the team it
+   * was minted for and the screen checks it against the seat it currently
+   * holds, rather than trusting that whatever arrived first is still good.
    */
-  const [teamQr, setTeamQr] = useState<{ url: string; qrSvg: string } | null>(null);
+  const [teamQr, setTeamQr] = useState<{ teamId: string; url: string; qrSvg: string } | null>(null);
   const socketRef = useRef<WebSocket | null>(null);
   const retryRef = useRef(0);
   const closedRef = useRef(false);
@@ -89,7 +94,7 @@ export function useGame<S extends GameState>(
           localStorage.setItem('primetime.playerId', msg.playerId);
           localStorage.setItem('primetime.token', msg.token);
         } else if (msg.t === 'team_qr') {
-          setTeamQr({ url: msg.url, qrSvg: msg.qrSvg });
+          setTeamQr({ teamId: msg.teamId, url: msg.url, qrSvg: msg.qrSvg });
         } else if (msg.t === 'error' || msg.t === 'toast') {
           setToast(msg.message);
         }

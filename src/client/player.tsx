@@ -39,12 +39,28 @@ function Lobby({
   // what it can see is which of the two buttons they pressed.
   const wantsTeamQr = !!state.me.teamId && state.me.kind === 'team';
 
-  // Asked for once, the moment this device has a seat. The server answers on
-  // the socket rather than in every snapshot, because the SVG never changes
-  // while the team holds its seat and would otherwise be re-sent all night.
+  // Whether the code in hand belongs to the seat in hand.
+  //
+  // It is not enough to have been sent one. A watch code dies with its team,
+  // and this device can lose its team without asking for anything: `Reset
+  // everything` builds a whole new night, so the table types the new room
+  // code, takes a new seat under a new team and a new code -- while the phone
+  // is still showing the SVG from before the reset. The teammate who scans
+  // that one is told the game has finished, which is true of the code and
+  // reads as a fault in the app. Asked the other way around, this also covers
+  // `Change my name`, which drops the seat and comes back to a new one.
+  const qrIsMine = !!teamQr && teamQr.teamId === state.me.teamId;
+
+  // Asked for once per seat. The server answers on the socket rather than in
+  // every snapshot, because the SVG never changes while the team holds its
+  // seat and would otherwise be re-sent all night.
+  //
+  // Keyed on the team id and not on `qrIsMine`: one request per seat, so a
+  // reply that is somehow still wrong cannot turn this into a loop. The socket
+  // delivers in order, so the last reply is the one for the newest request.
   useEffect(() => {
-    if (wantsTeamQr && !teamQr) send({ t: 'team_qr' });
-  }, [wantsTeamQr, teamQr]);
+    if (wantsTeamQr && !qrIsMine) send({ t: 'team_qr' });
+  }, [wantsTeamQr, state.me.teamId]);
 
   // Already in — show who they are and let them wait.
   if (state.me.teamId) {
@@ -67,7 +83,7 @@ function Lobby({
             here.
             Shown in the lobby, where a table is setting up and phones are
             already out. */}
-        {wantsTeamQr && teamQr && (
+        {wantsTeamQr && teamQr && qrIsMine && (
           <div class="card stack center">
             <div class="eyebrow">For the rest of your table</div>
             <p class="muted">
@@ -320,8 +336,37 @@ function Reveal({ state }: { state: PlayerState }) {
 
   return (
     <>
+      {/* The answer, for the questions that have no grid to carry it. A wager
+          and a tiebreaker are typed on a keypad, so there are no choices to
+          tint green and this is the only place the table's own screen is told
+          what the answer actually was. */}
+      {state.question?.kind === 'number' && reveal.answerText && (
+        <div class="card center stack">
+          <div class="eyebrow">The answer</div>
+          <div style={{ fontFamily: 'var(--serif)', fontSize: '2.4rem', lineHeight: 1 }}>
+            {reveal.answerText}
+          </div>
+        </div>
+      )}
+      {/* The reveal line, which is the whole reason the question was worth
+          asking -- it is what the table talks about while the next one loads.
+          It is on the big screen too, but a table that spent the question
+          looking down at this phone is still looking down at it now, the
+          screen at the front is across the room, and the gap is a handful of
+          seconds. The same class the big screen uses: a serif block with a
+          brass rule, which reads on a 390px phone because every size in it is
+          a clamp with a rem floor.
+
+          Above the score and not below it, which is the difference between
+          shipping this and the room seeing it. Under the score card the fact
+          started around 850px down a 900px screen: present, and off the
+          bottom of every handset in the building. Nobody scrolls during a
+          ten-second gap. The grid above has already said whether the team was
+          right -- green tint, `Correct` pill -- so the number is the detail
+          and the fact is the point. */}
+      {reveal.funFact && <p class="fact">{reveal.funFact}</p>}
       {mine ? (
-        <div class={`card center stack ${mine.correct ? '' : ''}`}>
+        <div class="card center stack">
           <div class="eyebrow">{mine.correct ? 'Correct' : 'Not this time'}</div>
           <div style={{ fontFamily: 'var(--serif)', fontSize: '3rem', lineHeight: 1 }}>
             {mine.awarded > 0 ? `+${mine.awarded}` : mine.awarded}

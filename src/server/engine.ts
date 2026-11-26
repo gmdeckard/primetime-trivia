@@ -434,9 +434,14 @@ export class Engine {
     return !!teamId && !!this.state.teams[teamId];
   }
 
+  /** The team this device is seated with, if it is seated. */
+  teamIdFor(playerId: string | undefined): string | undefined {
+    return playerId ? this.state.players[playerId]?.teamId : undefined;
+  }
+
   /** The watch code for the team this device is seated with, if it is seated. */
   watchCodeFor(playerId: string | undefined): string | undefined {
-    const teamId = playerId ? this.state.players[playerId]?.teamId : undefined;
+    const teamId = this.teamIdFor(playerId);
     return teamId ? this.state.teams[teamId]?.watchCode : undefined;
   }
 

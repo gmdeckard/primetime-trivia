@@ -631,7 +631,16 @@ export type ClientMessage =
 export type ServerMessage =
   | { t: 'state'; state: GameState }
   | { t: 'identity'; playerId: string; token: string }
-  /** The answer to `team_qr`: where a teammate should point their camera. */
-  | { t: 'team_qr'; url: string; qrSvg: string }
+  /**
+   * The answer to `team_qr`: where a teammate should point their camera.
+   *
+   * Stamped with the team it belongs to, because a watch code dies with its
+   * team and the device holding the QR cannot see that happen. `resetNight()`
+   * builds new teams with new codes, so a phone still rendering the SVG it was
+   * handed before the reset is showing a code that now matches nothing, and
+   * the teammate who scans it is told the game has finished. The id is what
+   * lets the screen notice the code is no longer its own.
+   */
+  | { t: 'team_qr'; teamId: string; url: string; qrSvg: string }
   | { t: 'error'; message: string }
   | { t: 'toast'; message: string };

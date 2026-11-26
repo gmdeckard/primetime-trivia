@@ -384,14 +384,15 @@ wss.on('connection', (socket, req) => {
       // every question is megabytes spent saying nothing new.
       if (msg.t === 'team_qr') {
         if (client.role !== 'player') return;
+        const teamId = engine.teamIdFor(client.playerId);
         const code = engine.watchCodeFor(client.playerId);
-        if (!code) {
+        if (!teamId || !code) {
           send(socket, { t: 'error', message: 'Take a seat first — the code follows your team.' });
           return;
         }
         const url = `${joinInfo(client.host).url}/watch?team=${code}`;
         void QRCode.toString(url, { type: 'svg', margin: 4, errorCorrectionLevel: 'Q' }).then((qrSvg) => {
-          send(socket, { t: 'team_qr', url, qrSvg });
+          send(socket, { t: 'team_qr', teamId, url, qrSvg });
         });
         return;
       }
