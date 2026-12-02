@@ -1,0 +1,574 @@
+# Feb1
+#
+# Season set 4 of 7. Ten categories of six: one night at ten questions per
+# round. Weighted to 1975-1996, difficulty 12/30/18.
+#
+# Four Canadian subjects in four different categories, each reachable by an
+# American who was paying attention at the time.
+#
+# Everything here was written for this set; nothing is imported. Open Trivia
+# DB has no counterpart for military history, business, US places or the
+# natural world at the depth this needed, and its era-correct material in the
+# other categories was used up by the first three sets.
+pack:
+  id: feb1
+  name: Feb1
+  audience: 35-75
+  created: 2026-12-02
+  origin: generated
+  model: claude-opus-5 (Claude Code session)
+  reviewedBy: "UNREVIEWED - answers and facts checked by the authoring session only; no human review yet"
+  notes: >-
+    Season set 4 of 7. Era-shifted to 1975-1996. All 60 written here. See
+    docs/SEASON-SETS.md.
+
+questions:
+  # ---- Popular Music 1955-1995 ----
+  - id: feb1-001
+    category: music-popular
+    difficulty: 2
+    prompt: Which 1977 film soundtrack became one of the best-selling albums ever made?
+    answer: Saturday Night Fever
+    distractors: [Grease, Flashdance, Footloose]
+    fact: Around forty million copies. The studio had bought the rights to a magazine article that its author later admitted he had largely invented. Disco was declared dead within two years of it.
+    era: 1970s
+
+  - id: feb1-002
+    category: music-popular
+    difficulty: 3
+    prompt: Which band's 1979 album cover showed a bass guitar being smashed on stage?
+    answer: The Clash
+    distractors: [The Jam, The Damned, Buzzcocks]
+    fact: London Calling, and the photograph was taken at the Palladium in New York. The bass survives in a museum, in pieces. The sleeve design copied Elvis Presley's first album, pink lettering and all.
+    era: 1970s
+
+  - id: feb1-003
+    category: music-popular
+    difficulty: 3
+    prompt: Which 1986 album was recorded with South African musicians in defiance of a cultural boycott?
+    answer: Graceland
+    distractors: [So, Brothers in Arms, Hounds of Love]
+    fact: Paul Simon was condemned by the anti-apartheid movement and defended by the musicians he had hired. It sold sixteen million and introduced a generation of Americans to Ladysmith Black Mambazo.
+    era: 1980s
+
+  - id: feb1-004
+    category: music-popular
+    difficulty: 3
+    prompt: Which band's 1980 album 'Back in Black' followed the death of its singer?
+    answer: AC/DC
+    distractors: [Led Zeppelin, Deep Purple, Van Halen]
+    fact: 'Bon Scott died in February and the record was out in July with a new singer. The all-black sleeve was mourning. Led Zeppelin is the trap: its drummer died the same year and the band simply stopped.'
+    era: 1980s
+
+  - id: feb1-005
+    category: music-popular
+    difficulty: 4
+    prompt: Which 1983 album was The Police's last?
+    answer: Synchronicity
+    distractors: [Ghost in the Machine, Zenyatta Mondatta, Outlandos d'Amour]
+    fact: It knocked Thriller off number one and the band broke up at the peak of it, during the tour. All three distractors are theirs, in reverse order, from 1978 to 1981.
+    era: 1980s
+
+  - id: feb1-006
+    category: music-popular
+    difficulty: 4
+    prompt: Which duo had early-1980s hits with 'Private Eyes' and 'Maneater'?
+    answer: Hall & Oates
+    distractors: [Air Supply, Ashford & Simpson, England Dan & John Ford Coley]
+    fact: The most commercially successful duo in American chart history, with six number ones in five years, and almost no critical standing at the time. They had started out as a Philadelphia soul act.
+    era: 1980s
+
+  # ---- Classic Film & Television ----
+  - id: feb1-007
+    category: film-tv
+    difficulty: 2
+    prompt: Which 1984 comedy's theme song asked who you were going to call?
+    answer: Ghostbusters
+    distractors: [Gremlins, Beetlejuice, Men in Black]
+    fact: Written in two days and sued over for sounding like a Huey Lewis record, which was settled quietly. The firehouse is real and still in use in Manhattan.
+    era: 1980s
+
+  - id: feb1-008
+    category: film-tv
+    difficulty: 3
+    prompt: Which 1981 film introduced Indiana Jones?
+    answer: Raiders of the Lost Ark
+    distractors: [The Temple of Doom, The Last Crusade, Romancing the Stone]
+    fact: Spielberg and Lucas worked it out on a Hawaiian beach while waiting to hear how Star Wars had opened. Tom Selleck was cast and had to withdraw because Magnum P.I. would not release him.
+    era: 1980s
+
+  - id: feb1-009
+    category: film-tv
+    difficulty: 3
+    prompt: Which 1986 film about navy fighter pilots sent recruitment sharply up?
+    answer: Top Gun
+    distractors: [Iron Eagle, Firefox, The Right Stuff]
+    fact: The Navy set up recruiting tables in cinema lobbies and charged the producers a rental for each hour of flying. Applications to be aviators rose by a reported five hundred per cent.
+    era: 1980s
+
+  - id: feb1-010
+    category: film-tv
+    difficulty: 3
+    prompt: Which 1988 film trapped a New York policeman in a Los Angeles office tower?
+    answer: Die Hard
+    distractors: [Lethal Weapon, Commando, The Rookie]
+    fact: Bruce Willis was a television comedian and the fifth or sixth choice; the part had been offered to several older stars first. The building is Fox's own headquarters, which is why they could blow bits of it up.
+    era: 1980s
+
+  - id: feb1-011
+    category: film-tv
+    difficulty: 4
+    prompt: Which 1979 film was sold with the line 'In space no one can hear you scream'?
+    answer: Alien
+    distractors: [Outland, Event Horizon, Silent Running]
+    fact: The cast were not told how the chest scene would go, which is why their reactions look like that. The creature was designed by a Swiss painter whose work the director had seen in a book of nightmares.
+    era: 1970s
+
+  - id: feb1-012
+    category: film-tv
+    difficulty: 4
+    prompt: Which 1981 police series opened each episode with a morning roll call?
+    answer: Hill Street Blues
+    distractors: [Cagney & Lacey, Barney Miller, Police Story]
+    fact: Overlapping dialogue, a hand-held camera and plots that ran for weeks, none of which American drama did at the time. It was nearly cancelled on ratings and won eight Emmys in its first year.
+    era: 1980s
+
+  # ---- Consumer Electronics ----
+  - id: feb1-013
+    category: consumer-electronics
+    difficulty: 2
+    prompt: Which pocket device beeped to tell its owner to go and find a telephone?
+    answer: The pager
+    distractors: [The car phone, The CB handset, The answering service]
+    fact: Doctors first, then everyone who wanted to look busy. The one-way models could only give you a number to ring back, which is why a payphone queue in 1988 was mostly people who had just been beeped.
+    era: 1980s
+
+  - id: feb1-014
+    category: consumer-electronics
+    difficulty: 3
+    prompt: Which 1983 Swiss watch was designed to be bought as a fashion item rather than kept for life?
+    answer: The Swatch
+    distractors: [The Casio F-91W, The Timex Ironman, The Seiko Quartz]
+    fact: Fifty-one parts instead of the usual ninety-odd, the case sealed shut so it could not be repaired, and plastic throughout. It is what stopped the Swiss watch industry being finished off by Japanese quartz.
+    era: 1980s
+
+  - id: feb1-015
+    category: consumer-electronics
+    difficulty: 3
+    prompt: Which 1982 Sony product put a working television screen in a shirt pocket?
+    answer: The Watchman
+    distractors: [The Walkman, The Discman, The Trinitron]
+    fact: A two-inch flat cathode ray tube with the electron gun firing sideways along the screen rather than at it, because there was no room for depth. Battery life was about three hours and reception was whatever you could find.
+    era: 1980s
+
+  - id: feb1-016
+    category: consumer-electronics
+    difficulty: 3
+    prompt: Which 1980 Nintendo product was a single-game handheld with a clock built in?
+    answer: Game & Watch
+    distractors: [The Game Boy, The Microvision, The Tiger Electronics handheld]
+    fact: The designer got the idea watching a bored commuter poke at a calculator. Forty-three million sold, and its cross-shaped direction pad is the one on every controller since.
+    era: 1980s
+
+  - id: feb1-017
+    category: consumer-electronics
+    difficulty: 4
+    prompt: Which 1985 Sony tape format shrank a camcorder's cassette to the size of an audio one?
+    answer: Video8
+    distractors: [VHS-C, S-VHS, Betamovie]
+    fact: 'It is what made a camcorder something you took on holiday rather than hoisted onto a shoulder. VHS-C is the real rival: the same idea from the other camp, in a cassette that adapted into a normal VHS machine.'
+    era: 1980s
+
+  - id: feb1-018
+    category: consumer-electronics
+    difficulty: 4
+    prompt: Which 1993 Apple handheld had its handwriting recognition mocked in a newspaper comic strip?
+    answer: The Newton
+    distractors: [The Palm Pilot, The Psion Organiser, The Sharp Wizard]
+    fact: Doonesbury ran a week of strips in which it turned 'Catching on?' into 'Egg Freckles'. The recognition improved a great deal in later versions and the reputation never did.
+    era: 1990s
+
+  # ---- Computers & The Internet ----
+  - id: feb1-019
+    category: computers-internet
+    difficulty: 2
+    prompt: Which pointing device was invented in the 1960s and reached ordinary buyers in 1984?
+    answer: The mouse
+    distractors: [The trackball, The light pen, The graphics tablet]
+    fact: Douglas Engelbart demonstrated one in 1968 and his employer let the patent lapse without earning anything from it. Apple's version cost 15 dollars to make after an industrial design firm was told to get it under 25.
+    era: 1980s
+
+  - id: feb1-020
+    category: computers-internet
+    difficulty: 3
+    prompt: Which office networking standard did Robert Metcalfe devise at Xerox in 1973?
+    answer: Ethernet
+    distractors: [Token Ring, AppleTalk, ARCNET]
+    fact: Named after the substance nineteenth-century physicists thought light travelled through. Token Ring was IBM's rival and technically the better design under load, and it lost because Ethernet was cheaper.
+    era: 1970s
+
+  - id: feb1-021
+    category: computers-internet
+    difficulty: 3
+    prompt: Which 1993 Intel chip broke the numbering sequence that had run to the 486?
+    answer: The Pentium
+    distractors: [The 586, The Celeron, The Itanium]
+    fact: A court had ruled that a number could not be trademarked, so rivals were free to sell a 486 of their own. The name is Greek for five with a chemical suffix, chosen by a branding firm.
+    era: 1990s
+
+  - id: feb1-022
+    category: computers-internet
+    difficulty: 3
+    prompt: Which 1988 system let strangers type at each other in real time in named channels?
+    answer: IRC
+    distractors: [Usenet, BITNET Relay, ICQ]
+    fact: Written by a Finnish student to replace a bulletin board, and it carried eyewitness reports out of Kuwait during the 1991 war and out of Moscow during the 1991 coup, when other links were cut.
+    era: 1980s
+
+  - id: feb1-023
+    category: computers-internet
+    difficulty: 4
+    prompt: Which project did Richard Stallman begin in 1983 to build a free operating system?
+    answer: GNU
+    distractors: [BSD, MINIX, POSIX]
+    fact: He had everything except a working kernel by 1991, which is exactly what Linus Torvalds then released, and the two halves fitted. The name is a joke that stands for GNU's Not Unix.
+    era: 1980s
+
+  - id: feb1-024
+    category: computers-internet
+    difficulty: 4
+    prompt: Which 1987 image format became a legal problem in 1994 when a patent was enforced against it?
+    answer: GIF
+    distractors: [JPEG, TIFF, PCX]
+    fact: CompuServe had used a compression method patented by Unisys without a licence. The row produced a replacement format, PNG, designed deliberately around the patent, which expired in 2003 anyway.
+    era: 1980s
+
+  # ---- Sports ----
+  - id: feb1-025
+    category: sports
+    difficulty: 2
+    prompt: Which quarterback won four Super Bowls for San Francisco in the 1980s?
+    answer: Joe Montana
+    distractors: [John Elway, Dan Marino, Phil Simms]
+    fact: Four for four, and he was never intercepted in any of them. He had been the 82nd pick of the 1979 draft because scouts thought his arm was too weak.
+    era: 1980s
+
+  - id: feb1-026
+    category: sports
+    difficulty: 3
+    prompt: Which Boston forward won three straight NBA most valuable player awards from 1984?
+    answer: Larry Bird
+    distractors: [Kevin McHale, Moses Malone, Isiah Thomas]
+    fact: Only three players have taken three in a row. His rivalry with Magic Johnson had started in a college final watched by more people than any before or since, and it is credited with saving the league.
+    era: 1980s
+
+  - id: feb1-027
+    category: sports
+    difficulty: 3
+    prompt: Which Canadian centre took the NHL scoring title in 1988, ending Gretzky's seven-year run?
+    answer: Mario Lemieux
+    distractors: [Steve Yzerman, Denis Savard, Dale Hawerchuk]
+    fact: Six foot four and playing for a Pittsburgh team that had been close to moving. He won two Stanley Cups there, retired because of back pain and Hodgkin's, came back twice, and ended up owning the club.
+    era: 1980s
+
+  - id: feb1-028
+    category: sports
+    difficulty: 3
+    prompt: Which sprinter won four gold medals at the 1984 Los Angeles Olympics?
+    answer: Carl Lewis
+    distractors: [Calvin Smith, Edwin Moses, Sam Graddy]
+    fact: The same four events Jesse Owens had won in 1936, which was the whole point of the attempt. The crowd booed him for passing on later long jump attempts to save himself for the relay.
+    era: 1980s
+
+  - id: feb1-029
+    category: sports
+    difficulty: 4
+    prompt: Which pitcher threw 59 consecutive scoreless innings in 1988?
+    answer: Orel Hershiser
+    distractors: [Dwight Gooden, Roger Clemens, Nolan Ryan]
+    fact: Six shutouts to end the regular season, and he had to pitch ten scoreless innings in the last game to take the record. He then won the playoff and World Series most valuable player awards in the same month.
+    era: 1980s
+
+  - id: feb1-030
+    category: sports
+    difficulty: 4
+    prompt: Which ice dancers were given perfect scores by every judge at the 1984 Olympics?
+    answer: Torvill and Dean
+    distractors: [Bestemianova and Bukin, Klimova and Ponomarenko, Regoczy and Sallay]
+    fact: Nine sixes for artistic impression, skating to Boléro, which they had cut to seventeen and a half minutes of music and started on their knees to beat the time limit. He was a policeman and she worked in an insurance office.
+    era: 1980s
+
+  # ---- The Twentieth Century ----
+  - id: feb1-031
+    category: history-20c
+    difficulty: 2
+    prompt: Which 1979 accident effectively ended new nuclear plant orders in America?
+    answer: Three Mile Island
+    distractors: [Browns Ferry, Shoreham, Rancho Seco]
+    fact: A partial meltdown in Pennsylvania with very little release of radiation, twelve days after a film about exactly that scenario had opened in cinemas. No new reactor was ordered in the United States for thirty years.
+    era: 1970s
+
+  - id: feb1-032
+    category: history-20c
+    difficulty: 3
+    prompt: Which 1989 grounding spilled eleven million gallons into Prince William Sound?
+    answer: The Exxon Valdez
+    distractors: [The Torrey Canyon, The Amoco Cadiz, The Braer]
+    fact: The ship hit a reef that was on the chart, in clear weather, after the watch was left to a third mate. It was still the worst spill in American waters twenty years later, and otters and herring never fully came back.
+    era: 1980s
+
+  - id: feb1-033
+    category: history-20c
+    difficulty: 3
+    prompt: Which city's 1976 Summer Olympics left a debt not paid off until 2006?
+    answer: Montreal
+    distractors: [Munich, Moscow, Seoul]
+    fact: Around 1.5 billion dollars, mostly on a stadium whose tower was finished eleven years after the games and whose retractable roof never reliably worked. The mayor had said a deficit was as likely as a man having a baby.
+    era: 1970s
+
+  - id: feb1-034
+    category: history-20c
+    difficulty: 3
+    prompt: Which Scottish town did a bombed American airliner fall on in December 1988?
+    answer: Lockerbie
+    distractors: [Dumfries, Moffat, Carlisle]
+    fact: Two hundred and seventy died, eleven of them on the ground. The warning had come through the wing section landing in a residential street. It took eleven years of negotiation to get two Libyans into a courtroom.
+    era: 1980s
+
+  - id: feb1-035
+    category: history-20c
+    difficulty: 4
+    prompt: Which 1992 unrest followed the acquittal of four policemen filmed beating a motorist?
+    answer: The Los Angeles riots
+    distractors: [The Watts riots, The Detroit riots, The Newark riots]
+    fact: Six days, more than fifty dead, and the first American disorder in which a bystander's camcorder tape was the whole evidentiary basis of the trial that set it off. The tape had been sent to a local television station.
+    era: 1990s
+
+  - id: feb1-036
+    category: history-20c
+    difficulty: 4
+    prompt: Which 1995 attack destroyed a federal building and killed 168 people?
+    answer: The Oklahoma City bombing
+    distractors: [The Centennial Park bombing, The Unabomber campaign, The Waco siege]
+    fact: A rented truck of fertiliser and fuel oil, parked under a day-care centre. The man responsible was stopped an hour later for driving without a licence plate. It was the deadliest attack on American soil before 2001.
+    era: 1990s
+
+  # ---- The Natural World ----
+  - id: feb1-037
+    category: natural-world
+    difficulty: 2
+    prompt: What was discovered to be opening over Antarctica each spring, announced in 1985?
+    answer: A hole in the ozone layer
+    distractors: [A permanent cyclone, A gap in the magnetic field, A methane plume]
+    fact: British researchers had been measuring it for years and assumed their instrument was broken. Satellite data had recorded it too and the software had been discarding the readings as impossible.
+    era: 1980s
+
+  - id: feb1-038
+    category: natural-world
+    difficulty: 3
+    prompt: About how much sap must be boiled down to make one part maple syrup?
+    answer: Forty parts
+    distractors: [Four parts, Twelve parts, A hundred parts]
+    fact: Which is why a gallon costs what it does, and why the season is six weeks of freezing nights and thawing days. Quebec holds a strategic reserve of it in warehouses, and eighteen million dollars' worth was once stolen from one.
+    era: ""
+
+  - id: feb1-039
+    category: natural-world
+    difficulty: 3
+    prompt: Which 1987 treaty phased out the chemicals destroying the ozone layer?
+    answer: The Montreal Protocol
+    distractors: [The Basel Convention, The Kyoto Protocol, The Rio Declaration]
+    fact: Every country in the world ratified it, which has happened for no other treaty, and the layer is now measurably recovering. It worked partly because a substitute for the chemicals already existed and was patented.
+    era: 1980s
+
+  - id: feb1-040
+    category: natural-world
+    difficulty: 3
+    prompt: Which predator was returned to Yellowstone in 1995 after seventy years' absence?
+    answer: The gray wolf
+    distractors: [The grizzly bear, The mountain lion, The wolverine]
+    fact: Fourteen animals from Alberta. Elk stopped grazing the river valleys so heavily, willow and aspen came back, and beaver followed, which is the most-cited example of a predator reshaping a landscape.
+    era: 1990s
+
+  - id: feb1-041
+    category: natural-world
+    difficulty: 4
+    prompt: Which bird was reduced to 22 individuals and taken entirely into captivity in 1987?
+    answer: The California condor
+    distractors: [The whooping crane, The peregrine falcon, The Guam rail]
+    fact: Lead poisoning from carcasses shot with lead ammunition. The last wild bird was trapped in April 1987 and the decision was bitterly opposed. There are now several hundred, about half of them flying free.
+    era: 1980s
+
+  - id: feb1-042
+    category: natural-world
+    difficulty: 4
+    prompt: Which cattle disease was first identified in British herds in 1986?
+    answer: BSE
+    distractors: [Foot-and-mouth disease, Brucellosis, Bluetongue]
+    fact: Spread by feeding cattle the rendered remains of other animals. It is a prion disease, like scrapie in sheep, and the human form announced in 1996 ended beef exports and the career of more than one minister.
+    era: 1980s
+
+  # ---- Business & Economics ----
+  - id: feb1-043
+    category: business-economics
+    difficulty: 2
+    prompt: What is the Monday in October 1987 when the Dow fell 22.6 per cent called?
+    answer: Black Monday
+    distractors: [Black Tuesday, The Long Depression, The Nifty Fifty crash]
+    fact: The largest one-day percentage fall in the index's history, worse than anything in 1929, and the economy barely noticed. Computer programs selling automatically as prices fell are generally blamed for the speed.
+    era: 1980s
+
+  - id: feb1-044
+    category: business-economics
+    difficulty: 3
+    prompt: Which financier pleaded guilty in 1990 after dominating the junk bond market?
+    answer: Michael Milken
+    distractors: [Ivan Boesky, Dennis Levine, Martin Siegel]
+    fact: He worked from a trading desk in Beverly Hills and raised the money that made the decade's hostile takeovers possible. Six securities counts, two years served, a 600 million dollar settlement, and a pardon in 2020.
+    era: 1990s
+
+  - id: feb1-045
+    category: business-economics
+    difficulty: 3
+    prompt: Which Canadian company invented the modern snowmobile and sold it as the Ski-Doo?
+    answer: Bombardier
+    distractors: [Polaris, Arctic Cat, John Deere]
+    fact: A mechanic in rural Quebec built tracked vehicles because his son had died when snow blocked the road to a hospital. The company went on to build regional airliners and the trains in half a dozen American cities.
+    era: ""
+
+  - id: feb1-046
+    category: business-economics
+    difficulty: 3
+    prompt: Which company's 1982 response to poisoned painkiller capsules became the standard recall playbook?
+    answer: Johnson & Johnson
+    distractors: [Bristol-Myers, Procter & Gamble, American Home Products]
+    fact: Seven people died in Chicago from cyanide put into Tylenol on shop shelves. The company pulled 31 million bottles nationwide against its lawyers' advice, lost about 100 million dollars, and had its market share back within a year. Tamper-proof seals date from it.
+    era: 1980s
+
+  - id: feb1-047
+    category: business-economics
+    difficulty: 4
+    prompt: Which airline built itself on cheap fares out of Dallas Love Field?
+    answer: Southwest
+    distractors: [Braniff, People Express, Air Florida]
+    fact: One aircraft type, no assigned seats, no meals and a twenty-minute turnaround, and it was profitable every year for decades. It spent four years in court before it was allowed to fly at all.
+    era: 1970s
+
+  - id: feb1-048
+    category: business-economics
+    difficulty: 4
+    prompt: Which Japanese manufacturing method did American carmakers study through the 1980s?
+    answer: Just-in-time production
+    distractors: [Scientific management, Total quality management, Six Sigma]
+    fact: Parts arriving hours before they are needed, so a defect stops the line immediately instead of being discovered in a warehouse. General Motors and Toyota ran a joint factory in California largely so Detroit could watch it being done.
+    era: 1980s
+
+  # ---- Military History ----
+  - id: feb1-049
+    category: military-history
+    difficulty: 2
+    prompt: What was the 1991 operation to drive Iraqi forces out of Kuwait called?
+    answer: Desert Storm
+    distractors: [Desert Shield, Desert Fox, Provide Comfort]
+    fact: 'Desert Shield is the trap and came first: five months of building up half a million troops before anything was fired. The ground phase that followed the air campaign lasted a hundred hours.'
+    era: 1990s
+
+  - id: feb1-050
+    category: military-history
+    difficulty: 2
+    prompt: Which helicopter became the US Army's main attack aircraft from 1986?
+    answer: The AH-64 Apache
+    distractors: [The AH-1 Cobra, The OH-58 Kiowa, The UH-60 Black Hawk]
+    fact: Built to kill tanks at night in bad weather, which is what the Cobra it replaced could not do. Eight of them fired the first shots of the 1991 war, destroying radar sites to open a corridor for the aircraft behind them.
+    era: 1980s
+
+  - id: feb1-051
+    category: military-history
+    difficulty: 3
+    prompt: Which 1983 bombing killed 241 American servicemen in a single morning?
+    answer: The Beirut barracks bombing
+    distractors: [The Khobar Towers bombing, The USS Cole attack, The Marine embassy bombing]
+    fact: A truck drove through a wire perimeter into the lobby of a building housing sleeping Marines. The sentries had been ordered to keep their weapons unloaded. American forces left Lebanon within four months.
+    era: 1980s
+
+  - id: feb1-052
+    category: military-history
+    difficulty: 3
+    prompt: Which Soviet rifle adopted in 1974 moved away from the AK-47's cartridge?
+    answer: The AK-74
+    distractors: [The AKM, The SKS, The RPK]
+    fact: 'A smaller, faster 5.45mm round, following the American switch to 5.56mm: less recoil, more ammunition for the same weight. The AKM is the hard one, being the modernised AK-47 that it replaced.'
+    era: 1970s
+
+  - id: feb1-053
+    category: military-history
+    difficulty: 3
+    prompt: Which 1986 American air raid struck Libya after a Berlin nightclub bombing?
+    answer: Operation El Dorado Canyon
+    distractors: [Operation Praying Mantis, Operation Urgent Fury, Operation Earnest Will]
+    fact: France refused overflight, so the bombers from Britain flew around Spain and Portugal, doubling the distance and needing repeated refuelling. One aircraft and its two crew were lost.
+    era: 1980s
+
+  - id: feb1-054
+    category: military-history
+    difficulty: 4
+    prompt: Which American warship was hit by Iraqi missiles in the Gulf in 1987, killing 37?
+    answer: The USS Stark
+    distractors: [The USS Samuel B. Roberts, The USS Vincennes, The USS Princeton]
+    fact: Two Exocets from an aircraft the frigate had tracked and not engaged, during a war in which America was tilting toward Iraq. Baghdad called it a mistake and paid compensation.
+    era: 1980s
+
+  # ---- US States & Places ----
+  - id: feb1-055
+    category: us-places
+    difficulty: 2
+    prompt: Which 1982 memorial on the National Mall lists names in the order they were lost?
+    answer: The Vietnam Veterans Memorial
+    distractors: [The Korean War Memorial, The Iwo Jima Memorial, The National World War II Memorial]
+    fact: The design was chosen blind from 1,421 entries and turned out to be by a 21-year-old architecture student. It was denounced as a black gash of shame, and a conventional statue was added nearby as a compromise. It is now the most visited memorial in Washington.
+    era: 1980s
+
+  - id: feb1-056
+    category: us-places
+    difficulty: 2
+    prompt: Which 1980 law created the largest national park in the United States?
+    answer: The Alaska lands act
+    distractors: [The Wilderness Act, The Antiquities Act, The Sagebrush Act]
+    fact: It set aside about 104 million acres in one go, including Wrangell-St. Elias, which is six times the size of Yellowstone. Alaskan opposition was fierce enough that effigies were burned.
+    era: 1980s
+
+  - id: feb1-057
+    category: us-places
+    difficulty: 3
+    prompt: At which site did the United States conduct its last nuclear test, in 1992?
+    answer: The Nevada Test Site
+    distractors: [Bikini Atoll, Amchitka Island, Alamogordo]
+    fact: More than nine hundred tests, most of them underground after 1963, on a stretch of desert north of Las Vegas. Casinos once advertised the dawn flashes as a tourist attraction.
+    era: 1990s
+
+  - id: feb1-058
+    category: us-places
+    difficulty: 3
+    prompt: Which river system flooded across nine states in the summer of 1993?
+    answer: The Mississippi and Missouri
+    distractors: [The Ohio and Tennessee, The Colorado and Gila, The Red and Arkansas]
+    fact: Months of rain on already saturated ground, more than a thousand levees failed, and the town of Valmeyer, Illinois, gave up and rebuilt itself on the bluff above the floodplain.
+    era: 1990s
+
+  - id: feb1-059
+    category: us-places
+    difficulty: 3
+    prompt: Which 800-mile pipeline was completed across Alaska in 1977?
+    answer: The Trans-Alaska Pipeline
+    distractors: [The Alcan Highway pipeline, The Cook Inlet line, The Mackenzie Valley line]
+    fact: Built on stilts with ammonia-filled heat pipes for half its length, so the hot oil would not thaw the permafrost and sink it. It zigzags deliberately so it can slide sideways in an earthquake.
+    era: 1970s
+
+  - id: feb1-060
+    category: us-places
+    difficulty: 4
+    prompt: Which Arizona experiment sealed eight people inside a glass structure in 1991?
+    answer: Biosphere 2
+    distractors: [Arcosanti, The Very Large Array, The Desert Dome]
+    fact: Two years inside three acres of sealed habitat. Oxygen fell from 21 per cent to 14, because concrete in the structure was absorbing it and nobody had allowed for that, and food had to be supplemented.
+    era: 1990s

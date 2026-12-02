@@ -1,0 +1,628 @@
+# Dec1
+#
+# The first of the seven season sets. Ten categories of six, which at ten
+# questions per round is one question per category per round and six rounds:
+# exactly one night.
+#
+# Weighted to 1975-1996, the window in which a player now aged 55 to 65 was
+# between 10 and 25. The five categories that are pre-1960 by their own
+# definition - Radio & Comedy, Explorers, American History, World History and
+# Arts & Classical - are left out of all seven sets, because a category whose
+# definition is pre-1960 cannot be shifted without becoming a different
+# category. Difficulty is unchanged: 12 at d2, 30 at d3, 18 at d4.
+#
+# Four questions have a Canadian subject, spread through four different
+# categories rather than collected into a Canada round. Each is answerable by
+# an American who followed North American news, sport and music at the time.
+#
+# Provenance: questions carrying `source:` keep prompt text from the Open
+# Trivia Database. Where its distractors failed house rule 1 they were
+# replaced, and that is noted on the question. Every `fact` line was written
+# here; the source supplies none. Questions with no `source:` were written
+# here outright.
+pack:
+  id: dec1
+  name: Dec1
+  audience: 35-75
+  created: 2026-12-02
+  origin: seeded
+  model: claude-opus-5 (Claude Code session)
+  reviewedBy: "UNREVIEWED - answers and facts checked by the authoring session only; no human review yet"
+  notes: >-
+    Season set 1 of 7. Era-shifted to 1975-1996 to stop the oldest players in
+    the room winning on pre-1960 material. 22 of 60 questions keep prompt text
+    imported from opentdb.com (CC BY-SA 4.0) and are marked; the rest were
+    written here. See docs/SEASON-SETS.md.
+
+questions:
+  # ---- Popular Music 1955-1995 ----
+  - id: dec1-001
+    category: music-popular
+    difficulty: 2
+    prompt: Who had a 1983 hit with the song 'Africa'?
+    answer: Toto
+    distractors: [Foreigner, Steely Dan, Journey]
+    fact: Written by the band's keyboard player, who had never been to Africa. It reached number one in the US in February 1983 and has outlived everything else they recorded.
+    era: 1980s
+    source: Open Trivia Database (opentdb.com)
+    license: CC BY-SA 4.0
+
+  - id: dec1-002
+    category: music-popular
+    difficulty: 3
+    prompt: Who sang the uncredited backing vocals on Rockwell's 1984 hit 'Somebody's Watching Me'?
+    answer: Michael Jackson
+    distractors: [Paul McCartney, Elton John, Prince]
+    fact: Rockwell was Kennedy Gordy, son of the man who founded Motown, and he auditioned under a false name so the label would judge the record rather than his surname. Jackson, a childhood friend, sang the hook as a favour.
+    era: 1980s
+    source: Open Trivia Database (opentdb.com)
+    license: CC BY-SA 4.0
+
+  - id: dec1-003
+    category: music-popular
+    difficulty: 3
+    prompt: What was George Michael's 1987 debut solo album?
+    answer: Faith
+    distractors: [Older, Patience, Songs from the Last Century]
+    fact: 'Twenty-five million copies, and the first album by a white solo artist to top the American R&B chart. All three distractors are his as well, which is the difficulty: they just came later, between 1996 and 2004.'
+    era: 1980s
+    source: Open Trivia Database (opentdb.com)
+    license: CC BY-SA 4.0
+
+  - id: dec1-004
+    category: music-popular
+    difficulty: 3
+    prompt: Who performed the hit single 'Call Me' for the 1980 film 'American Gigolo'?
+    answer: Blondie
+    distractors: [Madonna, Tina Turner, Janet Jackson]
+    fact: Giorgio Moroder wrote the music and Debbie Harry the words, in a few hours. Six weeks at number one, and the biggest American single of 1980.
+    era: 1980s
+    source: Open Trivia Database (opentdb.com)
+    license: CC BY-SA 4.0
+
+  - id: dec1-005
+    category: music-popular
+    difficulty: 4
+    prompt: Who sang the theme song to the 1995 James Bond film 'GoldenEye'?
+    answer: Tina Turner
+    distractors: [Shirley Bassey, Sheryl Crow, Madonna]
+    fact: 'Bono and The Edge wrote it for her. All three distractors sang a Bond theme too, which is what makes it hard: Bassey did three, Sheryl Crow got the next film and Madonna the one after that.'
+    era: 1990s
+    source: Open Trivia Database (opentdb.com)
+    license: CC BY-SA 4.0
+
+  - id: dec1-006
+    category: music-popular
+    difficulty: 4
+    prompt: Which member of The Band was the only American in the group?
+    answer: Levon Helm
+    distractors: [Robbie Robertson, Rick Danko, Garth Hudson]
+    fact: The drummer, from Elaine, Arkansas. The other four were Canadians who had backed Ronnie Hawkins in Toronto bars, which is the joke buried in the most American-sounding group of the era. Helm sings The Weight.
+    era: 1970s
+
+  # ---- Classic Film & Television ----
+  - id: dec1-007
+    category: film-tv
+    difficulty: 2
+    prompt: "Who starred as Bruce Wayne in Tim Burton's 1989 film 'Batman'?"
+    answer: Michael Keaton
+    distractors: [George Clooney, Val Kilmer, Adam West]
+    fact: 'The casting was so unpopular that Warner Bros received thousands of protest letters: he was known for comedies. All three distractors have played Batman as well, which is the point of the question.'
+    era: 1980s
+    source: Open Trivia Database (opentdb.com)
+    license: CC BY-SA 4.0
+
+  - id: dec1-008
+    category: film-tv
+    difficulty: 3
+    prompt: Who wrote and directed the 1986 film 'Platoon'?
+    answer: Oliver Stone
+    distractors: [Francis Ford Coppola, Stanley Kubrick, Michael Cimino]
+    fact: He had served in Vietnam with the 25th Infantry Division and wrote the script in 1976, a decade before anyone would fund it. The other three each made a Vietnam picture, which is why they are hard to dismiss.
+    era: 1980s
+    source: Open Trivia Database (opentdb.com)
+    license: CC BY-SA 4.0
+
+  - id: dec1-009
+    category: film-tv
+    difficulty: 3
+    prompt: "In the 1984 film 'The Terminator', what model is the machine Arnold Schwarzenegger plays?"
+    answer: T-800
+    distractors: [T-1000, T-600, T-X]
+    fact: The T-1000 is the liquid metal one from the 1991 sequel, the T-600 the cruder rubber-skinned model referred to in dialogue. Schwarzenegger has 17 lines in the whole picture.
+    era: 1980s
+    source: Open Trivia Database (opentdb.com)
+    license: CC BY-SA 4.0
+
+  - id: dec1-010
+    category: film-tv
+    difficulty: 3
+    prompt: "Who directed the 1991 film 'The Silence of the Lambs'?"
+    answer: Jonathan Demme
+    distractors: [Alan Parker, Adrian Lyne, Ridley Scott]
+    fact: It is one of only three films to win all five major Oscars - picture, director, actor, actress and screenplay. Anthony Hopkins is on screen for about 16 minutes. Distractors replaced; the source offered Michael Bay, who was 26 and unknown.
+    era: 1990s
+    source: Open Trivia Database (opentdb.com)
+    license: CC BY-SA 4.0
+
+  - id: dec1-011
+    category: film-tv
+    difficulty: 4
+    prompt: "What alternative title did a studio executive suggest for 'Back to the Future' in 1985?"
+    answer: Spaceman From Pluto
+    distractors: [The Time Travelers, Hill Valley, The Lucky Man]
+    fact: Sid Sheinberg of Universal sent the memo in earnest, reasoning that nobody would see a film with 'future' in the title. Spielberg replied thanking him for the hilarious joke, and the matter was dropped.
+    era: 1980s
+    source: Open Trivia Database (opentdb.com)
+    license: CC BY-SA 4.0
+
+  - id: dec1-012
+    category: film-tv
+    difficulty: 4
+    prompt: "In the 1983 film 'WarGames', what does the computer's name WOPR stand for?"
+    answer: War Operation Plan Response
+    distractors: [Weapons Operations Priority Rating, War Office Planning Resource, Weapons Operable Precision Radar]
+    fact: The film sent a teenager into NORAD by telephone and was screened at the White House; Reagan asked his Joint Chiefs whether it could really happen. They came back a week later and said the problem was worse than that.
+    era: 1980s
+    source: Open Trivia Database (opentdb.com)
+    license: CC BY-SA 4.0
+
+  # ---- Consumer Electronics ----
+  - id: dec1-013
+    category: consumer-electronics
+    difficulty: 2
+    prompt: Which home video format did VHS defeat, despite its rival being first to market?
+    answer: Betamax
+    distractors: [Video 2000, LaserDisc, U-matic]
+    fact: Sony had Betamax out in 1975 with a one-hour tape. JVC's VHS came a year later with two hours, which was long enough for a feature film, and that was the whole argument. All three distractors were real formats that also lost.
+    era: 1970s
+
+  - id: dec1-014
+    category: consumer-electronics
+    difficulty: 3
+    prompt: What is the compact disc's 74-minute playing time said to have been chosen to accommodate?
+    answer: Beethoven's Ninth Symphony
+    distractors: [Two sides of a vinyl LP, A reel of 35mm film, A half-hour television slot]
+    fact: The story is that a Sony vice-president's wife insisted the Ninth fit on one disc. Philips had wanted a smaller disc holding an hour. Engineers on the project have confirmed and denied the anecdote for forty years.
+    era: 1980s
+
+  - id: dec1-015
+    category: consumer-electronics
+    difficulty: 3
+    prompt: Which radio craze swept American highways in the mid-1970s, with its own slang?
+    answer: Citizens band radio
+    distractors: [Shortwave radio, Amateur radio, FM stereo]
+    fact: Set off by the 55 mph limit and the fuel crisis, then by a novelty number one called Convoy in 1975. The FCC had issued about a million licences in 1974 and over twelve million by 1977, then gave up requiring them.
+    era: 1970s
+
+  - id: dec1-016
+    category: consumer-electronics
+    difficulty: 3
+    prompt: Which two companies jointly set the compact disc standard agreed in 1980?
+    answer: Sony and Philips
+    distractors: [Sony and JVC, Philips and Grundig, Matsushita and Toshiba]
+    fact: They published it as the Red Book, and agreeing a single standard is precisely why the CD did not become another format war. The first commercial disc pressed was Billy Joel's 52nd Street, in 1982.
+    era: 1980s
+
+  - id: dec1-017
+    category: consumer-electronics
+    difficulty: 4
+    prompt: Which Sony videotape format was built for news crews, cutting a two-person camera team to one?
+    answer: Betacam
+    distractors: [U-matic, Video8, VHS-C]
+    fact: It put the recorder in the camera body in 1982. Before that a sound recordist carried the deck on a shoulder strap, tethered to the camera by cable. Betacam SP became the broadcast standard for twenty years.
+    era: 1980s
+
+  - id: dec1-018
+    category: consumer-electronics
+    difficulty: 4
+    prompt: What did Kodak build in 1975 that weighed eight pounds and took 23 seconds to record one image to tape?
+    answer: The first digital camera
+    distractors: [The first camcorder, The first laser printer, The first portable fax machine]
+    fact: Steven Sasson's prototype was 0.01 megapixels and wrote to a cassette. Kodak's management asked why anyone would want to look at photographs on a television, filed the patent, and sat on it.
+    era: 1970s
+
+  # ---- Computers & The Internet ----
+  - id: dec1-019
+    category: computers-internet
+    difficulty: 2
+    prompt: Which company was founded on 1 April 1976 by Steve Jobs, Steve Wozniak and Ronald Wayne?
+    answer: Apple
+    distractors: [Microsoft, Atari, Commodore]
+    fact: Wayne sold his ten per cent back within two weeks for 800 dollars, because as the only one with personal assets he was liable for the partnership's debts. He has said he does not regret it.
+    era: 1970s
+    source: Open Trivia Database (opentdb.com)
+    license: CC BY-SA 4.0
+
+  - id: dec1-020
+    category: computers-internet
+    difficulty: 3
+    prompt: Which programming language did Sun Microsystems release in 1995?
+    answer: Java
+    distractors: [Python, Perl, C++]
+    fact: It began as a language for cable set-top boxes and was called Oak until a trademark search killed the name. Its promise was to compile once and run anywhere, which is why browsers adopted it. Distractors replaced; the source offered Solaris, an operating system rather than a language.
+    era: 1990s
+    source: Open Trivia Database (opentdb.com)
+    license: CC BY-SA 4.0
+
+  - id: dec1-021
+    category: computers-internet
+    difficulty: 3
+    prompt: Unix time counts the seconds elapsed since the start of which year?
+    answer: "1970"
+    distractors: ["1960", "1976", "1980"]
+    fact: Midnight on 1 January 1970, picked as a round number near when the work was done. Stored in a signed 32-bit integer it runs out in January 2038, which is a real problem somebody will be paid well to fix.
+    era: 1970s
+    source: Open Trivia Database (opentdb.com)
+    license: CC BY-SA 4.0
+
+  - id: dec1-022
+    category: computers-internet
+    difficulty: 3
+    prompt: Which 1981 IBM machine's off-the-shelf design let other firms build compatible clones?
+    answer: The IBM PC
+    distractors: [The IBM System/360, The IBM PS/2, The IBM AS/400]
+    fact: IBM built it from parts anyone could buy, to get it out in a year. Compaq reverse-engineered the one proprietary piece, the BIOS, and the clone industry followed. The PS/2 of 1987 was IBM's attempt to close the door again, and it failed.
+    era: 1980s
+
+  - id: dec1-023
+    category: computers-internet
+    difficulty: 4
+    prompt: Which 1981 machine was the first commercially successful portable computer?
+    answer: The Osborne 1
+    distractors: [The Compaq Portable, The Kaypro II, The TRS-80 Model 100]
+    fact: Twenty-four pounds, a five-inch screen and a case that closed like a sewing machine. Its maker then announced a successor before it could ship, sales of the current model stopped dead, and the firm failed. That mistake is still called the Osborne effect.
+    era: 1980s
+
+  - id: dec1-024
+    category: computers-internet
+    difficulty: 4
+    prompt: Which 1993 browser's handling of inline images put the web in front of the general public?
+    answer: Mosaic
+    distractors: [Netscape Navigator, Lynx, Gopher]
+    fact: Written at the University of Illinois. Its team left to build Netscape the following year, which is why Navigator looked familiar. Lynx showed text only; Gopher was a competing system the web beat.
+    era: 1990s
+
+  # ---- Sports ----
+  - id: dec1-025
+    category: sports
+    difficulty: 2
+    prompt: At which 1980 Winter Olympics did the US beat the Soviet Union in the 'Miracle on Ice'?
+    answer: Lake Placid
+    distractors: [Sarajevo, Innsbruck, Calgary]
+    fact: The Americans were college players; the Soviets had beaten an NHL all-star team 6-0 a year earlier. The medal was not won in that game - they still had to beat Finland two days later, and trailed in that one too.
+    era: 1980s
+
+  - id: dec1-026
+    category: sports
+    difficulty: 3
+    prompt: Which team won Super Bowl XX in 1986 after a 15-1 season and a novelty record?
+    answer: The Chicago Bears
+    distractors: [The New England Patriots, The Miami Dolphins, The New York Giants]
+    fact: They beat the Patriots 46-10, and the Dolphins had handed them their only defeat. The Super Bowl Shuffle was recorded before the playoffs, which looks like arrogance until you notice they were right.
+    era: 1980s
+
+  - id: dec1-027
+    category: sports
+    difficulty: 3
+    prompt: Wayne Gretzky was traded from the Edmonton Oilers to which team in 1988?
+    answer: The Los Angeles Kings
+    distractors: [The New York Rangers, The St. Louis Blues, The Detroit Red Wings]
+    fact: He wept at the press conference and an Alberta MP asked the government to block the deal. He did later play for both the Blues and the Rangers, which is what makes those hard to rule out. Hockey in California dates from that trade.
+    era: 1980s
+
+  - id: dec1-028
+    category: sports
+    difficulty: 3
+    prompt: Which team won three consecutive NBA championships from 1991 to 1993?
+    answer: The Chicago Bulls
+    distractors: [The Detroit Pistons, The Los Angeles Lakers, The Houston Rockets]
+    fact: The Pistons had knocked them out the three years before and the Rockets won the two years after, while Jordan was playing minor league baseball. Then the Bulls did it again from 1996.
+    era: 1990s
+
+  - id: dec1-029
+    category: sports
+    difficulty: 4
+    prompt: Against which team did Maradona score both the 'Hand of God' and the 'Goal of the Century' in 1986?
+    answer: England
+    distractors: [Belgium, West Germany, Brazil]
+    fact: Four minutes apart, in the same quarter-final in Mexico City. He called the first one the hand of God afterwards; the referee was unsighted. Argentina then beat Belgium in the semi-final and West Germany in the final.
+    era: 1980s
+
+  - id: dec1-030
+    category: sports
+    difficulty: 4
+    prompt: Whose pinch-hit home run off Dennis Eckersley won Game 1 of the 1988 World Series?
+    answer: Kirk Gibson
+    distractors: [Steve Sax, Mike Scioscia, Mickey Hatcher]
+    fact: He had two bad legs and was not expected to play at all. He limped around the bases, and it was his only plate appearance of the series. The Dodgers, heavy underdogs, took it in five.
+    era: 1980s
+
+  # ---- The Twentieth Century ----
+  - id: dec1-031
+    category: history-20c
+    difficulty: 2
+    prompt: Which South American country fought Britain over the Falkland Islands in 1982?
+    answer: Argentina
+    distractors: [Chile, Brazil, Venezuela]
+    fact: Seventy-four days. The junta that ordered the invasion to shore up its own position at home fell within eighteen months of losing.
+    era: 1980s
+    source: Open Trivia Database (opentdb.com)
+    license: CC BY-SA 4.0
+
+  - id: dec1-032
+    category: history-20c
+    difficulty: 3
+    prompt: Which American company's pesticide plant leaked gas over Bhopal, India, in 1984?
+    answer: Union Carbide
+    distractors: [Dow Chemical, Monsanto, DuPont]
+    fact: Methyl isocyanate, released over a sleeping city in December 1984; the death toll is still argued over in the thousands. Dow is the hardest to dismiss because it bought Union Carbide seventeen years later and inherited the litigation.
+    era: 1980s
+
+  - id: dec1-033
+    category: history-20c
+    difficulty: 3
+    prompt: Which country did Augusto Pinochet rule from 1973 to 1990?
+    answer: Chile
+    distractors: [Argentina, Paraguay, Uruguay]
+    fact: He took power in a coup on 11 September 1973 and lost a referendum on his own continued rule in 1988, then left office when he had said he would. All three distractors had military governments in the same years.
+    era: 1970s
+    source: Open Trivia Database (opentdb.com)
+    license: CC BY-SA 4.0
+
+  - id: dec1-034
+    category: history-20c
+    difficulty: 3
+    prompt: Which Polish shipyard did the Solidarity trade union emerge from in 1980?
+    answer: The Lenin Shipyard in Gdansk
+    distractors: [The Paris Commune Shipyard in Gdynia, The Warski Shipyard in Szczecin, The Lenin Steelworks at Nowa Huta]
+    fact: An electrician named Lech Walesa climbed the fence to join a strike he had been sacked from the yard for organising. Nine years later he negotiated the end of communist rule in Poland, and the other three were all strike centres too.
+    era: 1980s
+
+  - id: dec1-035
+    category: history-20c
+    difficulty: 4
+    prompt: Which country began breaking apart in 1991, eleven years after Tito's death?
+    answer: Yugoslavia
+    distractors: [Czechoslovakia, The Soviet Union, Albania]
+    fact: 'Slovenia and Croatia declared independence in the same week of June 1991. Czechoslovakia is the hard one to dismiss: it also split, also after communism, but by agreement and with nobody killed.'
+    era: 1990s
+
+  - id: dec1-036
+    category: history-20c
+    difficulty: 4
+    prompt: Which United Nations principal organ has been suspended since 1994?
+    answer: The Trusteeship Council
+    distractors: [The Secretariat, The Economic and Social Council, The International Court of Justice]
+    fact: It had run the former colonies and mandated territories toward independence, and when Palau became independent in 1994 it had no work left. It still exists on paper and could be reconvened.
+    era: 1990s
+    source: Open Trivia Database (opentdb.com)
+    license: CC BY-SA 4.0
+
+  # ---- World Geography ----
+  - id: dec1-037
+    category: geography
+    difficulty: 2
+    prompt: What was Ho Chi Minh City called before 1976?
+    answer: Saigon
+    distractors: [Hanoi, Hue, Da Nang]
+    fact: Renamed the year after reunification. Vietnamese speakers and the airport code still use the old name, and the city's central district is officially Saigon.
+    era: 1970s
+    source: Open Trivia Database (opentdb.com)
+    license: CC BY-SA 4.0
+
+  - id: dec1-038
+    category: geography
+    difficulty: 2
+    prompt: What is the largest city in Morocco?
+    answer: Casablanca
+    distractors: [Rabat, Fes, Marrakesh]
+    fact: Rabat is the trap and is the capital; Casablanca is roughly four times its size and is the country's port and industry. The 1942 film was shot entirely in California and never went near it.
+    source: Open Trivia Database (opentdb.com)
+    license: CC BY-SA 4.0
+
+  - id: dec1-039
+    category: geography
+    difficulty: 3
+    prompt: The historic city of Timbuktu is in which West African country?
+    answer: Mali
+    distractors: [Senegal, Niger, Burkina Faso]
+    fact: A trading city on the Niger bend and a centre of manuscript libraries, some of which were smuggled out and hidden when the city was occupied in 2012. It has stood for the ends of the earth in English since the 1800s.
+    source: Open Trivia Database (opentdb.com)
+    license: CC BY-SA 4.0
+
+  - id: dec1-040
+    category: geography
+    difficulty: 3
+    prompt: Which country has the most historically active volcanoes?
+    answer: Indonesia
+    distractors: [Japan, The United States, Chile]
+    fact: Around 130, strung along the subduction zone that formed the archipelago. Tambora in 1815 and Krakatoa in 1883 were both Indonesian, and the first caused a year with no summer in Europe and New England.
+    source: Open Trivia Database (opentdb.com)
+    license: CC BY-SA 4.0
+
+  - id: dec1-041
+    category: geography
+    difficulty: 3
+    prompt: What is the smallest country in South America by area?
+    answer: Suriname
+    distractors: [Uruguay, Guyana, Ecuador]
+    fact: A former Dutch colony, independent in 1975, and the only country in the Americas where Dutch is the official language. Most of the population lives on the coastal strip; the interior is rainforest.
+    era: 1970s
+    source: Open Trivia Database (opentdb.com)
+    license: CC BY-SA 4.0
+
+  - id: dec1-042
+    category: geography
+    difficulty: 4
+    prompt: Which country does France share its longest land border with?
+    answer: Brazil
+    distractors: [Spain, Germany, Switzerland]
+    fact: French Guiana is not a colony or a territory but a department of France, as much a part of it as Normandy, so its 450-mile frontier with Brazil is a French border. The euro is the currency and the European Space Agency launches from there.
+    source: Open Trivia Database (opentdb.com)
+    license: CC BY-SA 4.0
+
+  # ---- Business & Economics ----
+  - id: dec1-043
+    category: business-economics
+    difficulty: 2
+    prompt: Which airline did Richard Branson launch in 1984?
+    answer: Virgin Atlantic
+    distractors: [Laker Airways, British Caledonian, Air Europe]
+    fact: He started it with one leased 747 while running a record label, having been told by everyone that airlines lose money. Laker had collapsed in 1982, and the other two were gone by the mid-nineties.
+    era: 1980s
+
+  - id: dec1-044
+    category: business-economics
+    difficulty: 3
+    prompt: Which 1985 product change was reversed after 79 days of public revolt?
+    answer: New Coke
+    distractors: [Crystal Pepsi, The Ford Edsel, Tab Clear]
+    fact: Blind taste tests had said people preferred the new formula, and they did, in sips. Nobody had asked how they felt about the old one being taken away. The company got more angry mail over it than over anything in its history.
+    era: 1980s
+
+  - id: dec1-045
+    category: business-economics
+    difficulty: 3
+    prompt: Which Japanese company bought Columbia Pictures in 1989?
+    answer: Sony
+    distractors: [Matsushita, Toshiba, Mitsubishi]
+    fact: 'Three and a half billion dollars, a year after it had bought CBS Records, on the theory that owning the films would sell the machines that played them. Matsushita is the trap: it bought the studio next door, MCA, the following year.'
+    era: 1980s
+
+  - id: dec1-046
+    category: business-economics
+    difficulty: 3
+    prompt: Which Canadian drinks company bought MCA, the parent of Universal Pictures, in 1995?
+    answer: Seagram
+    distractors: [Molson, Labatt, Hiram Walker]
+    fact: The Bronfman family sold a 24 per cent stake in DuPont to pay for it, trading a reliable chemicals dividend for Hollywood. Within five years the drinks business was sold off and the whole thing was broken up by Vivendi.
+    era: 1990s
+
+  - id: dec1-047
+    category: business-economics
+    difficulty: 4
+    prompt: Which British state industry did Margaret Thatcher privatise in 1984 in the largest share sale then made?
+    answer: British Telecom
+    distractors: [British Gas, British Airways, British Steel]
+    fact: 'Four billion pounds, and two million people bought shares, many of whom had never owned any. All three distractors were privatised too, but later: British Gas in 1986, British Airways in 1987, British Steel in 1988.'
+    era: 1980s
+
+  - id: dec1-048
+    category: business-economics
+    difficulty: 4
+    prompt: Which firm did IBM hire to supply the operating system for its 1981 PC?
+    answer: Microsoft
+    distractors: [Lotus, Borland, Ashton-Tate]
+    fact: Microsoft did not have one. It bought a program called QDOS from a Seattle company for 50,000 dollars, renamed it, and crucially kept the right to license it to anyone else. That clause is the foundation of the company.
+    era: 1980s
+
+  # ---- Space & Aviation ----
+  - id: dec1-049
+    category: space-aviation
+    difficulty: 2
+    prompt: Which Space Shuttle flew the programme's first mission in April 1981?
+    answer: Columbia
+    distractors: [Challenger, Discovery, Enterprise]
+    fact: 'Enterprise is the trap: it was a real orbiter that flew glide tests from the back of a 747 but never went to space. Columbia''s first flight was the only time a new American spacecraft carried a crew on its maiden launch.'
+    era: 1980s
+
+  - id: dec1-050
+    category: space-aviation
+    difficulty: 3
+    prompt: Which American aircraft, first flown in 1981, was shaped to be invisible to radar?
+    answer: The F-117 Nighthawk
+    distractors: [The B-2 Spirit, The SR-71 Blackbird, The F-15 Eagle]
+    fact: The Air Force denied it existed until November 1988, by which time it had been flying at night out of Nevada for seven years. Its flat panels were a consequence of 1970s computers being unable to model curves.
+    era: 1980s
+
+  - id: dec1-051
+    category: space-aviation
+    difficulty: 3
+    prompt: Which country built the Space Shuttle's robotic arm, first flown in 1981?
+    answer: Canada
+    distractors: [Japan, West Germany, The United Kingdom]
+    fact: NASA called it the Canadarm and said so on every mission, which is the cheapest advertising a country ever bought. It was Canada's price of admission to the programme and put a maple leaf in orbit for thirty years.
+    era: 1980s
+
+  - id: dec1-052
+    category: space-aviation
+    difficulty: 3
+    prompt: Which two planets did Voyager 2 reach in 1986 and 1989?
+    answer: Uranus and Neptune
+    distractors: [Jupiter and Saturn, Saturn and Uranus, Neptune and Pluto]
+    fact: It remains the only spacecraft to have visited either. Jupiter and Saturn it had already passed in 1979 and 1981, and the alignment that allowed all four was the reason for the mission's timing.
+    era: 1980s
+
+  - id: dec1-053
+    category: space-aviation
+    difficulty: 4
+    prompt: Which airliner entered service in 1988 as the first with digital fly-by-wire controls?
+    answer: The Airbus A320
+    distractors: [The Boeing 757, The McDonnell Douglas MD-11, The Fokker 100]
+    fact: 'No control column: a sidestick, and computers that refuse to let the aircraft be flown outside its limits. Pilots argued about that for a decade, and every airliner designed since has done the same thing.'
+    era: 1980s
+
+  - id: dec1-054
+    category: space-aviation
+    difficulty: 4
+    prompt: What failed on the Space Shuttle Challenger in January 1986?
+    answer: A seal on a solid rocket booster
+    distractors: [A main engine turbopump, The external tank insulation, A hydraulic actuator]
+    fact: An O-ring stiffened by an overnight freeze. Engineers at the contractor had argued for a delay the evening before and were overruled. Richard Feynman demonstrated the physics at the inquiry with a glass of iced water.
+    era: 1980s
+
+  # ---- Food & Drink ----
+  - id: dec1-055
+    category: food-drink
+    difficulty: 2
+    prompt: At which 1976 tasting did French judges rank California wines above Bordeaux and Burgundy?
+    answer: The Judgment of Paris
+    distractors: [The Concours de Macon, The Vinexpo trial, The Beaune Classification]
+    fact: Blind tasting, French judges, and a single journalist present. A Napa chardonnay and a Napa cabernet won their flights. Several judges demanded their scorecards back, and the French wine press ignored it for years.
+    era: 1970s
+
+  - id: dec1-056
+    category: food-drink
+    difficulty: 2
+    prompt: Which pasta shape's name means 'little tongues'?
+    answer: Linguine
+    distractors: [Penne, Farfalle, Orzo]
+    fact: Flat and narrow, from Liguria, where it is traditionally served with pesto. Penne means pens, farfalle means butterflies and orzo means barley, which is a grain it only resembles.
+    era: ""
+
+  - id: dec1-057
+    category: food-drink
+    difficulty: 3
+    prompt: Which cooking movement of the 1970s favoured shorter cooking and lighter sauces?
+    answer: Nouvelle cuisine
+    distractors: [Cuisine bourgeoise, Haute cuisine, Cuisine minceur]
+    fact: Named by two critics in 1973 who wrote ten commandments for it. It threw out flour-thickened sauces and long braises. Cuisine minceur was one chef's slimming version of it, which is why that one is hard to rule out.
+    era: 1970s
+
+  - id: dec1-058
+    category: food-drink
+    difficulty: 3
+    prompt: Which 1982 launch was the first product in 96 years to carry the Coca-Cola name?
+    answer: Diet Coke
+    distractors: [Tab, Fresca, Cherry Coke]
+    fact: The company had guarded the name since 1886 and put its diet drink out as Tab in 1963 rather than risk it. Diet Coke outsold Tab within a year and became the third best-selling soft drink in America.
+    era: 1980s
+
+  - id: dec1-059
+    category: food-drink
+    difficulty: 3
+    prompt: The 1855 classification into five growths ranks the châteaux of which French region?
+    answer: Bordeaux
+    distractors: [Burgundy, The Rhône, Champagne]
+    fact: 'Drawn up for the Paris Exposition by ranking what the wines already sold for, and almost unchanged since. One estate has been promoted in 170 years: Mouton Rothschild, in 1973, after decades of lobbying.'
+    era: ""
+
+  - id: dec1-060
+    category: food-drink
+    difficulty: 4
+    prompt: Which grape makes up the bulk of a Chianti?
+    answer: Sangiovese
+    distractors: [Nebbiolo, Barbera, Montepulciano]
+    fact: Required to be at least 70 per cent, and 80 since 1996. Nebbiolo is the Piedmont grape behind Barolo, which is the one well-read guessers reach for first. The straw-covered flask was abandoned as it made the wine look cheap.
+    era: ""

@@ -1,0 +1,569 @@
+# Mar2
+#
+# Season set 7 of 7. Ten categories of six: one night at ten questions per
+# round. Weighted to 1975-1996, difficulty 12/30/18.
+#
+# Four Canadian subjects in four different categories, each reachable by an
+# American who was paying attention at the time.
+pack:
+  id: mar2
+  name: Mar2
+  audience: 35-75
+  created: 2026-12-02
+  origin: generated
+  model: claude-opus-5 (Claude Code session)
+  reviewedBy: "UNREVIEWED - answers and facts checked by the authoring session only; no human review yet"
+  notes: >-
+    Season set 7 of 7. Era-shifted to 1975-1996. All 60 written here. See
+    docs/SEASON-SETS.md.
+
+questions:
+  # ---- Popular Music 1955-1995 ----
+  - id: mar2-001
+    category: music-popular
+    difficulty: 2
+    prompt: Which 1978 film musical paired John Travolta with Olivia Newton-John?
+    answer: Grease
+    distractors: [Xanadu, Staying Alive, Hair]
+    fact: Both leads were well past school age; Newton-John was 29 and asked for a screen test because she thought she looked too old. It was the highest-grossing musical film for two decades.
+    era: 1970s
+
+  - id: mar2-002
+    category: music-popular
+    difficulty: 3
+    prompt: Which 1981 album was Phil Collins' first away from Genesis?
+    answer: Face Value
+    distractors: [No Jacket Required, But Seriously, Dance into the Light]
+    fact: Written after his marriage ended, which is where 'In the Air Tonight' comes from. The drum sound on it was an accident of a studio talkback microphone and was copied on records for the next ten years.
+    era: 1980s
+
+  - id: mar2-003
+    category: music-popular
+    difficulty: 3
+    prompt: Which 1984 album made Madonna a star beyond the dance charts?
+    answer: Like a Virgin
+    distractors: [True Blue, Erotica, Bedtime Stories]
+    fact: Her second record and the first by a woman to sell five million in America. Her performance of the title track at the first MTV awards, in a wedding dress, is what everybody remembers rather than the album.
+    era: 1980s
+
+  - id: mar2-004
+    category: music-popular
+    difficulty: 3
+    prompt: Which band took a 1958 Ritchie Valens song to number one in 1987?
+    answer: Los Lobos
+    distractors: [Santana, Miami Sound Machine, The Gipsy Kings]
+    fact: '''La Bamba'', recorded for a film about Valens'' short life. It is the only Spanish-language song ever to top the American chart, and the band had been playing weddings in East Los Angeles for a decade.'
+    era: 1980s
+
+  - id: mar2-005
+    category: music-popular
+    difficulty: 4
+    prompt: Which act had a Grammy withdrawn in 1990 for not having sung on its own record?
+    answer: Milli Vanilli
+    distractors: [Black Box, C+C Music Factory, Technotronic]
+    fact: A tape jammed during a live broadcast and repeated one line, and the producer admitted the rest within months. It is the only time the Recording Academy has taken an award back. Both performers had wanted to sing and been refused.
+    era: 1990s
+
+  - id: mar2-006
+    category: music-popular
+    difficulty: 4
+    prompt: Which 1980 album paired Talking Heads with Brian Eno and West African rhythm?
+    answer: Remain in Light
+    distractors: [Fear of Music, Speaking in Tongues, My Life in the Bush of Ghosts]
+    fact: Built from looped single-chord grooves with the parts layered on top, which is nothing like how a rock band had worked. The last distractor is Eno and David Byrne's own record from the following year.
+    era: 1980s
+
+  # ---- Classic Film & Television ----
+  - id: mar2-007
+    category: film-tv
+    difficulty: 2
+    prompt: Which 1993 film had a weatherman living the same day over and over?
+    answer: Groundhog Day
+    distractors: [Peggy Sue Got Married, Defending Your Life, Multiplicity]
+    fact: The script never explains why it happens and an early draft had a jilted ex-girlfriend's curse, which was cut as unnecessary. Theologians and Buddhists have both claimed it. Punxsutawney scenes were shot in Illinois.
+    era: 1990s
+
+  - id: mar2-008
+    category: film-tv
+    difficulty: 3
+    prompt: Which Montreal-born actor played Captain Kirk?
+    answer: William Shatner
+    distractors: [Leslie Nielsen, Lorne Greene, Raymond Burr]
+    fact: He trained at the Stratford Shakespeare Festival in Ontario before television. All three distractors are Canadians who became American television fixtures, which is what makes them hard to rule out.
+    era: 1960s
+
+  - id: mar2-009
+    category: film-tv
+    difficulty: 3
+    prompt: Which 1992 western won Best Picture for its star and director?
+    answer: Unforgiven
+    distractors: [Pale Rider, Open Range, Tombstone]
+    fact: He had held the script for years waiting until he was old enough for the part. He dedicated the Oscar to Sergio Leone and Don Siegel, the two directors who had made him, and has not made another western since.
+    era: 1990s
+
+  - id: mar2-010
+    category: film-tv
+    difficulty: 3
+    prompt: Which 1983 television film showed a nuclear attack on Kansas?
+    answer: The Day After
+    distractors: [Threads, Testament, Special Bulletin]
+    fact: ABC ran a discussion panel straight afterwards and advised parents not to let children watch alone. Reagan wrote in his diary that it left him greatly depressed, and he cited it four years later over the missile treaty.
+    era: 1980s
+
+  - id: mar2-011
+    category: film-tv
+    difficulty: 4
+    prompt: Which 1991 sequel's villain was a computer-generated figure of liquid metal?
+    answer: Terminator 2
+    distractors: [The Abyss, Death Becomes Her, Lawnmower Man]
+    fact: About five minutes of computer imagery in a two-hour film, at a cost of roughly six million dollars, and it changed what studios believed was possible. The same team had done the water creature in The Abyss two years earlier.
+    era: 1990s
+
+  - id: mar2-012
+    category: film-tv
+    difficulty: 4
+    prompt: Which 1985 series put a bickering pair in charge of a detective agency?
+    answer: Moonlighting
+    distractors: [Remington Steele, Hart to Hart, Scarecrow and Mrs. King]
+    fact: Scripts ran to a hundred pages against the usual sixty because the two leads talked over each other, and it went off the air late more than once. Bruce Willis was a bartender when he was cast.
+    era: 1980s
+
+  # ---- Consumer Electronics ----
+  - id: mar2-013
+    category: consumer-electronics
+    difficulty: 2
+    prompt: Which television feature let a viewer watch a second channel in a corner of the screen?
+    answer: Picture-in-picture
+    distractors: [Split screen, Teletext, Closed captioning]
+    fact: It needed a second tuner inside the set, which is why it was a premium feature for years. Its main documented use was watching sport during something a spouse had chosen.
+    era: 1980s
+
+  - id: mar2-014
+    category: consumer-electronics
+    difficulty: 3
+    prompt: Which 1983 machine was the first portable fully compatible with the IBM PC?
+    answer: The Compaq Portable
+    distractors: [The Osborne 1, The Kaypro 10, The IBM Portable PC]
+    fact: Twenty-eight pounds, and the company reverse-engineered IBM's start-up software in a clean room so it could not be accused of copying. It took 111 million dollars in its first year, a record for an American start-up.
+    era: 1980s
+
+  - id: mar2-015
+    category: consumer-electronics
+    difficulty: 3
+    prompt: Which 1985 Nintendo accessory let players aim at the television screen?
+    answer: The Zapper
+    distractors: [The Power Glove, The Power Pad, R.O.B.]
+    fact: It worked by the screen flashing a white box and the gun timing when its sensor saw light, which is why it does not work on a modern flat television at all. It came bundled with Duck Hunt.
+    era: 1980s
+
+  - id: mar2-016
+    category: consumer-electronics
+    difficulty: 3
+    prompt: Which 1993 format put a feature film on discs the size of a compact disc?
+    answer: Video CD
+    distractors: [LaserDisc, DVD, CD-i]
+    fact: Two discs per film and a picture no better than videotape, so it went nowhere in America or Europe. In Asia it was enormous, because the players were cheap and the discs easy to copy.
+    era: 1990s
+
+  - id: mar2-017
+    category: consumer-electronics
+    difficulty: 4
+    prompt: Which 1981 British computer sold for under a hundred pounds and had a membrane keyboard?
+    answer: The ZX81
+    distractors: [The BBC Micro, The Dragon 32, The Oric-1]
+    fact: One kilobyte of memory, a plug-in pack for sixteen more that fell out if the desk was knocked, and no sound. A million and a half were sold, and a generation of British programmers learned on it.
+    era: 1980s
+
+  - id: mar2-018
+    category: consumer-electronics
+    difficulty: 4
+    prompt: Which 1990 Sega handheld had a colour screen and ran on six AA batteries?
+    answer: The Game Gear
+    distractors: [The Atari Lynx, The TurboExpress, The Nintendo Game Boy]
+    fact: Three to five hours per set of batteries, against thirty for its grey rival, and a backlight that drank most of it. It was essentially a portable Master System, which gave it a large library straight away and did not save it.
+    era: 1990s
+
+  # ---- Computers & The Internet ----
+  - id: mar2-019
+    category: computers-internet
+    difficulty: 2
+    prompt: Which language was added to web browsers in 1995 to make pages interactive?
+    answer: JavaScript
+    distractors: [Java, Perl, VBScript]
+    fact: 'Written in about ten days at Netscape and named to borrow the other language''s publicity, which has confused people ever since: the two are unrelated. It is now in every browser on earth.'
+    era: 1990s
+
+  - id: mar2-020
+    category: computers-internet
+    difficulty: 3
+    prompt: Which 1987 Apple program let people build small linked applications from stacks of cards?
+    answer: HyperCard
+    distractors: [AppleWorks, Visual Basic, Director]
+    fact: Given away free with every Macintosh. Its author has said it was hypertext without the network, and the man who later invented the web cited it. Myst was built in it.
+    era: 1980s
+
+  - id: mar2-021
+    category: computers-internet
+    difficulty: 3
+    prompt: Which 1986 standard let disks, scanners and printers share one cable chain?
+    answer: SCSI
+    distractors: [IDE, Centronics, RS-232]
+    fact: Up to seven devices daisy-chained off one port, which is why Macintoshes of the period had a single wide connector doing everything. Getting the chain's terminator and device numbers right was a dark art.
+    era: 1980s
+
+  - id: mar2-022
+    category: computers-internet
+    difficulty: 3
+    prompt: Which service put more American households online than any other before the web?
+    answer: America Online
+    distractors: [CompuServe, Prodigy, Delphi]
+    fact: It mailed out so many free trial floppy disks and then CDs that at one point a reported half of all CDs produced worldwide were theirs. People used the disks as coasters, which the company counted as brand awareness.
+    era: 1990s
+
+  - id: mar2-023
+    category: computers-internet
+    difficulty: 4
+    prompt: Which 1993 Adobe format made a document look the same on any machine or printer?
+    answer: PDF
+    distractors: [PostScript, RTF, DjVu]
+    fact: It grew out of the page language the same company already sold, with the fonts and layout carried inside the file. It was slow to catch on because the reader cost money, and took off once that was free.
+    era: 1990s
+
+  - id: mar2-024
+    category: computers-internet
+    difficulty: 4
+    prompt: Which 1994 Netscape protocol first let a browser send a card number safely?
+    answer: SSL
+    distractors: [PGP, SSH, IPsec]
+    fact: It is what the padlock means, and the reason online shops exist. The first version was broken almost immediately, the second within a year, and the third, from 1996, held up long enough to be renamed and standardised.
+    era: 1990s
+
+  # ---- Sports ----
+  - id: mar2-025
+    category: sports
+    difficulty: 2
+    prompt: Which boxer regained the heavyweight title in 1994 at the age of 45?
+    answer: George Foreman
+    distractors: [Larry Holmes, Evander Holyfield, Riddick Bowe]
+    fact: Twenty years after losing it, and he knocked out an opponent nineteen years younger in the tenth. He had spent a decade as a preacher, came back at 38 to fund a youth centre, and sold a great many grills afterwards.
+    era: 1990s
+
+  - id: mar2-026
+    category: sports
+    difficulty: 3
+    prompt: Who won the 1989 French Open at seventeen, the youngest male major champion?
+    answer: Michael Chang
+    distractors: [Pete Sampras, Jim Courier, Andre Agassi]
+    fact: He beat Lendl in the fourth round while cramping so badly he served underarm and ate bananas between points. He is still the youngest man to win a major, and he never reached another final.
+    era: 1980s
+
+  - id: mar2-027
+    category: sports
+    difficulty: 3
+    prompt: Which American figure skater was attacked with a baton in January 1994?
+    answer: Nancy Kerrigan
+    distractors: [Tonya Harding, Debi Thomas, Rosalynn Sumners]
+    fact: Arranged by the ex-husband of a rival, which came out within a week. Both women skated at the Olympics a month later; Kerrigan took silver, Harding finished eighth, and the free skate drew the third largest American television audience ever.
+    era: 1990s
+
+  - id: mar2-028
+    category: sports
+    difficulty: 3
+    prompt: What was the 1992 American Olympic basketball squad nicknamed?
+    answer: The Dream Team
+    distractors: [The Fab Five, The Redeem Team, The Showtime Squad]
+    fact: The first games open to NBA professionals. They won by an average of 44 points, never called a time-out, and opposing players queued to be photographed with them after being beaten.
+    era: 1990s
+
+  - id: mar2-029
+    category: sports
+    difficulty: 4
+    prompt: Which golfer lost a six-shot final-round lead at the 1996 Masters?
+    answer: Greg Norman
+    distractors: [Tom Lehman, Colin Montgomerie, Davis Love III]
+    fact: He shot 78 while Nick Faldo shot 67, an eleven-shot swing in a day. Faldo hugged him on the last green and said he did not know what to say. Norman led majors going into the final round more often than he won them.
+    era: 1990s
+
+  - id: mar2-030
+    category: sports
+    difficulty: 4
+    prompt: Which tennis player was stabbed on court during a 1993 match in Hamburg?
+    answer: Monica Seles
+    distractors: [Steffi Graf, Gabriela Sabatini, Jana Novotna]
+    fact: By a spectator who said he wanted her rival back at number one. She was 19 and had won eight of the previous nine majors; she was away from the game for two years and the attacker served no prison sentence.
+    era: 1990s
+
+  # ---- The Twentieth Century ----
+  - id: mar2-031
+    category: history-20c
+    difficulty: 2
+    prompt: Which American vice-president resigned in 1973 over corruption charges?
+    answer: Spiro Agnew
+    distractors: [Nelson Rockefeller, Hubert Humphrey, Walter Mondale]
+    fact: He pleaded no contest to tax evasion over kickbacks from his time as governor of Maryland, and left office the same afternoon. His replacement became president ten months later without an election.
+    era: 1970s
+
+  - id: mar2-032
+    category: history-20c
+    difficulty: 3
+    prompt: Which Canadian amputee ran most of the way across his country in 1980 for cancer research?
+    answer: Terry Fox
+    distractors: [Rick Hansen, Steve Fonyo, Jacques Plante]
+    fact: Three thousand three hundred miles in 143 days on an artificial leg, at close to a marathon a day, before the cancer reached his lungs and stopped him near Thunder Bay. He died at 22. The annual run named for him now takes place in dozens of countries.
+    era: 1980s
+
+  - id: mar2-033
+    category: history-20c
+    difficulty: 3
+    prompt: Which American cabinet department was created in 1977 after the oil shocks?
+    answer: The Department of Energy
+    distractors: [The Environmental Protection Agency, The Department of Transportation, The Department of the Interior]
+    fact: 'It absorbed the nuclear weapons programme along with energy policy, which is why most of its budget has nothing to do with oil. The Environmental Protection Agency is the trap: it already existed, from 1970, and is not a department.'
+    era: 1970s
+
+  - id: mar2-034
+    category: history-20c
+    difficulty: 3
+    prompt: Which 1974 Portuguese revolution was named after flowers put in soldiers' rifles?
+    answer: The Carnation Revolution
+    distractors: [The Velvet Revolution, The Rose Revolution, The Orange Revolution]
+    fact: A military coup against a 48-year dictatorship, with almost no shooting. It ended Europe's last colonial empire within two years, which is where the independence of Angola and Mozambique comes from.
+    era: 1970s
+
+  - id: mar2-035
+    category: history-20c
+    difficulty: 4
+    prompt: Which New York building had a truck bomb detonated in its garage in 1993?
+    answer: The World Trade Center
+    distractors: [The Empire State Building, Grand Central Terminal, The United Nations headquarters]
+    fact: Six died and about a thousand were hurt. The intention was to topple one tower into the other; it blew a hole several floors deep instead. The ringleader was traced because an accomplice went back for the rental deposit on the van.
+    era: 1990s
+
+  - id: mar2-036
+    category: history-20c
+    difficulty: 4
+    prompt: Which 1985 American benefit concert followed Live Aid, for a different cause?
+    answer: Farm Aid
+    distractors: [Hands Across America, The No Nukes concerts, Comic Relief]
+    fact: Willie Nelson organised it six weeks after Live Aid, in Illinois, after Bob Dylan said on stage at the earlier concert that some of the money should go to American farmers losing their land. It has run almost every year since.
+    era: 1980s
+
+  # ---- The Natural World ----
+  - id: mar2-037
+    category: natural-world
+    difficulty: 2
+    prompt: What is a young eel called?
+    answer: An elver
+    distractors: [A fry, A smolt, A alevin]
+    fact: They hatch in the Sargasso Sea and drift to European and American rivers as transparent glass eels before becoming elvers. Nobody has ever seen two adult eels breed, anywhere, which is why the life cycle took until the 1920s to work out.
+    era: ""
+
+  - id: mar2-038
+    category: natural-world
+    difficulty: 2
+    prompt: What is the study of insects called?
+    answer: Entomology
+    distractors: [Etymology, Herpetology, Ichthyology]
+    fact: Etymology is the trap and is the study of word origins, which is a mistake even scientists make in print. Herpetology is reptiles and amphibians, ichthyology fish.
+    era: ""
+
+  - id: mar2-039
+    category: natural-world
+    difficulty: 3
+    prompt: Which mammal holds the record for the deepest and longest dive?
+    answer: Cuvier's beaked whale
+    distractors: [The sperm whale, The elephant seal, The narwhal]
+    fact: Nearly two miles down and over three and a half hours on one breath. The sperm whale is the one everybody picks and goes about half as deep. They collapse their lungs and run on oxygen stored in muscle.
+    era: ""
+
+  - id: mar2-040
+    category: natural-world
+    difficulty: 3
+    prompt: Which insect order contains bees, wasps and ants?
+    answer: Hymenoptera
+    distractors: [Diptera, Orthoptera, Hemiptera]
+    fact: Greek for membrane wings. It includes almost every social insect and the great majority of parasitic ones, and there are probably more species in it than in any other order including the beetles.
+    era: ""
+
+  - id: mar2-041
+    category: natural-world
+    difficulty: 3
+    prompt: Which layer of the atmosphere contains almost all weather?
+    answer: The troposphere
+    distractors: [The stratosphere, The mesosphere, The thermosphere]
+    fact: About seven miles thick at the poles and eleven at the equator, and it holds roughly 80 per cent of the atmosphere's mass. Airliners climb to the top of it specifically to get above the weather.
+    era: ""
+
+  - id: mar2-042
+    category: natural-world
+    difficulty: 4
+    prompt: Which animal can revert from an adult back to an earlier stage of its life cycle?
+    answer: A jellyfish
+    distractors: [A starfish, A flatworm, An axolotl]
+    fact: One small species turns its adult body back into the polyp it grew from when it is starved or injured, and can repeat it, which is why it is called the immortal jellyfish. It still gets eaten.
+    era: ""
+
+  # ---- Physics & Chemistry ----
+  - id: mar2-043
+    category: physics-chemistry
+    difficulty: 2
+    prompt: Which instrument measures atmospheric pressure?
+    answer: A barometer
+    distractors: [A hygrometer, An anemometer, A manometer]
+    fact: Torricelli made the first in 1643 by inverting a tube of mercury in a dish and finding it stopped falling at about 30 inches. A hygrometer measures humidity and an anemometer wind speed.
+    era: ""
+
+  - id: mar2-044
+    category: physics-chemistry
+    difficulty: 3
+    prompt: Which is the lightest metal?
+    answer: Lithium
+    distractors: [Aluminium, Magnesium, Beryllium]
+    fact: Light enough to float on water, which it then reacts with. It is third in the periodic table, behind two gases, and it is in the batteries of almost everything portable.
+    era: ""
+
+  - id: mar2-045
+    category: physics-chemistry
+    difficulty: 3
+    prompt: Which law states that energy can be neither created nor destroyed?
+    answer: The first law of thermodynamics
+    distractors: [The second law of thermodynamics, Hooke's law, The law of definite proportions]
+    fact: The second law is the one about disorder increasing, and is why a perpetual motion machine fails even though the first law alone would allow one.
+    era: ""
+
+  - id: mar2-046
+    category: physics-chemistry
+    difficulty: 3
+    prompt: Which particle has no charge, almost no mass, and passes through matter almost untouched?
+    answer: The neutrino
+    distractors: [The photon, The positron, The graviton]
+    fact: About sixty billion from the sun cross every square centimetre of you each second. Detecting them needs tanks of fluid in deep mines, and the ones that arrive from the sun come out a few minutes after being made, while light takes 100,000 years to escape the core.
+    era: ""
+
+  - id: mar2-047
+    category: physics-chemistry
+    difficulty: 4
+    prompt: Which effect lets light falling on a metal produce an electric current?
+    answer: The photoelectric effect
+    distractors: [The piezoelectric effect, The Seebeck effect, The Hall effect]
+    fact: Einstein's explanation of it, not relativity, is what his Nobel Prize was for. It only works above a threshold colour however bright the light, which is the observation that forced physics to accept light as particles.
+    era: ""
+
+  - id: mar2-048
+    category: physics-chemistry
+    difficulty: 4
+    prompt: Which unit measures the biological effect of a radiation dose?
+    answer: The sievert
+    distractors: [The becquerel, The gray, The curie]
+    fact: The gray is the energy absorbed; the sievert weights it for how much harm that kind of radiation actually does to tissue. A becquerel counts decays per second. A sievert is a very large dose, so readings come in millis and micros.
+    era: ""
+
+  # ---- Business & Economics ----
+  - id: mar2-049
+    category: business-economics
+    difficulty: 2
+    prompt: Which luxury brand did Toyota launch in 1989?
+    answer: Lexus
+    distractors: [Acura, Infiniti, Scion]
+    fact: 'Built because voluntary export limits capped the number of cars Japan could ship to America, so the money was in sending dearer ones. Acura is the trap: Honda''s version, three years earlier, and Infiniti was Nissan''s, the same year.'
+    era: 1980s
+
+  - id: mar2-050
+    category: business-economics
+    difficulty: 3
+    prompt: Which Canadian chain, founded by a hockey player, outnumbers McDonald's in its own country?
+    answer: Tim Hortons
+    distractors: [Second Cup, Country Style, Mr. Sub]
+    fact: A defenceman who played for Toronto and Buffalo opened the first shop in Hamilton in 1964 and died in a car crash ten years later. There are more of its outlets per head in Canada than of any restaurant chain in any country.
+    era: ""
+
+  - id: mar2-051
+    category: business-economics
+    difficulty: 3
+    prompt: Which 1989 merger created the largest media company in the world?
+    answer: Time Warner
+    distractors: [Viacom and Paramount, Disney and ABC, News Corporation and Fox]
+    fact: A magazine publisher and a film studio, fourteen billion dollars, and it took on so much debt that the promised benefits never arrived. The other three combinations all happened too, later in the decade or after.
+    era: 1980s
+
+  - id: mar2-052
+    category: business-economics
+    difficulty: 3
+    prompt: Which 1992 agreement opened trade between Canada, Mexico and the United States?
+    answer: NAFTA
+    distractors: [GATT, The Auto Pact, Mercosur]
+    fact: 'Signed in 1992 and in force from 1994. The Auto Pact is the trap: a Canada-US deal from 1965 that had already made the car industry continental, and which this replaced.'
+    era: 1990s
+
+  - id: mar2-053
+    category: business-economics
+    difficulty: 4
+    prompt: Which Federal Reserve chairman pushed American interest rates above 20 per cent to break inflation?
+    answer: Paul Volcker
+    distractors: [Arthur Burns, Alan Greenspan, William Miller]
+    fact: Appointed in 1979 with inflation near 14 per cent. The recession that followed was the worst since the 1930s, farmers drove tractors to his building in protest, and inflation was down to 3 per cent by 1983.
+    era: 1980s
+
+  - id: mar2-054
+    category: business-economics
+    difficulty: 4
+    prompt: At the height of Japan's bubble economy, Mitsubishi Estate took a controlling stake in which New York landmark?
+    answer: Rockefeller Center
+    distractors: [The Chrysler Building, Madison Square Garden, The Waldorf Astoria]
+    fact: Eight hundred and forty-six million dollars for 51 per cent in 1989, and it became the symbol of Japanese money buying America. The property went into bankruptcy protection within six years and was sold back.
+    era: 1980s
+
+  # ---- Food & Drink ----
+  - id: mar2-055
+    category: food-drink
+    difficulty: 2
+    prompt: Which Quebec dish layers chips with cheese curds and gravy?
+    answer: Poutine
+    distractors: [Tourtiere, Smoked meat, Beavertails]
+    fact: It appeared in rural Quebec diners in the late 1950s and several towns still claim to have invented it. The curds have to squeak, and the gravy has to be hot enough to soften them without melting them flat.
+    era: ""
+
+  - id: mar2-056
+    category: food-drink
+    difficulty: 2
+    prompt: Which fruit is the main ingredient of guacamole?
+    answer: The avocado
+    distractors: [The tomatillo, The papaya, The chayote]
+    fact: Botanically a single-seeded berry. The name comes through Spanish from a Nahuatl word, and the dish's name means roughly avocado sauce in the same language. Almost every one sold commercially is one cultivar, grown from grafts of a single 1920s tree.
+    era: ""
+
+  - id: mar2-057
+    category: food-drink
+    difficulty: 3
+    prompt: Which Italian rice dish is made by adding stock a little at a time while stirring?
+    answer: Risotto
+    distractors: [Paella, Pilaf, Congee]
+    fact: 'The stirring knocks starch off the grains and makes the sauce, which is why the rice has to be a short round variety. Paella is the trap: Spanish, and you must not stir it at all.'
+    era: ""
+
+  - id: mar2-058
+    category: food-drink
+    difficulty: 3
+    prompt: Which cut of beef comes from the animal's diaphragm muscle?
+    answer: Skirt steak
+    distractors: [Flank steak, Hanger steak, Flat iron]
+    fact: The hanger is the trap and is the other half of the same diaphragm, which butchers often kept for themselves. Skirt was cheap until fajitas became popular in the 1980s, and then it was not.
+    era: ""
+
+  - id: mar2-059
+    category: food-drink
+    difficulty: 3
+    prompt: Which Californian wine grape was shown by DNA testing to be Italy's Primitivo?
+    answer: Zinfandel
+    distractors: [Petite Sirah, Barbera, Carignan]
+    fact: Both turned out to be a Croatian variety, taken to America in the 1820s and renamed. It is the grape behind both the biggest red wines in California and the sweet pink stuff that paid for the vineyards.
+    era: ""
+
+  - id: mar2-060
+    category: food-drink
+    difficulty: 4
+    prompt: Which Korean fermented vegetable dish was traditionally matured in buried jars?
+    answer: Kimchi
+    distractors: [Sauerkraut, Tsukemono, Pao cai]
+    fact: Earthenware jars sunk in the ground to hold a steady cool temperature through the winter, which is what a dedicated kimchi refrigerator now imitates. There are hundreds of regional versions and chilli only arrived in the recipe in the 1600s.
+    era: ""

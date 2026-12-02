@@ -1,0 +1,181 @@
+{
+  "packId": "jan2",
+  "audience": "35-75",
+  "batches": [
+    {
+      "category": "music-popular",
+      "count": 3,
+      "difficulties": [
+        2,
+        3,
+        3
+      ],
+      "source": "opentdb"
+    },
+    {
+      "category": "music-popular",
+      "count": 3,
+      "difficulties": [
+        4,
+        4,
+        3
+      ],
+      "source": "claude",
+      "guidance": "This set is for a room where the oldest players keep winning. Weight everything to 1975-1996, the window in which a player now aged 55 to 65 was between 10 and 25. Prefer what someone living through that window noticed at the time over what a long life of reading supplies. Nothing whose centre of gravity sits before 1960. Difficulty is unchanged: these should be exactly as hard as the rest of the bank. Album rock, disco, Motown late in its run, the singer-songwriters, and MTV's first decade. Nothing after 1996. Include exactly 1 question(s) whose subject is Canadian. Hard constraint: an American who followed North American news, sport, music and film at the time must have a real chance at it. No provincial politics, no CFL detail, no Canadian-only television, no brand that never sold south of the border. Prefer subjects that were news on both sides of the border."
+    },
+    {
+      "category": "film-tv",
+      "count": 4,
+      "difficulties": [
+        2,
+        3,
+        3,
+        3
+      ],
+      "source": "opentdb"
+    },
+    {
+      "category": "film-tv",
+      "count": 2,
+      "difficulties": [
+        4,
+        4
+      ],
+      "source": "claude",
+      "guidance": "This set is for a room where the oldest players keep winning. Weight everything to 1975-1996, the window in which a player now aged 55 to 65 was between 10 and 25. Prefer what someone living through that window noticed at the time over what a long life of reading supplies. Nothing whose centre of gravity sits before 1960. Difficulty is unchanged: these should be exactly as hard as the rest of the bank. The blockbuster era and the last decade of the network television monoculture, 1975-1996."
+    },
+    {
+      "category": "consumer-electronics",
+      "count": 6,
+      "difficulties": [
+        2,
+        3,
+        3,
+        3,
+        4,
+        4
+      ],
+      "source": "claude",
+      "guidance": "This set is for a room where the oldest players keep winning. Weight everything to 1975-1996, the window in which a player now aged 55 to 65 was between 10 and 25. Prefer what someone living through that window noticed at the time over what a long life of reading supplies. Nothing whose centre of gravity sits before 1960. Difficulty is unchanged: these should be exactly as hard as the rest of the bank. The VCR, the Walkman, the CD, the camcorder, the cordless phone, the answering machine, and the formats that lost."
+    },
+    {
+      "category": "computers-internet",
+      "count": 4,
+      "difficulties": [
+        2,
+        3,
+        3,
+        3
+      ],
+      "source": "opentdb"
+    },
+    {
+      "category": "computers-internet",
+      "count": 2,
+      "difficulties": [
+        4,
+        4
+      ],
+      "source": "claude",
+      "guidance": "This set is for a room where the oldest players keep winning. Weight everything to 1975-1996, the window in which a player now aged 55 to 65 was between 10 and 25. Prefer what someone living through that window noticed at the time over what a long life of reading supplies. Nothing whose centre of gravity sits before 1960. Difficulty is unchanged: these should be exactly as hard as the rest of the bank. The home computer era through the early web, roughly 1977-1996: the 8-bit machines, the PC clones, dial-up, Mosaic."
+    },
+    {
+      "category": "sports",
+      "count": 4,
+      "difficulties": [
+        2,
+        3,
+        3,
+        3
+      ],
+      "source": "opentdb"
+    },
+    {
+      "category": "sports",
+      "count": 2,
+      "difficulties": [
+        4,
+        4
+      ],
+      "source": "claude",
+      "guidance": "This set is for a room where the oldest players keep winning. Weight everything to 1975-1996, the window in which a player now aged 55 to 65 was between 10 and 25. Prefer what someone living through that window noticed at the time over what a long life of reading supplies. Nothing whose centre of gravity sits before 1960. Difficulty is unchanged: these should be exactly as hard as the rest of the bank. The dynasties, records and single moments of 1975-1996."
+    },
+    {
+      "category": "history-20c",
+      "count": 6,
+      "difficulties": [
+        2,
+        3,
+        3,
+        3,
+        4,
+        4
+      ],
+      "source": "claude",
+      "guidance": "This set is for a room where the oldest players keep winning. Weight everything to 1975-1996, the window in which a player now aged 55 to 65 was between 10 and 25. Prefer what someone living through that window noticed at the time over what a long life of reading supplies. Nothing whose centre of gravity sits before 1960. Difficulty is unchanged: these should be exactly as hard as the rest of the bank. 1975-1996: Watergate's aftermath, the Cold War's last act, the Wall coming down, the Gulf."
+    },
+    {
+      "category": "geography",
+      "count": 3,
+      "difficulties": [
+        2,
+        3,
+        3
+      ],
+      "source": "opentdb"
+    },
+    {
+      "category": "geography",
+      "count": 3,
+      "difficulties": [
+        4,
+        4,
+        3
+      ],
+      "source": "claude",
+      "guidance": "This set is for a room where the oldest players keep winning. Weight everything to 1975-1996, the window in which a player now aged 55 to 65 was between 10 and 25. Prefer what someone living through that window noticed at the time over what a long life of reading supplies. Nothing whose centre of gravity sits before 1960. Difficulty is unchanged: these should be exactly as hard as the rest of the bank. Era-neutral subject matter is fine, but prefer places that were in the news between 1975 and 1996. Include exactly 1 question(s) whose subject is Canadian. Hard constraint: an American who followed North American news, sport, music and film at the time must have a real chance at it. No provincial politics, no CFL detail, no Canadian-only television, no brand that never sold south of the border. Prefer subjects that were news on both sides of the border."
+    },
+    {
+      "category": "world-affairs",
+      "count": 6,
+      "difficulties": [
+        2,
+        3,
+        3,
+        3,
+        4,
+        4
+      ],
+      "source": "claude",
+      "guidance": "This set is for a room where the oldest players keep winning. Weight everything to 1975-1996, the window in which a player now aged 55 to 65 was between 10 and 25. Prefer what someone living through that window noticed at the time over what a long life of reading supplies. Nothing whose centre of gravity sits before 1960. Difficulty is unchanged: these should be exactly as hard as the rest of the bank. 1975-1996: Helsinki through to the post-Soviet settlement. Include exactly 1 question(s) whose subject is Canadian. Hard constraint: an American who followed North American news, sport, music and film at the time must have a real chance at it. No provincial politics, no CFL detail, no Canadian-only television, no brand that never sold south of the border. Prefer subjects that were news on both sides of the border."
+    },
+    {
+      "category": "words-language",
+      "count": 6,
+      "difficulties": [
+        2,
+        2,
+        3,
+        3,
+        3,
+        4
+      ],
+      "source": "claude",
+      "guidance": "This set is for a room where the oldest players keep winning. Weight everything to 1975-1996, the window in which a player now aged 55 to 65 was between 10 and 25. Prefer what someone living through that window noticed at the time over what a long life of reading supplies. Nothing whose centre of gravity sits before 1960. Difficulty is unchanged: these should be exactly as hard as the rest of the bank. Era-neutral, but prefer usage and coinages a reader met between 1975 and 1996."
+    },
+    {
+      "category": "invention-tech",
+      "count": 6,
+      "difficulties": [
+        2,
+        2,
+        3,
+        3,
+        3,
+        4
+      ],
+      "source": "claude",
+      "guidance": "This set is for a room where the oldest players keep winning. Weight everything to 1975-1996, the window in which a player now aged 55 to 65 was between 10 and 25. Prefer what someone living through that window noticed at the time over what a long life of reading supplies. Nothing whose centre of gravity sits before 1960. Difficulty is unchanged: these should be exactly as hard as the rest of the bank. What was invented or first sold to the public between 1975 and 1996. Include exactly 1 question(s) whose subject is Canadian. Hard constraint: an American who followed North American news, sport, music and film at the time must have a real chance at it. No provincial politics, no CFL detail, no Canadian-only television, no brand that never sold south of the border. Prefer subjects that were news on both sides of the border."
+    }
+  ]
+}

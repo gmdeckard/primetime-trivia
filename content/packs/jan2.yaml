@@ -1,0 +1,591 @@
+# Jan2
+#
+# Season set 3 of 7. Ten categories of six: one night at ten questions
+# per round. Weighted to 1975-1996, difficulty 12/30/18.
+#
+# Four Canadian subjects, in four different categories, each reachable by an
+# American who was paying attention at the time.
+#
+# Provenance: `source:` means the prompt text is the Open Trivia Database's.
+# Where its distractors failed house rule 1 they were replaced and the
+# question says so. Every fact line was written here.
+pack:
+  id: jan2
+  name: Jan2
+  audience: 35-75
+  created: 2026-12-02
+  origin: seeded
+  model: claude-opus-5 (Claude Code session)
+  reviewedBy: "UNREVIEWED - answers and facts checked by the authoring session only; no human review yet"
+  notes: >-
+    Season set 3 of 7. Era-shifted to 1975-1996. 11 of 60 questions keep prompt
+    text imported from opentdb.com (CC BY-SA 4.0) and are marked; the rest were
+    written here. See docs/SEASON-SETS.md.
+
+questions:
+  # ---- Popular Music 1955-1995 ----
+  - id: jan2-001
+    category: music-popular
+    difficulty: 2
+    prompt: What was the name of Metallica's 1983 debut album?
+    answer: Kill 'Em All
+    distractors: [Master of Puppets, Ride the Lightning, "...And Justice for All"]
+    fact: It was going to be called Metal Up Your Ass until the distributor refused to stock it. All three distractors are theirs, in order, over the following five years.
+    era: 1980s
+    source: Open Trivia Database (opentdb.com)
+    license: CC BY-SA 4.0
+
+  - id: jan2-002
+    category: music-popular
+    difficulty: 3
+    prompt: Which Minneapolis musician starred in a 1984 film named after his own album?
+    answer: Prince
+    distractors: [Michael Jackson, Rick James, Morris Day]
+    fact: Purple Rain, the album and the picture, and he won an Oscar for the score. He had insisted on a film as a condition of his record contract, having never acted, and shot it in and around the club he played in.
+    era: 1980s
+
+  - id: jan2-003
+    category: music-popular
+    difficulty: 3
+    prompt: Which Bee Gees song of 1979 was covered by Steps twenty years later?
+    answer: Tragedy
+    distractors: [Night Fever, Stayin' Alive, You Should Be Dancing]
+    fact: It went to number one in Britain and America, and the Steps version went to number one in Britain too. The brothers wrote it in about an hour in a chateau outside Paris, along with most of the album.
+    era: 1970s
+    source: Open Trivia Database (opentdb.com)
+    license: CC BY-SA 4.0
+
+  - id: jan2-004
+    category: music-popular
+    difficulty: 3
+    prompt: Which Canadian's 1984 album 'Reckless' produced six charting singles?
+    answer: Bryan Adams
+    distractors: [Corey Hart, Tom Cochrane, Bruce Cockburn]
+    fact: The first album by a Canadian to sell a million copies at home. 'Summer of 69' was the fourth single off it and only reached number 23 in America, which is not what anybody remembers.
+    era: 1980s
+
+  - id: jan2-005
+    category: music-popular
+    difficulty: 4
+    prompt: Which of these acts did not play the Wembley half of Live Aid in 1985?
+    answer: The Rolling Stones
+    distractors: [Queen, Elton John, David Bowie]
+    fact: Mick Jagger played the Philadelphia stage instead, with Tina Turner, which is what makes it hard. Queen's twenty minutes at Wembley is routinely voted the best live performance ever given.
+    era: 1980s
+    source: Open Trivia Database (opentdb.com)
+    license: CC BY-SA 4.0
+
+  - id: jan2-006
+    category: music-popular
+    difficulty: 4
+    prompt: Under what name did 45 American artists record a 1985 famine relief single?
+    answer: USA for Africa
+    distractors: [Band Aid, Artists United Against Apartheid, Hear 'n Aid]
+    fact: '''We Are the World'', written by Michael Jackson and Lionel Richie and recorded overnight after the American Music Awards so everyone was already in town. A sign on the studio door said to check your ego at it.'
+    era: 1980s
+
+  # ---- Classic Film & Television ----
+  - id: jan2-007
+    category: film-tv
+    difficulty: 2
+    prompt: The 1996 film 'Fargo' is mostly set in which US state?
+    answer: Minnesota
+    distractors: [North Dakota, South Dakota, Wisconsin]
+    fact: North Dakota is the trap and only the opening scene is there. The film opened by claiming to be a true story, which it was not, and the Coen brothers kept saying so for years without anyone believing them.
+    era: 1990s
+    source: Open Trivia Database (opentdb.com)
+    license: CC BY-SA 4.0
+
+  - id: jan2-008
+    category: film-tv
+    difficulty: 3
+    prompt: Which 1986 film had a soundtrack written by Queen, including 'A Kind of Magic'?
+    answer: Highlander
+    distractors: [Flash Gordon, Labyrinth, Legend]
+    fact: 'Flash Gordon is the real difficulty: Queen scored that one too, in 1980. A Scottish swordsman played by a Frenchman, mentored by a Scot playing a Spaniard with an Egyptian name.'
+    era: 1980s
+    source: Open Trivia Database (opentdb.com)
+    license: CC BY-SA 4.0
+
+  - id: jan2-009
+    category: film-tv
+    difficulty: 3
+    prompt: Which comedian voiced the parrot Iago in Disney's 1992 'Aladdin'?
+    answer: Gilbert Gottfried
+    distractors: [Pauly Shore, Rodney Dangerfield, Richard Lewis]
+    fact: Robin Williams improvised so much as the Genie that the studio had to negotiate separately over how much of it could be used in advertising. Distractors replaced; the source offered Williams himself, who voiced a different character in the same film.
+    era: 1990s
+    source: Open Trivia Database (opentdb.com)
+    license: CC BY-SA 4.0
+
+  - id: jan2-010
+    category: film-tv
+    difficulty: 3
+    prompt: In which 1987 film does Gordon Gekko argue that greed is good?
+    answer: Wall Street
+    distractors: [Working Girl, Trading Places, The Secret of My Success]
+    fact: Michael Douglas won the Oscar for it, and the character was meant as a warning. Oliver Stone has spent decades meeting people who went into finance because of the film, which he finds depressing.
+    era: 1980s
+
+  - id: jan2-011
+    category: film-tv
+    difficulty: 4
+    prompt: Which 1979 war film was shot in the Philippines over sixteen months?
+    answer: Apocalypse Now
+    distractors: [The Deer Hunter, Platoon, Full Metal Jacket]
+    fact: A typhoon destroyed the sets, the lead had a heart attack at 36, and the borrowed Philippine army helicopters kept leaving to fight an actual insurgency. Coppola mortgaged his house and said he was making the film the way America fought the war.
+    era: 1970s
+
+  - id: jan2-012
+    category: film-tv
+    difficulty: 4
+    prompt: Which 1976 Best Picture winner was written by its then-unknown lead actor?
+    answer: Rocky
+    distractors: [Network, Taxi Driver, All the President's Men]
+    fact: Stallone turned down a large sum for the script because the studio wanted a star in the part. It was shot in 28 days for about a million dollars and beat all three distractors, which were nominated against it.
+    era: 1970s
+
+  # ---- Consumer Electronics ----
+  - id: jan2-013
+    category: consumer-electronics
+    difficulty: 2
+    prompt: Which office machine's sales boomed in the 1980s by sending documents down a phone line?
+    answer: The fax machine
+    distractors: [The telex, The teleprinter, The photocopier]
+    fact: The technology was Victorian; what changed was a 1980 international standard that let any machine talk to any other. Within a decade a business without one looked unserious, and within two it looked eccentric for keeping it.
+    era: 1980s
+
+  - id: jan2-014
+    category: consumer-electronics
+    difficulty: 3
+    prompt: Which 1985 Commodore computer was built around custom graphics and sound chips?
+    answer: The Amiga
+    distractors: [The Atari ST, The Acorn Archimedes, The Apple IIgs]
+    fact: It could do things no other home machine could, which is why television studios used it for graphics for a decade. Commodore then marketed it so badly that the Atari ST, which was worse, outsold it in Europe.
+    era: 1980s
+
+  - id: jan2-015
+    category: consumer-electronics
+    difficulty: 3
+    prompt: Which 1989 Sega console was sold outside North America as the Mega Drive?
+    answer: The Genesis
+    distractors: [The Master System, The Saturn, The Game Gear]
+    fact: It took on Nintendo with advertising that named the competitor directly, which American television had largely avoided. For about three years it outsold the Super Nintendo, then threw it away on add-ons.
+    era: 1980s
+
+  - id: jan2-016
+    category: consumer-electronics
+    difficulty: 3
+    prompt: Which service sent pages of text alongside the ordinary television picture from the 1970s?
+    answer: Teletext
+    distractors: [Closed captioning, Videotex, Cable text]
+    fact: The BBC started it in 1974, hidden in the unused lines at the top of the picture. News, football scores and holiday offers, waiting for a page to cycle round. It survived in Europe into the 2010s.
+    era: 1970s
+
+  - id: jan2-017
+    category: consumer-electronics
+    difficulty: 4
+    prompt: Which printing technology reached desks in 1984 at a tenth of its previous price?
+    answer: The laser printer
+    distractors: [Inkjet, Dot matrix, Thermal transfer]
+    fact: Hewlett-Packard's LaserJet used a Canon engine built from photocopier parts. Paired with page layout software the next year, it is the reason small offices stopped sending work out to typesetters.
+    era: 1980s
+
+  - id: jan2-018
+    category: consumer-electronics
+    difficulty: 4
+    prompt: Which 1978 Texas Instruments toy was the first consumer product to synthesise speech?
+    answer: The Speak & Spell
+    distractors: [Simon, Merlin, The Little Professor]
+    fact: It needed a chip that could generate a human voice rather than play a recording, which had not been done in a product before. It later turned up in the hands of musicians, who rewired it, and in E.T., who phoned home with one.
+    era: 1970s
+
+  # ---- Computers & The Internet ----
+  - id: jan2-019
+    category: computers-internet
+    difficulty: 2
+    prompt: Which bendable 5.25-inch medium held most home computer programs in the early 1980s?
+    answer: The floppy disk
+    distractors: [The cassette tape, The hard disk, The cartridge]
+    fact: Named because the earlier eight-inch version flapped if you held it up. Cassette tape is the honest rival answer in Britain, where disk drives cost more than the computer and tape loading took five minutes a game.
+    era: 1980s
+
+  - id: jan2-020
+    category: computers-internet
+    difficulty: 3
+    prompt: Which word processor dominated offices before Microsoft Word took over?
+    answer: WordPerfect
+    distractors: [WordStar, MultiMate, DisplayWrite]
+    fact: Its users learned a keyboard template that fitted over the function keys, and many refused to give it up for a mouse. The company bet against Windows, shipped late, and was sold off within four years of its peak.
+    era: 1980s
+
+  - id: jan2-021
+    category: computers-internet
+    difficulty: 3
+    prompt: Which 1983 spreadsheet sold the IBM PC into American business?
+    answer: Lotus 1-2-3
+    distractors: [SuperCalc, Quattro Pro, Multiplan]
+    fact: It combined a spreadsheet, a chart maker and a database, hence the name, and it was fast because it was written in assembly language. For years people bought the machine in order to run this one program.
+    era: 1980s
+
+  - id: jan2-022
+    category: computers-internet
+    difficulty: 3
+    prompt: Which 1985 program put page layout on a desktop computer and created an industry?
+    answer: Aldus PageMaker
+    distractors: [Ventura Publisher, QuarkXPress, Interleaf]
+    fact: The company's founder coined the term desktop publishing to describe what it did. With a Macintosh and a laser printer it replaced a room of specialists, and the typesetting trade never recovered.
+    era: 1980s
+
+  - id: jan2-023
+    category: computers-internet
+    difficulty: 4
+    prompt: Which 1991 encryption program had its author investigated for arms exporting?
+    answer: PGP
+    distractors: [DES, Kerberos, SSL]
+    fact: Strong cryptography counted as a munition, and the program had spread worldwide by modem. The investigation ran three years and was dropped. Someone published the source code as a printed book, which is protected speech.
+    era: 1990s
+
+  - id: jan2-024
+    category: computers-internet
+    difficulty: 4
+    prompt: Which company did Steve Jobs found in 1985 after being pushed out of Apple?
+    answer: NeXT
+    distractors: [Pixar, General Magic, Be Incorporated]
+    fact: 'The cube-shaped machine sold badly and its software was the point: Apple bought the company in 1996 and that software became the basis of every Mac since. Pixar is the trap, which he bought the same year rather than founded.'
+    era: 1980s
+
+  # ---- Sports ----
+  - id: jan2-025
+    category: sports
+    difficulty: 2
+    prompt: Who knocked out Mike Tyson in Tokyo in February 1990?
+    answer: Buster Douglas
+    distractors: [Evander Holyfield, Michael Spinks, Frank Bruno]
+    fact: Odds of 42 to 1, and one Las Vegas casino had not bothered to take bets. His mother had died three weeks earlier. He lost the title in his first defence, to Holyfield, and never contended again.
+    era: 1990s
+
+  - id: jan2-026
+    category: sports
+    difficulty: 3
+    prompt: Who became the first American to win the Tour de France, in 1986?
+    answer: Greg LeMond
+    distractors: [Andy Hampsten, Bob Roll, Davis Phinney]
+    fact: He beat his own team leader, Bernard Hinault, who had promised to help him and then spent the race attacking him. Shot in a hunting accident the next spring, he came back and won it again in 1989 by eight seconds.
+    era: 1980s
+
+  - id: jan2-027
+    category: sports
+    difficulty: 3
+    prompt: Whose error at first base let the Mets win Game 6 of the 1986 World Series?
+    answer: Bill Buckner
+    distractors: [Rich Gedman, Dwight Evans, Marty Barrett]
+    fact: Boston had been one strike from the title twice in that inning before the ball went through his legs. He had bad ankles and should not have been on the field. The city forgave him publicly in 2008.
+    era: 1980s
+
+  - id: jan2-028
+    category: sports
+    difficulty: 3
+    prompt: Whom did Sugar Ray Leonard beat in 1981 to unify the welterweight title?
+    answer: Thomas Hearns
+    distractors: [Roberto Duran, Marvin Hagler, Wilfred Benitez]
+    fact: Fourteen rounds in the Las Vegas heat, with Leonard behind on the cards and his left eye closing. All three distractors fought him too, which is what made those four the best thing in boxing for a decade.
+    era: 1980s
+
+  - id: jan2-029
+    category: sports
+    difficulty: 4
+    prompt: Which horse won the Triple Crown in 1977, unbeaten going into it?
+    answer: Seattle Slew
+    distractors: [Affirmed, Alysheba, Spectacular Bid]
+    fact: 'The only horse to take it while still undefeated. Affirmed is the hard one: it won the next year, in 1978, and then nobody managed it again for 37 years.'
+    era: 1970s
+
+  - id: jan2-030
+    category: sports
+    difficulty: 4
+    prompt: Who won Wimbledon in 1985 at seventeen, the youngest man to do it?
+    answer: Boris Becker
+    distractors: [Stefan Edberg, Pat Cash, Mats Wilander]
+    fact: Unseeded, and he had never won a tournament on grass. He won it again the next year and reached seven finals in all. The record for the youngest men's champion still stands.
+    era: 1980s
+
+  # ---- The Twentieth Century ----
+  - id: jan2-031
+    category: history-20c
+    difficulty: 2
+    prompt: In front of which Berlin landmark did Reagan demand a wall be torn down in 1987?
+    answer: The Brandenburg Gate
+    distractors: [The Reichstag, Checkpoint Charlie, The Victory Column]
+    fact: His own State Department and National Security Council tried to cut the line from the speech four times, thinking it needlessly provocative. It got little coverage at the time and became famous after 1989.
+    era: 1980s
+
+  - id: jan2-032
+    category: history-20c
+    difficulty: 3
+    prompt: Who was shot outside a Washington hotel in March 1981?
+    answer: Ronald Reagan
+    distractors: [Gerald Ford, George Wallace, Pope John Paul II]
+    fact: 'Nobody announced for some time how close it had been: a bullet an inch from his heart, and he nearly died in surgery. The Pope was shot six weeks later, which is why that one is hard to dismiss.'
+    era: 1980s
+
+  - id: jan2-033
+    category: history-20c
+    difficulty: 3
+    prompt: Which Egyptian president was assassinated at a military parade in 1981?
+    answer: Anwar Sadat
+    distractors: [Gamal Abdel Nasser, Hosni Mubarak, Yitzhak Rabin]
+    fact: 'Killed by his own soldiers for having made peace with Israel. Mubarak was standing beside him, was wounded, and then ruled for thirty years. Rabin is the other trap: shot in 1995, for the same reason.'
+    era: 1980s
+
+  - id: jan2-034
+    category: history-20c
+    difficulty: 3
+    prompt: Which Caribbean island did American forces invade in October 1983?
+    answer: Grenada
+    distractors: [Haiti, The Dominican Republic, Saint Lucia]
+    fact: Two days after the Beirut barracks bombing, and the official reason was the safety of American medical students. Britain objected strongly, since the island was a Commonwealth realm and nobody had told the Queen.
+    era: 1980s
+
+  - id: jan2-035
+    category: history-20c
+    difficulty: 4
+    prompt: Which prime minister was assassinated by her own bodyguards in 1984?
+    answer: Indira Gandhi
+    distractors: [Benazir Bhutto, Golda Meir, Sirimavo Bandaranaike]
+    fact: Shot in her garden by two Sikh members of her guard, months after she had sent the army into the Golden Temple at Amritsar. Her son succeeded her and was himself assassinated seven years later.
+    era: 1980s
+
+  - id: jan2-036
+    category: history-20c
+    difficulty: 4
+    prompt: Which Greenpeace ship did French agents sink in Auckland harbour in 1985?
+    answer: The Rainbow Warrior
+    distractors: [The Sirius, The Vega, The Esperanza]
+    fact: Two limpet mines, to stop it sailing to a nuclear test site, and a photographer who went back for his cameras was killed. Two agents were caught, and the French defence minister and the head of the intelligence service both resigned.
+    era: 1980s
+
+  # ---- World Geography ----
+  - id: jan2-037
+    category: geography
+    difficulty: 2
+    prompt: What is the capital of Bermuda?
+    answer: Hamilton
+    distractors: [Saint George's, San Juan, Nassau]
+    fact: Saint George's is the older town and was the capital until 1815. Bermuda is about 650 miles off North Carolina, nowhere near the Caribbean, which is where most people put it.
+    source: Open Trivia Database (opentdb.com)
+    license: CC BY-SA 4.0
+
+  - id: jan2-038
+    category: geography
+    difficulty: 3
+    prompt: The Andaman and Nicobar Islands are governed by which country?
+    answer: India
+    distractors: [Indonesia, Thailand, Myanmar]
+    fact: They sit closer to Sumatra and Thailand than to the Indian mainland, which is the whole difficulty. Britain ran a penal colony on them, and some of the islands are still closed to outsiders by law.
+    source: Open Trivia Database (opentdb.com)
+    license: CC BY-SA 4.0
+
+  - id: jan2-039
+    category: geography
+    difficulty: 3
+    prompt: Which large bay cuts into northern Canada and freezes over each winter?
+    answer: Hudson Bay
+    distractors: [Baffin Bay, The Beaufort Sea, The Gulf of Boothia]
+    fact: Around 470,000 square miles, draining a third of Canada, and the company chartered to trade on it in 1670 is still in business as a department store chain. Ships can only work it for about four months a year.
+    era: ""
+
+  - id: jan2-040
+    category: geography
+    difficulty: 3
+    prompt: Which country is known in Maori as Aotearoa?
+    answer: New Zealand
+    distractors: [Australia, The Solomon Islands, New Caledonia]
+    fact: Usually translated as the land of the long white cloud. It appears on the passport and the currency, and the country has been arguing for thirty years about whether to make it the only official name.
+    source: Open Trivia Database (opentdb.com)
+    license: CC BY-SA 4.0
+
+  - id: jan2-041
+    category: geography
+    difficulty: 4
+    prompt: The former East Prussian city of Königsberg is known today as which Russian city?
+    answer: Kaliningrad
+    distractors: [Kazan, Kursk, Krasnodar]
+    fact: Kant was born there and never left it. The city was flattened in 1945, its German population expelled, and it is now Russian territory with no land connection to Russia, wedged between Poland and Lithuania.
+    source: Open Trivia Database (opentdb.com)
+    license: CC BY-SA 4.0
+
+  - id: jan2-042
+    category: geography
+    difficulty: 4
+    prompt: Bir Tawil, a tract of land claimed by no country, lies on whose border?
+    answer: Egypt and Sudan
+    distractors: [Chad and Libya, Iraq and Saudi Arabia, Mali and Algeria]
+    fact: Two different boundary lines were drawn in 1899 and 1902, and each country claims the one that gives it the larger neighbouring territory instead. Claiming Bir Tawil would mean conceding that, so neither does.
+    source: Open Trivia Database (opentdb.com)
+    license: CC BY-SA 4.0
+
+  # ---- World Affairs ----
+  - id: jan2-043
+    category: world-affairs
+    difficulty: 2
+    prompt: Which two countries signed the 1984 declaration returning Hong Kong in 1997?
+    answer: Britain and China
+    distractors: [Britain and Taiwan, Portugal and China, Britain and Japan]
+    fact: 'Britain held the island outright but the New Territories only on a 99-year lease, and the colony could not function split in two. Portugal is the trap: it handed Macau back on the same model, in 1999.'
+    era: 1980s
+
+  - id: jan2-044
+    category: world-affairs
+    difficulty: 3
+    prompt: Which Canadian prime minister served from 1968 to 1979 and again from 1980 to 1984?
+    answer: Pierre Trudeau
+    distractors: [Brian Mulroney, Lester Pearson, John Diefenbaker]
+    fact: He brought in the Charter of Rights and patriated the constitution from Britain in 1982. Americans mostly knew him for marrying a woman thirty years younger and for telling them what he thought of their policies.
+    era: 1970s
+
+  - id: jan2-045
+    category: world-affairs
+    difficulty: 3
+    prompt: Which African country did Cuba send tens of thousands of troops to from 1975?
+    answer: Angola
+    distractors: [Mozambique, Ethiopia, The Congo]
+    fact: 'A Cold War proxy war run in parallel with South Africa''s, and Cuban troops stayed thirteen years. Ethiopia is the real difficulty: Cuba sent forces there too, in 1977, in smaller numbers.'
+    era: 1970s
+
+  - id: jan2-046
+    category: world-affairs
+    difficulty: 3
+    prompt: Which country's leader did American forces remove by invasion in December 1989?
+    answer: Panama
+    distractors: [Nicaragua, Honduras, El Salvador]
+    fact: Manuel Noriega had been on the American payroll for years before being indicted for drug trafficking. He took refuge in the Vatican embassy, which the army besieged with loudspeakers playing rock music until he came out.
+    era: 1980s
+
+  - id: jan2-047
+    category: world-affairs
+    difficulty: 4
+    prompt: Which 1993 accords ended with a handshake on the White House lawn?
+    answer: The Oslo Accords
+    distractors: [The Madrid Conference, The Wye River Memorandum, The Taba Summit]
+    fact: Negotiated secretly in Norway while the official talks in Washington went nowhere. Rabin visibly did not want to shake Arafat's hand and Clinton steered him into it. Rabin was assassinated two years later by an Israeli.
+    era: 1990s
+
+  - id: jan2-048
+    category: world-affairs
+    difficulty: 4
+    prompt: Who served as United Nations Secretary-General from 1982 to 1991?
+    answer: Javier Pérez de Cuéllar
+    distractors: [Kurt Waldheim, Boutros Boutros-Ghali, U Thant]
+    fact: A Peruvian diplomat who negotiated the end of the Iran-Iraq war and Namibian independence. Waldheim preceded him and was later found to have concealed his wartime service; Boutros-Ghali followed him.
+    era: 1980s
+
+  # ---- Words & Language ----
+  - id: jan2-049
+    category: words-language
+    difficulty: 2
+    prompt: What do printers call the ¶ mark that shows where a new paragraph begins?
+    answer: A pilcrow
+    distractors: [An obelus, A dagger, An octothorpe]
+    fact: It began as a C for capitulum, chapter, which scribes gradually turned into a closed loop. It survives mostly as the button in a word processor that shows you the formatting you did not mean to add.
+    era: ""
+
+  - id: jan2-050
+    category: words-language
+    difficulty: 2
+    prompt: What is the term for a misheard song lyric?
+    answer: A mondegreen
+    distractors: [A malapropism, A spoonerism, An eggcorn]
+    fact: 'Coined in 1954 by a writer who had heard ''laid him on the green'' as ''Lady Mondegreen'' in a Scottish ballad as a child. An eggcorn is the close relative: a misheard word that still makes a kind of sense, like acorn.'
+    era: ""
+
+  - id: jan2-051
+    category: words-language
+    difficulty: 3
+    prompt: What do you call a new name coined for an old thing, like 'acoustic guitar'?
+    answer: A retronym
+    distractors: [A neologism, A back-formation, A calque]
+    fact: Nobody said acoustic guitar, landline or snail mail until the alternative existed. The word was coined in 1980 by an American newspaper editor and the New York Times popularised it.
+    era: 1980s
+
+  - id: jan2-052
+    category: words-language
+    difficulty: 3
+    prompt: What does 'defenestration' mean?
+    answer: Throwing someone out of a window
+    distractors: [Dismissing someone from office, Breaking a window to enter, Barring a door from inside]
+    fact: 'From the Latin for window. English took it from a specific event: councillors thrown from a Prague castle window in 1618, which started the Thirty Years War. The figurative sense of sacking someone came much later.'
+    era: ""
+
+  - id: jan2-053
+    category: words-language
+    difficulty: 3
+    prompt: Which figure of speech understates by denying the opposite, as in 'not bad'?
+    answer: Litotes
+    distractors: [Hyperbole, Zeugma, Chiasmus]
+    fact: Old English is full of it and so is British conversation, where 'not bad' can mean excellent and 'not ideal' can mean a catastrophe. Hyperbole is its exact opposite, which is why it is the tempting answer.
+    era: ""
+
+  - id: jan2-054
+    category: words-language
+    difficulty: 4
+    prompt: What is a word like 'dord', which entered a dictionary by mistake and meant nothing?
+    answer: A ghost word
+    distractors: [A nonce word, A portmanteau, A neologism]
+    fact: A 1931 index card reading 'D or d' for density was misread as a single word. It sat in Webster's Second as a noun meaning density for five years before an editor noticed it had no etymology.
+    era: ""
+
+  # ---- Invention & Technology ----
+  - id: jan2-055
+    category: invention-tech
+    difficulty: 2
+    prompt: Which sport did a Canadian invent in 1891 at a Massachusetts YMCA?
+    answer: Basketball
+    distractors: [Volleyball, Handball, Lacrosse]
+    fact: James Naismith nailed two peach baskets to a gallery rail to give a restless class something to do indoors in winter. The baskets had bottoms, so someone had to fetch the ball down after every score.
+    era: ""
+
+  - id: jan2-056
+    category: invention-tech
+    difficulty: 2
+    prompt: Which puzzle sold about a hundred million units in its first three years from 1980?
+    answer: The Rubik's Cube
+    distractors: [The Slinky, Simon, The Hula Hoop]
+    fact: A Hungarian architecture lecturer built it in 1974 to teach his students about three-dimensional movement, and took a month to solve it himself. Getting it out from behind the Iron Curtain took six years.
+    era: 1980s
+
+  - id: jan2-057
+    category: invention-tech
+    difficulty: 3
+    prompt: What medical first did the birth of Louise Brown represent in 1978?
+    answer: The first baby conceived by IVF
+    distractors: [The first surrogate birth, The first test of amniocentesis, The first frozen-embryo birth]
+    fact: Her mother had blocked fallopian tubes and the team had failed more than a hundred times. The work was refused public funding and widely condemned; the surviving scientist got the Nobel Prize 32 years later.
+    era: 1970s
+
+  - id: jan2-058
+    category: invention-tech
+    difficulty: 3
+    prompt: Which 1981 instrument could image individual atoms on a surface?
+    answer: The scanning tunnelling microscope
+    distractors: [The electron microscope, The atomic force microscope, The X-ray diffractometer]
+    fact: Built at IBM in Zurich, and it works by dragging a tip one atom wide close enough for electrons to jump the gap. Its inventors had the Nobel Prize within five years, which almost never happens that fast.
+    era: 1980s
+
+  - id: jan2-059
+    category: invention-tech
+    difficulty: 3
+    prompt: What did Fuji put on sale in 1986 by building the film permanently into the camera?
+    answer: The disposable camera
+    distractors: [The Instamatic cartridge, The instant camera, The pocket camera]
+    fact: You handed the whole thing to the processor, who broke it open and kept the body. Dismissed as wasteful and then found everywhere there was water, a wedding or a risk of theft, right up until telephones took photographs.
+    era: 1980s
+
+  - id: jan2-060
+    category: invention-tech
+    difficulty: 4
+    prompt: Which human-powered aircraft crossed the English Channel in 1979?
+    answer: The Gossamer Albatross
+    distractors: [The Gossamer Condor, The Daedalus, The Solar Challenger]
+    fact: 'Pedalled for two hours and 49 minutes by a racing cyclist, in an aircraft weighing 71 pounds. The Condor is the trap: same designer, two years earlier, and it won the first prize for a figure-of-eight course.'
+    era: 1970s

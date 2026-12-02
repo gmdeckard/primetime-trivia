@@ -1,0 +1,572 @@
+# Feb2
+#
+# Season set 5 of 7. Ten categories of six: one night at ten questions per
+# round. Weighted to 1975-1996, difficulty 12/30/18.
+#
+# Four Canadian subjects in four different categories, each reachable by an
+# American who was paying attention at the time.
+#
+# Written for this set; nothing imported. Open Trivia DB's era-correct
+# material was exhausted by the first three sets.
+pack:
+  id: feb2
+  name: Feb2
+  audience: 35-75
+  created: 2026-12-02
+  origin: generated
+  model: claude-opus-5 (Claude Code session)
+  reviewedBy: "UNREVIEWED - answers and facts checked by the authoring session only; no human review yet"
+  notes: >-
+    Season set 5 of 7. Era-shifted to 1975-1996. All 60 written here. See
+    docs/SEASON-SETS.md.
+
+questions:
+  # ---- Popular Music 1955-1995 ----
+  - id: feb2-001
+    category: music-popular
+    difficulty: 2
+    prompt: Which band released 'Don't Stop Believin'' in 1981?
+    answer: Journey
+    distractors: [Foreigner, REO Speedwagon, Survivor]
+    fact: It reached number nine at the time and then became the best-selling song of the twentieth century on download stores, two decades after the band's peak, largely on the strength of a television finale.
+    era: 1980s
+
+  - id: feb2-002
+    category: music-popular
+    difficulty: 3
+    prompt: Which former Genesis frontman had a 1986 hit with a stop-motion animated video?
+    answer: Peter Gabriel
+    distractors: [Phil Collins, Mike Rutherford, Steve Hackett]
+    fact: It took a week of shooting a single frame at a time with him lying under a sheet of glass for sixteen hours a day. It won nine MTV awards in one night, a record, and became the most-played video the channel had.
+    era: 1980s
+
+  - id: feb2-003
+    category: music-popular
+    difficulty: 3
+    prompt: Which band shot the video for 'Hungry Like the Wolf' in Sri Lanka in 1982?
+    answer: Duran Duran
+    distractors: [Spandau Ballet, A Flock of Seagulls, Visage]
+    fact: They were among the first to treat a video as a short film with a travel budget, which MTV needed material for and which made them famous in America before the records were hits there.
+    era: 1980s
+
+  - id: feb2-004
+    category: music-popular
+    difficulty: 3
+    prompt: What was the title of Guns N' Roses' 1987 debut album?
+    answer: Appetite for Destruction
+    distractors: [Use Your Illusion, Lies, The Spaghetti Incident?]
+    fact: It sold slowly for a year, then a video the label had refused to fund took it to number one. All three distractors are theirs, later. The original cover art was withdrawn and replaced with the skull cross.
+    era: 1980s
+
+  - id: feb2-005
+    category: music-popular
+    difficulty: 4
+    prompt: Which 1985 single was written from the point of view of a delivery man watching musicians?
+    answer: Money for Nothing
+    distractors: [Sledgehammer, Addicted to Love, Owner of a Lonely Heart]
+    fact: Mark Knopfler wrote down what two men in an appliance shop said while watching MTV in the corner. Sting sang the opening line and received a co-writing credit for it. The video was one of the first with computer animation.
+    era: 1980s
+
+  - id: feb2-006
+    category: music-popular
+    difficulty: 4
+    prompt: Which band's 1976 debut album ran for only 29 minutes across fourteen tracks?
+    answer: The Ramones
+    distractors: [Television, The New York Dolls, Blondie]
+    fact: Recorded in a week for about six thousand dollars. It sold almost nothing and is on every list of the most influential records ever made. The longest song on it is two and a half minutes.
+    era: 1970s
+
+  # ---- Classic Film & Television ----
+  - id: feb2-007
+    category: film-tv
+    difficulty: 2
+    prompt: Which 1990 film left an eight-year-old to defend the family house alone?
+    answer: Home Alone
+    distractors: [Uncle Buck, Dennis the Menace, Problem Child]
+    fact: It was the highest-grossing comedy for twenty-one years. The studio that commissioned it dropped it over the budget and a rival picked it up in a weekend.
+    era: 1990s
+
+  - id: feb2-008
+    category: film-tv
+    difficulty: 3
+    prompt: Which Canadian director made 'Videodrome' and the 1986 version of 'The Fly'?
+    answer: David Cronenberg
+    distractors: [Ivan Reitman, Norman Jewison, Atom Egoyan]
+    fact: The Fly took 60 million dollars and won an Oscar for makeup, which almost no horror film had. All three distractors are Canadian directors too, and Reitman made Ghostbusters.
+    era: 1980s
+
+  - id: feb2-009
+    category: film-tv
+    difficulty: 3
+    prompt: Which 1989 film was set on one Brooklyn block during a heatwave?
+    answer: Do the Right Thing
+    distractors: [Boyz n the Hood, New Jack City, Jungle Fever]
+    fact: It was not nominated for best picture and the film that won, Driving Miss Daisy, was about race in a way the Academy found easier. The block is Stuyvesant Avenue in Bedford-Stuyvesant.
+    era: 1980s
+
+  - id: feb2-010
+    category: film-tv
+    difficulty: 3
+    prompt: Which 1988 film had Tom Hanks playing a twelve-year-old in a grown man's body?
+    answer: Big
+    distractors: [Vice Versa, Like Father Like Son, 18 Again!]
+    fact: Four body-swap comedies came out within about a year and this is the one anyone remembers. The piano in the toy shop was real and the scene was shot in a single long take after weeks of rehearsal.
+    era: 1980s
+
+  - id: feb2-011
+    category: film-tv
+    difficulty: 4
+    prompt: Which 1990 series opened with a body found wrapped in plastic by a lake?
+    answer: Twin Peaks
+    distractors: [Northern Exposure, Picket Fences, American Gothic]
+    fact: Thirty-five million Americans watched the pilot, which is extraordinary for something that strange. The network forced the murder to be solved in the second season and the audience left immediately afterwards.
+    era: 1990s
+
+  - id: feb2-012
+    category: film-tv
+    difficulty: 4
+    prompt: Which 1988 film put live actors alongside cartoon characters from rival studios?
+    answer: Who Framed Roger Rabbit
+    distractors: [Cool World, Space Jam, Pete's Dragon]
+    fact: Disney and Warner Bros both lent characters, and Warner's condition was that Bugs Bunny and Mickey Mouse get exactly equal screen time. Every animated frame was drawn by hand over the live footage.
+    era: 1980s
+
+  # ---- Consumer Electronics ----
+  - id: feb2-013
+    category: consumer-electronics
+    difficulty: 2
+    prompt: Which display technology replaced the glowing red digits on calculators and watches?
+    answer: The liquid crystal display
+    distractors: [The light-emitting diode, The vacuum fluorescent display, The plasma panel]
+    fact: The red ones were light-emitting diodes and ate batteries, which is why an early digital watch needed a button pressed to show you the time at all. Liquid crystal reflects light instead of making it.
+    era: 1970s
+
+  - id: feb2-014
+    category: consumer-electronics
+    difficulty: 3
+    prompt: Which large-format film system did three Canadians develop for Expo 70?
+    answer: IMAX
+    distractors: [Cinerama, Showscan, Omnimax]
+    fact: A frame ten times the size of 35mm, run sideways through the projector so the sprockets could take the strain. The first permanent theatre opened at Ontario Place in 1971 and the company is still Canadian-founded.
+    era: 1970s
+
+  - id: feb2-015
+    category: consumer-electronics
+    difficulty: 3
+    prompt: Which system brought cinema surround sound into living rooms from 1982?
+    answer: Dolby Surround
+    distractors: [Quadraphonic sound, THX, DTS]
+    fact: 'It pulled a rear channel out of the two stereo tracks already on a videotape, so no new format was needed. Quadraphonic is the trap: the same idea tried in the 1970s with four real channels, and it failed on incompatible standards.'
+    era: 1980s
+
+  - id: feb2-016
+    category: consumer-electronics
+    difficulty: 3
+    prompt: Which 1989 Atari handheld had a colour screen years before Nintendo's did?
+    answer: The Lynx
+    distractors: [The Game Gear, The TurboExpress, The Microvision]
+    fact: Backlit colour, and it could be held either way round for left-handed players. Batteries lasted about four hours against the Game Boy's thirty, and that, plus the price, settled it.
+    era: 1980s
+
+  - id: feb2-017
+    category: consumer-electronics
+    difficulty: 4
+    prompt: Which box, required by American law on new televisions from 1993, had been an add-on since 1980?
+    answer: The closed caption decoder
+    distractors: [The cable converter, The V-chip, The stereo adaptor]
+    fact: Captions were carried in line 21 of the picture and needed a 200-dollar decoder to read. Building it into every set made captions ordinary, and they turned out to be used mostly by people who can hear perfectly well.
+    era: 1980s
+
+  - id: feb2-018
+    category: consumer-electronics
+    difficulty: 4
+    prompt: Which 1994 service sent television to American homes from a satellite via an 18-inch dish?
+    answer: DirecTV
+    distractors: [PrimeStar, C-Band, Dish Network]
+    fact: The dishes before it were eight to twelve feet across and sat in the garden. Digital compression is what shrank them, by fitting 150 channels where a handful of analogue ones had gone.
+    era: 1990s
+
+  # ---- Computers & The Internet ----
+  - id: feb2-019
+    category: computers-internet
+    difficulty: 2
+    prompt: Which operating system did Bell Labs develop from 1969 and licence cheaply to universities?
+    answer: Unix
+    distractors: [CP/M, VMS, Multics]
+    fact: 'Written in a language invented alongside it so it could be moved between machines, which nothing else could do. Multics is the trap: the enormous project two of its authors walked away from in order to build it.'
+    era: 1970s
+
+  - id: feb2-020
+    category: computers-internet
+    difficulty: 3
+    prompt: Which 1985 Microsoft product put a graphical shell on top of DOS?
+    answer: Windows 1.0
+    distractors: [GEM, TopView, DESQview]
+    fact: Windows could not even overlap its windows, which it was forbidden to do by an agreement with Apple, and it needed two years and two more versions before anyone used it. All three distractors were rival shells that died.
+    era: 1980s
+
+  - id: feb2-021
+    category: computers-internet
+    difficulty: 3
+    prompt: Which protocol, standardised in 1982, carries email between mail servers?
+    answer: SMTP
+    distractors: [POP3, IMAP, UUCP]
+    fact: It was written to be simple and trusting, which is why it will accept mail claiming to be from anybody. Every anti-spam measure since has been bolted onto the outside of it rather than fixing it.
+    era: 1980s
+
+  - id: feb2-022
+    category: computers-internet
+    difficulty: 3
+    prompt: Which company's workstations ran most university computer science departments by 1990?
+    answer: Sun Microsystems
+    distractors: [Silicon Graphics, Apollo Computer, DEC]
+    fact: Founded in 1982 by four Stanford people, and the name was an acronym for the Stanford University Network. Its slogan was that the network is the computer, about fifteen years before that was obviously true.
+    era: 1980s
+
+  - id: feb2-023
+    category: computers-internet
+    difficulty: 4
+    prompt: Which 1976 method lets two strangers agree a secret key over a line anyone can hear?
+    answer: Diffie-Hellman key exchange
+    distractors: [The one-time pad, The Caesar cipher, Kerberos]
+    fact: Before it, both parties had to have met or trusted a courier, which is why cryptography had been a government business. It was discovered at a British intelligence agency a few years earlier and kept secret until 1997.
+    era: 1970s
+
+  - id: feb2-024
+    category: computers-internet
+    difficulty: 4
+    prompt: Which page-description language let any printer render the same page in 1985?
+    answer: PostScript
+    distractors: [PCL, TeX, SGML]
+    fact: It is a full programming language that happens to draw pages, which is why the same file printed the same on a desktop printer and a professional typesetter. Its company was founded by two men who had left Xerox PARC.
+    era: 1980s
+
+  # ---- Sports ----
+  - id: feb2-025
+    category: sports
+    difficulty: 2
+    prompt: Which basketball player retired in 1991 after announcing he was HIV positive?
+    answer: Magic Johnson
+    distractors: [Isiah Thomas, James Worthy, Byron Scott]
+    fact: He was 32 and the news was treated as a death sentence. He played the All-Star Game three months later and won its most valuable player award, over the public objections of several players.
+    era: 1990s
+
+  - id: feb2-026
+    category: sports
+    difficulty: 3
+    prompt: Which Spaniard won the Masters in 1980 and again in 1983?
+    answer: Seve Ballesteros
+    distractors: [Jose Maria Olazabal, Bernhard Langer, Sandy Lyle]
+    fact: At 23 he was the youngest champion there for 45 years. He drove wildly and recovered from places nobody else could, including a car park at the 1979 Open, which he won.
+    era: 1980s
+
+  - id: feb2-027
+    category: sports
+    difficulty: 3
+    prompt: Which American gymnast won the all-around gold medal in 1984?
+    answer: Mary Lou Retton
+    distractors: [Julianne McNamara, Kathy Johnson, Tracee Talavera]
+    fact: She needed a perfect ten on the vault and got it. The Soviet team, who would have been favourites, were boycotting, which took nothing away from it in the eyes of a country that put her on a cereal box.
+    era: 1980s
+
+  - id: feb2-028
+    category: sports
+    difficulty: 3
+    prompt: Which swimmer won five gold medals at the 1988 Seoul Olympics?
+    answer: Matt Biondi
+    distractors: [Tom Jager, Rowdy Gaines, Mark Tewksbury]
+    fact: Seven medals in all, and he had gone there chasing Mark Spitz's seven golds. He lost one of them by a hundredth of a second to a Suriname swimmer nobody had heard of.
+    era: 1980s
+
+  - id: feb2-029
+    category: sports
+    difficulty: 4
+    prompt: Which diver hit his head on the board in 1988 and still won two gold medals?
+    answer: Greg Louganis
+    distractors: [Bruce Kimball, Mark Lenzi, Michele Mitchell]
+    fact: Four stitches in the preliminary round, and he completed the same dive in the final hours later. He revealed six years afterwards that he had been HIV positive at the time and had said nothing.
+    era: 1980s
+
+  - id: feb2-030
+    category: sports
+    difficulty: 4
+    prompt: Who won the first women's Olympic marathon, in 1984?
+    answer: Joan Benoit
+    distractors: [Grete Waitz, Rosa Mota, Ingrid Kristiansen]
+    fact: She had knee surgery seventeen days before the American trials and won those too. The event had not existed before because officials had maintained for decades that women could not run that far.
+    era: 1980s
+
+  # ---- The Twentieth Century ----
+  - id: feb2-031
+    category: history-20c
+    difficulty: 2
+    prompt: What was the 1989 change of government in Czechoslovakia called?
+    answer: The Velvet Revolution
+    distractors: [The Prague Spring, The Singing Revolution, The Autumn of Nations]
+    fact: 'Six weeks, from a beaten student demonstration to a playwright as president. The Prague Spring is the trap: the same country in 1968, crushed by tanks. The country then split in two in 1993, also peacefully.'
+    era: 1980s
+
+  - id: feb2-032
+    category: history-20c
+    difficulty: 3
+    prompt: Which 1994 killing took around 800,000 lives in a hundred days?
+    answer: The Rwandan genocide
+    distractors: [The Burundi civil war, The Congo wars, The Darfur conflict]
+    fact: The UN force on the ground had asked for authority to act and been refused. Governments avoided the word genocide for weeks because using it carried legal duties under a treaty they had all signed.
+    era: 1990s
+
+  - id: feb2-033
+    category: history-20c
+    difficulty: 3
+    prompt: Which 1995 massacre in Bosnia was the worst in Europe since the Second World War?
+    answer: Srebrenica
+    distractors: [Vukovar, Markale, Gorazde]
+    fact: Around 8,000 men and boys, in a town the UN had declared a safe area and garrisoned with 400 lightly armed Dutch troops. Air support was requested and not delivered. It was ruled a genocide by two international courts.
+    era: 1990s
+
+  - id: feb2-034
+    category: history-20c
+    difficulty: 3
+    prompt: What was the 1975 helicopter evacuation of Saigon codenamed?
+    answer: Operation Frequent Wind
+    distractors: [Operation Babylift, Operation New Life, Operation Linebacker]
+    fact: The signal to begin was a radio announcement of impossible weather followed by White Christmas. Seventy-odd helicopters flew for eighteen hours and ships pushed abandoned aircraft over the side to make room.
+    era: 1970s
+
+  - id: feb2-035
+    category: history-20c
+    difficulty: 4
+    prompt: Which 1980 boatlift brought about 125,000 Cubans to Florida in six months?
+    answer: The Mariel boatlift
+    distractors: [The Peter Pan airlift, The balsero crisis, The Camarioca exodus]
+    fact: Castro opened one port and let anyone leave who could find a boat, then emptied some prisons and institutions into the flow. It swamped south Florida, changed Miami permanently, and badly damaged Carter's re-election.
+    era: 1980s
+
+  - id: feb2-036
+    category: history-20c
+    difficulty: 4
+    prompt: Which 1993 siege in Texas ended after 51 days with a fire?
+    answer: The Branch Davidian siege
+    distractors: [The Ruby Ridge standoff, The MOVE siege, The Montana Freemen standoff]
+    fact: Seventy-six died inside, including children. The federal handling of it, and of Ruby Ridge the year before, is what the Oklahoma City bomber said he was avenging, two years later to the day.
+    era: 1990s
+
+  # ---- Physics & Chemistry ----
+  - id: feb2-037
+    category: physics-chemistry
+    difficulty: 2
+    prompt: What is the chemical symbol for potassium?
+    answer: K
+    distractors: [P, Po, Pt]
+    fact: From kalium, the Latin for the plant ash it was first got out of, which came in turn from the Arabic for the same thing. P is phosphorus, Po polonium and Pt platinum, which is why guessing from the English name fails.
+    era: ""
+
+  - id: feb2-038
+    category: physics-chemistry
+    difficulty: 2
+    prompt: Which unit measures electrical resistance?
+    answer: The ohm
+    distractors: [The volt, The ampere, The watt]
+    fact: Named for the German schoolteacher who worked out that current is proportional to voltage, a result so poorly received at the time that he resigned his post. Its symbol is the Greek letter omega.
+    era: ""
+
+  - id: feb2-039
+    category: physics-chemistry
+    difficulty: 3
+    prompt: Which particles, found at CERN in 1983, carry the weak nuclear force?
+    answer: The W and Z bosons
+    distractors: [Gluons, Mesons, Muons]
+    fact: Predicted in the 1960s and worth a Nobel Prize within a year of being seen, which is almost unheard of. They are about ninety times the mass of a proton, which is why the weak force reaches almost no distance.
+    era: 1980s
+
+  - id: feb2-040
+    category: physics-chemistry
+    difficulty: 3
+    prompt: Which 1985 discovery was a hollow sphere of sixty carbon atoms?
+    answer: Buckminsterfullerene
+    distractors: [Graphene, A carbon nanotube, Carbyne]
+    fact: Named for the architect whose geodesic domes it resembles, and nicknamed the buckyball. It was found by accident while trying to work out what carbon does in the atmosphere of a dying star.
+    era: 1980s
+
+  - id: feb2-041
+    category: physics-chemistry
+    difficulty: 3
+    prompt: What became possible at 35 kelvin in 1986 that had needed 23 kelvin before?
+    answer: Superconductivity
+    distractors: [Nuclear fusion, Bose-Einstein condensation, Magnetic levitation]
+    fact: A ceramic, which nobody expected, since ceramics are insulators. Within a year someone found one working above the temperature of liquid nitrogen, which is cheap, and the field has been chasing room temperature ever since.
+    era: 1980s
+
+  - id: feb2-042
+    category: physics-chemistry
+    difficulty: 4
+    prompt: Which state of matter, predicted in 1924, was finally produced in 1995?
+    answer: A Bose-Einstein condensate
+    distractors: [A quark-gluon plasma, A superfluid, A degenerate gas]
+    fact: Two thousand rubidium atoms cooled to within a few billionths of a degree of absolute zero, at which point they stop behaving as separate atoms at all and act as one. It took 71 years and a Nobel Prize followed in six.
+    era: 1990s
+
+  # ---- Literature ----
+  - id: feb2-043
+    category: literature
+    difficulty: 2
+    prompt: Which 1985 novel imagines a theocratic America where women are state property?
+    answer: The Handmaid's Tale
+    distractors: [Oryx and Crake, The Children of Men, The Fifth Sacred Thing]
+    fact: Margaret Atwood began it in West Berlin and has said she put nothing in it that had not happened somewhere already. The author of the first distractor is the same Canadian, writing nearly twenty years later.
+    era: 1980s
+
+  - id: feb2-044
+    category: literature
+    difficulty: 3
+    prompt: Which 1980 novel is a murder mystery set in a fourteenth-century monastery?
+    answer: The Name of the Rose
+    distractors: [The Pillars of the Earth, Baudolino, The Cloister and the Hearth]
+    fact: Umberto Eco was a professor of semiotics who expected it to sell a few thousand copies to academics. It sold over fifty million, and he said he set it in a monastery because he wanted to poison a monk.
+    era: 1980s
+
+  - id: feb2-045
+    category: literature
+    difficulty: 3
+    prompt: Which 1983 novel began a comic fantasy series set on a flat world carried by a turtle?
+    answer: The Colour of Magic
+    distractors: [Good Omens, Mort, Strata]
+    fact: Terry Pratchett wrote more than forty in the sequence and was for a decade the most shoplifted author in Britain, which he said he took as a compliment. Mort is the fourth of them.
+    era: 1980s
+
+  - id: feb2-046
+    category: literature
+    difficulty: 3
+    prompt: Which 1987 novel won Toni Morrison the Pulitzer Prize?
+    answer: Beloved
+    distractors: [Jazz, Paradise, The Bluest Eye]
+    fact: Based on a real woman who escaped slavery in Kentucky and killed her own child rather than see her taken back. Forty-eight writers published a letter protesting that Morrison had not yet won a major American prize; she won this one months later.
+    era: 1980s
+
+  - id: feb2-047
+    category: literature
+    difficulty: 4
+    prompt: Which 1989 Booker winner is narrated by an English butler on a motoring holiday?
+    answer: The Remains of the Day
+    distractors: [A Pale View of Hills, An Artist of the Floating World, The Unconsoled]
+    fact: Kazuo Ishiguro wrote it in four weeks of what his wife and he called the Crash, during which he did nothing else and answered no post. All three distractors are also his.
+    era: 1980s
+
+  - id: feb2-048
+    category: literature
+    difficulty: 4
+    prompt: Which 1996 novel runs past a thousand pages with nearly four hundred endnotes?
+    answer: Infinite Jest
+    distractors: [Underworld, A Suitable Boy, Mason & Dixon]
+    fact: The endnotes have footnotes of their own, and David Foster Wallace said they were there to disrupt the reading on purpose. The title is from Hamlet, about Yorick's skull.
+    era: 1990s
+
+  # ---- Space & Aviation ----
+  - id: feb2-049
+    category: space-aviation
+    difficulty: 2
+    prompt: Which Soviet shuttle flew once, without a crew, in 1988?
+    answer: Buran
+    distractors: [Soyuz, Energia, Zarya]
+    fact: 'Two orbits and an automatic landing in a crosswind, which the American shuttle never attempted. Energia is the trap: that was the rocket that launched it. The programme was cancelled and the orbiter was crushed when its hangar collapsed in 2002.'
+    era: 1980s
+
+  - id: feb2-050
+    category: space-aviation
+    difficulty: 3
+    prompt: Which 1981 airliner was the first wide-body designed for a two-person flight deck?
+    answer: The Boeing 767
+    distractors: [The Airbus A300, The Lockheed L-1011, The McDonnell Douglas DC-10]
+    fact: 'It needed a presidential commission to confirm that two pilots were enough and no flight engineer was required, which the unions fought. The A300 is the hard one: it went to two crew in 1982, just after.'
+    era: 1980s
+
+  - id: feb2-051
+    category: space-aviation
+    difficulty: 3
+    prompt: Which spacecraft reached Jupiter in 1995 and dropped a probe into its atmosphere?
+    answer: Galileo
+    distractors: [Ulysses, Magellan, Juno]
+    fact: Its main antenna never unfolded, so everything came back through a small backup at a tiny fraction of the planned rate, and the team rewrote the onboard software in flight to compress the data. It worked for eight years.
+    era: 1990s
+
+  - id: feb2-052
+    category: space-aviation
+    difficulty: 3
+    prompt: Which American space station fell to earth in 1979, scattering debris over Australia?
+    answer: Skylab
+    distractors: [Salyut 1, Genesis I, Spacelab]
+    fact: Solar activity dragged it down sooner than expected and there was no craft able to boost it. A shire council in Western Australia fined NASA 400 dollars for littering, which went unpaid for thirty years.
+    era: 1970s
+
+  - id: feb2-053
+    category: space-aviation
+    difficulty: 4
+    prompt: Who became the first Canadian in space, on a 1984 shuttle flight?
+    answer: Marc Garneau
+    distractors: [Roberta Bondar, Chris Hadfield, Steve MacLean]
+    fact: A naval engineer picked from more than 4,000 applicants when Canada was offered seats in exchange for building the shuttle's arm. He flew three times and later became a member of parliament and a cabinet minister.
+    era: 1980s
+
+  - id: feb2-054
+    category: space-aviation
+    difficulty: 4
+    prompt: Which aircraft flew around the world in 1986 without refuelling or landing?
+    answer: The Rutan Voyager
+    distractors: [The Spirit of St. Louis, The Breitling Orbiter, The GlobalFlyer]
+    fact: Nine days, two crew in a cabin the size of a telephone box, and it took off so heavily loaded that both wingtips scraped the runway and broke off. It hangs in the Smithsonian next to the Spirit of St. Louis.
+    era: 1980s
+
+  # ---- Stage & Musicals ----
+  - id: feb2-055
+    category: stage-musicals
+    difficulty: 2
+    prompt: Which 1989 musical was set partly in a Saigon bar during the Vietnam War?
+    answer: Miss Saigon
+    distractors: [South Pacific, Pacific Overtures, The King and I]
+    fact: A retelling of Madame Butterfly by the pair who had written Les Miserables. Its London run lasted ten years, and the helicopter that landed on stage each night was the most expensive piece of scenery then built.
+    era: 1980s
+
+  - id: feb2-056
+    category: stage-musicals
+    difficulty: 2
+    prompt: Which 1984 musical had its cast perform on roller skates as railway engines?
+    answer: Starlight Express
+    distractors: [Barnum, Cats, Chess]
+    fact: The theatre was rebuilt with a track running through and over the audience. It ran eighteen years in London and lost money on Broadway, where critics decided the whole thing was a train set for grown-ups.
+    era: 1980s
+
+  - id: feb2-057
+    category: stage-musicals
+    difficulty: 3
+    prompt: Which 1984 Sondheim musical was built around a painting by Georges Seurat?
+    answer: Sunday in the Park with George
+    distractors: [Passion, Assassins, Pacific Overtures]
+    fact: The first act assembles A Sunday Afternoon on the Island of La Grande Jatte on stage, figure by figure, as the finale. It lost the Tony for best musical and won the Pulitzer for drama, which musicals almost never do.
+    era: 1980s
+
+  - id: feb2-058
+    category: stage-musicals
+    difficulty: 3
+    prompt: Which 1981 musical followed a Motown-style girl group and its discarded lead singer?
+    answer: Dreamgirls
+    distractors: [Ain't Misbehavin', The Wiz, Sophisticated Ladies]
+    fact: Nobody involved would confirm it was about the Supremes, and nobody believed them. Jennifer Holliday's number closing the first act stopped the show nightly and won her the Tony.
+    era: 1980s
+
+  - id: feb2-059
+    category: stage-musicals
+    difficulty: 3
+    prompt: Which 1979 play set a mediocre court composer against Mozart?
+    answer: Amadeus
+    distractors: [Equus, The Royal Hunt of the Sun, Lettice and Lovage]
+    fact: Peter Shaffer invented almost all of the rivalry; Salieri was a respected teacher who taught Beethoven and Schubert. The film version five years later won eight Oscars. The other three are Shaffer's too.
+    era: 1970s
+
+  - id: feb2-060
+    category: stage-musicals
+    difficulty: 4
+    prompt: Which 1993 musical is set in a Latin American prison cell shared by two men?
+    answer: Kiss of the Spider Woman
+    distractors: [Nine, Grand Hotel, City of Angels]
+    fact: From a Manuel Puig novel, by the pair who wrote Cabaret and Chicago. It was mauled at a try-out in New York, rebuilt entirely in Toronto and London, and came back to win the Tony for best musical.
+    era: 1990s

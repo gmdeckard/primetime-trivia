@@ -1,0 +1,603 @@
+# Jan1
+#
+# Season set 2 of 7. Ten categories of six: one question per category per
+# round at ten per round, six rounds, one night.
+#
+# Weighted to 1975-1996. Difficulty 12 at d2, 30 at d3, 18 at d4. Four
+# Canadian subjects, spread across four categories, each answerable by an
+# American who was paying attention at the time.
+#
+# Provenance: `source:` means the prompt text is the Open Trivia Database's.
+# Where its distractors failed house rule 1 they were replaced and the
+# question says so. Every fact line was written here.
+pack:
+  id: jan1
+  name: Jan1
+  audience: 35-75
+  created: 2026-12-02
+  origin: seeded
+  model: claude-opus-5 (Claude Code session)
+  reviewedBy: "UNREVIEWED - answers and facts checked by the authoring session only; no human review yet"
+  notes: >-
+    Season set 2 of 7. Era-shifted to 1975-1996. 16 of 60 questions keep prompt
+    text imported from opentdb.com (CC BY-SA 4.0) and are marked; the rest were
+    written here. See docs/SEASON-SETS.md.
+
+questions:
+  # ---- Popular Music 1955-1995 ----
+  - id: jan1-001
+    category: music-popular
+    difficulty: 2
+    prompt: Which band had 1975 hits with 'One of These Nights' and 'Lyin' Eyes'?
+    answer: The Eagles
+    distractors: [The Doobie Brothers, Fleetwood Mac, America]
+    fact: Both from the album that gave the first its name, and the record where Don Felder's guitar started pushing the band away from country rock. Joe Walsh joined the year after. Distractors replaced; the source offered a band called Fools Gold.
+    era: 1970s
+    source: Open Trivia Database (opentdb.com)
+    license: CC BY-SA 4.0
+
+  - id: jan1-002
+    category: music-popular
+    difficulty: 3
+    prompt: Who had a 1976 hit with 'You Make Me Feel Like Dancing'?
+    answer: Leo Sayer
+    distractors: [Elton John, Billy Joel, Andy Gibb]
+    fact: Written with Vini Poncia in about twenty minutes as a joke about disco, and it won the Grammy for best R&B song, which nobody involved expected. His falsetto on it was not his usual voice.
+    era: 1970s
+    source: Open Trivia Database (opentdb.com)
+    license: CC BY-SA 4.0
+
+  - id: jan1-003
+    category: music-popular
+    difficulty: 3
+    prompt: For which civil rights leader did Stevie Wonder write 'Happy Birthday' in 1980?
+    answer: Martin Luther King Jr
+    distractors: [Nelson Mandela, Rosa Parks, Medgar Evers]
+    fact: 'It was a campaign record, not a tribute: he wanted King''s birthday made a federal holiday and toured for it. The bill was signed in 1983 and first observed in 1986. In Britain the song is just what you sing at parties.'
+    era: 1980s
+    source: Open Trivia Database (opentdb.com)
+    license: CC BY-SA 4.0
+
+  - id: jan1-004
+    category: music-popular
+    difficulty: 3
+    prompt: Who released the 1991 album 'Out of Time'?
+    answer: R.E.M.
+    distractors: ["10,000 Maniacs", U2, The Cure]
+    fact: Their seventh album and the one that took a college radio band to number one in both Britain and America, on the strength of a mandolin figure in 'Losing My Religion'. Distractors replaced; the source offered Coldplay, who did not exist.
+    era: 1990s
+    source: Open Trivia Database (opentdb.com)
+    license: CC BY-SA 4.0
+
+  - id: jan1-005
+    category: music-popular
+    difficulty: 4
+    prompt: Who recorded the 1975 album 'Captain Fantastic and the Brown Dirt Cowboy'?
+    answer: Elton John
+    distractors: [Billy Joel, John Denver, Joe Cocker]
+    fact: The first album in history to enter the Billboard chart at number one. Captain Fantastic is him and the Brown Dirt Cowboy is Bernie Taupin; the record tells the story of the pair failing to get anywhere in the sixties.
+    era: 1970s
+    source: Open Trivia Database (opentdb.com)
+    license: CC BY-SA 4.0
+
+  - id: jan1-006
+    category: music-popular
+    difficulty: 4
+    prompt: Which band won best British group at the first Brit Awards in 1977?
+    answer: The Beatles
+    distractors: [Pink Floyd, The Rolling Stones, The Who]
+    fact: They had been broken up for seven years. The ceremony was a one-off for the Queen's Silver Jubilee and only became annual in 1982, which is why the first one is so easy to forget.
+    era: 1970s
+    source: Open Trivia Database (opentdb.com)
+    license: CC BY-SA 4.0
+
+  # ---- Classic Film & Television ----
+  - id: jan1-007
+    category: film-tv
+    difficulty: 2
+    prompt: Which 1984 crime series was pitched to its network as "MTV cops"?
+    answer: Miami Vice
+    distractors: [Crime Story, "Spenser: For Hire", Riptide]
+    fact: Those two words were the whole pitch, reportedly scribbled on a napkin. The music budget ran to roughly ten thousand dollars an episode, which bought the actual records rather than imitations of them, and the wardrobe rule was no earth tones.
+    era: 1980s
+
+  - id: jan1-008
+    category: film-tv
+    difficulty: 3
+    prompt: Who played the title role in the 1990 film 'Edward Scissorhands'?
+    answer: Johnny Depp
+    distractors: [Michael Keaton, Matthew Broderick, Crispin Glover]
+    fact: 'He had 169 words of dialogue in the whole picture and took the part to get away from television teen idol work. Keaton is the hard one to dismiss: he was Tim Burton''s lead in the two films either side of it.'
+    era: 1990s
+    source: Open Trivia Database (opentdb.com)
+    license: CC BY-SA 4.0
+
+  - id: jan1-009
+    category: film-tv
+    difficulty: 3
+    prompt: Who played the US marshal pursuing Harrison Ford in the 1993 film 'The Fugitive'?
+    answer: Tommy Lee Jones
+    distractors: [Gene Hackman, Harvey Keitel, Robert Duvall]
+    fact: He won the supporting actor Oscar for it and improvised the line about not caring whether Ford was innocent. The film was shot without a finished script, which is why the train crash happens so early.
+    era: 1990s
+    source: Open Trivia Database (opentdb.com)
+    license: CC BY-SA 4.0
+
+  - id: jan1-010
+    category: film-tv
+    difficulty: 3
+    prompt: Which Canadian actor played both Alex P. Keaton and Marty McFly?
+    answer: Michael J. Fox
+    distractors: [Matthew Broderick, Anthony Michael Hall, Judge Reinhold]
+    fact: 'Born in Edmonton, raised in Burnaby, and shooting both parts at once in 1985: Family Ties by day, Back to the Future from six in the evening until dawn. He added the J because another actor already held his name.'
+    era: 1980s
+
+  - id: jan1-011
+    category: film-tv
+    difficulty: 4
+    prompt: What were most of the extras on 'Mad Max' paid with in 1979?
+    answer: Beer
+    distractors: [Food vouchers, Petrol, Nothing at all]
+    fact: The budget was about 350,000 Australian dollars and the director had been an emergency room doctor, which is where the road trauma came from. It made around 100 million and held the record for profit ratio for twenty years.
+    era: 1970s
+    source: Open Trivia Database (opentdb.com)
+    license: CC BY-SA 4.0
+
+  - id: jan1-012
+    category: film-tv
+    difficulty: 4
+    prompt: Which former Star Trek actor directed 'Three Men and a Baby' in 1987?
+    answer: Leonard Nimoy
+    distractors: [William Shatner, George Takei, James Doohan]
+    fact: 'It was the highest-grossing film in America that year, ahead of Fatal Attraction and Beverly Hills Cop II. Shatner is the plausible one: he directed a Star Trek picture himself two years later, and it was a disaster.'
+    era: 1980s
+    source: Open Trivia Database (opentdb.com)
+    license: CC BY-SA 4.0
+
+  # ---- Consumer Electronics ----
+  - id: jan1-013
+    category: consumer-electronics
+    difficulty: 2
+    prompt: Which 1979 Sony product was criticised at launch for having no recording function?
+    answer: The Walkman
+    distractors: [The Discman, The Watchman, The Betamax]
+    fact: Sony's own sales staff thought a cassette player that could not record was unsellable and the first run of 30,000 nearly went unsold. It had two headphone sockets, because the company assumed listening alone was rude.
+    era: 1970s
+
+  - id: jan1-014
+    category: consumer-electronics
+    difficulty: 3
+    prompt: Which 1985 console revived an American video game market that had collapsed in 1983?
+    answer: The Nintendo Entertainment System
+    distractors: [The Sega Master System, The Atari 7800, The ColecoVision]
+    fact: Retailers had been so badly burned in 1983 that Nintendo sold it as a toy, with a robot accessory, rather than admit it was a games console. All three distractors were on sale against it and none of them mattered.
+    era: 1980s
+
+  - id: jan1-015
+    category: consumer-electronics
+    difficulty: 3
+    prompt: Which 1978 home video format used a twelve-inch reflective disc and could not record?
+    answer: LaserDisc
+    distractors: [SelectaVision CED, Video 2000, VHD]
+    fact: Launched as DiscoVision with Jaws. The picture beat tape comfortably and it never sold, because people wanted to record television more than they wanted it to look good. It survived in schools and film societies.
+    era: 1970s
+
+  - id: jan1-016
+    category: consumer-electronics
+    difficulty: 3
+    prompt: Which company sold the first handheld mobile telephone in 1983, for nearly 4,000 dollars?
+    answer: Motorola
+    distractors: [AT&T, Nokia, Ericsson]
+    fact: The DynaTAC 8000X weighed about two pounds, gave thirty minutes of talk and took ten hours to charge. The engineer behind it had made the first handheld call a decade earlier, to his rival at Bell Labs.
+    era: 1980s
+
+  - id: jan1-017
+    category: consumer-electronics
+    difficulty: 4
+    prompt: Which 1981 RCA video format played discs with a stylus riding in a groove?
+    answer: SelectaVision CED
+    distractors: [LaserDisc, VHD, Video 2000]
+    fact: RCA spent fifteen years and a reported 600 million dollars on it and withdrew it in 1984. It worked, but a contact stylus wore the disc out, and by 1981 the argument against any non-recording format was already lost.
+    era: 1980s
+
+  - id: jan1-018
+    category: consumer-electronics
+    difficulty: 4
+    prompt: Which 1987 Sony tape format recorded digitally but was held back in America by copyright law?
+    answer: DAT
+    distractors: [MiniDisc, Digital Compact Cassette, Elcaset]
+    fact: Record companies saw perfect copies and lobbied hard. The 1992 Audio Home Recording Act forced copy-management hardware into consumer machines, by which time the window had closed. It lived on in recording studios.
+    era: 1980s
+
+  # ---- Computers & The Internet ----
+  - id: jan1-019
+    category: computers-internet
+    difficulty: 2
+    prompt: Which 1982 machine became the best-selling single computer model ever made?
+    answer: The Commodore 64
+    distractors: [The Apple II, The ZX Spectrum, The Atari 800]
+    fact: Somewhere between 12 and 17 million, sold in toy shops and department stores rather than computer dealers. Commodore owned its own chip foundry, which is how it could undercut everyone and start a price war it won.
+    era: 1980s
+
+  - id: jan1-020
+    category: computers-internet
+    difficulty: 3
+    prompt: Which word was being typed when the first ARPANET message crashed the system in 1969?
+    answer: LOGIN
+    distractors: [HELLO, READY, CONNECT]
+    fact: They got the L and the O, then the receiving machine fell over. So the first thing ever sent between two computers on the network was 'LO', which is a better opening line than anything they had planned.
+    era: 1960s
+
+  - id: jan1-021
+    category: computers-internet
+    difficulty: 3
+    prompt: Which 1979 program turned the Apple II into a business machine?
+    answer: VisiCalc
+    distractors: [Lotus 1-2-3, Multiplan, SuperCalc]
+    fact: The first spreadsheet. People bought a 2,000-dollar computer to run a 100-dollar program, which is the first time software sold hardware. Lotus 1-2-3 did the same for the IBM PC four years later and buried it.
+    era: 1970s
+
+  - id: jan1-022
+    category: computers-internet
+    difficulty: 3
+    prompt: Which service let home computer owners dial into message boards and chat in the early 1980s?
+    answer: CompuServe
+    distractors: [Prodigy, America Online, The Source]
+    fact: Its CB Simulator of 1980 was the first public online chat anyone could buy, and it billed by the hour at rates that taught a generation to type fast. Prodigy and America Online both arrived later and outlived it.
+    era: 1980s
+
+  - id: jan1-023
+    category: computers-internet
+    difficulty: 4
+    prompt: Which CERN researcher wrote the 1989 proposal that became the World Wide Web?
+    answer: Tim Berners-Lee
+    distractors: [Vint Cerf, Robert Metcalfe, Marc Andreessen]
+    fact: 'His manager wrote ''vague but exciting'' on it. All three distractors built something the web needed: Cerf the protocols underneath it, Metcalfe ethernet, Andreessen the browser that made it popular.'
+    era: 1980s
+
+  - id: jan1-024
+    category: computers-internet
+    difficulty: 4
+    prompt: Which system carried worldwide discussion groups a decade before the web?
+    answer: Usenet
+    distractors: [BITNET, FidoNet, Telnet]
+    fact: Set up in 1979 between Duke and the University of North Carolina, and it spread by machines telephoning each other overnight to swap messages. Much of internet culture, including the word spam, started in its newsgroups.
+    era: 1970s
+
+  # ---- Sports ----
+  - id: jan1-025
+    category: sports
+    difficulty: 2
+    prompt: Which country won the 1994 World Cup, held in the United States?
+    answer: Brazil
+    distractors: [Italy, Germany, Argentina]
+    fact: The only final decided on penalties, and Roberto Baggio put the last one over the bar. American organisers were told nobody would come; the tournament still holds the record for average attendance.
+    era: 1990s
+
+  - id: jan1-026
+    category: sports
+    difficulty: 3
+    prompt: Whose 1980 Wimbledon final against Bjorn Borg included an 18-16 tiebreak?
+    answer: John McEnroe
+    distractors: [Jimmy Connors, Ivan Lendl, Vitas Gerulaitis]
+    fact: He won that tiebreak, saving seven match points, and lost the match. Borg took the fifth set 8-6 for his fifth straight title. McEnroe beat him there the next year and Borg retired at 26.
+    era: 1980s
+
+  - id: jan1-027
+    category: sports
+    difficulty: 3
+    prompt: Which city hosted the 1984 Summer Olympics boycotted by the Soviet bloc?
+    answer: Los Angeles
+    distractors: [Montreal, Seoul, Moscow]
+    fact: Payback for the American boycott of Moscow in 1980. It was the first privately financed games, the first to turn a profit, and the surplus still funds youth sport in southern California.
+    era: 1980s
+
+  - id: jan1-028
+    category: sports
+    difficulty: 3
+    prompt: Which Canadian sprinter was stripped of 100m gold at the 1988 Seoul Olympics?
+    answer: Ben Johnson
+    distractors: [Donovan Bailey, Bruny Surin, Desai Williams]
+    fact: 'He beat Carl Lewis in 9.79 and tested positive for stanozolol within three days. Six of the eight men in that final were eventually linked to drugs. Bailey is the trap: a Canadian who won the same event clean, eight years later.'
+    era: 1980s
+
+  - id: jan1-029
+    category: sports
+    difficulty: 4
+    prompt: Whose career hits record did Pete Rose break in 1985?
+    answer: Ty Cobb
+    distractors: [Stan Musial, Hank Aaron, Tris Speaker]
+    fact: Hit number 4,192, in Cincinnati, where he was player-manager. Cobb's total had stood for 57 years. Rose was banned from baseball four years later for betting on games, and the record has not been approached since.
+    era: 1980s
+
+  - id: jan1-030
+    category: sports
+    difficulty: 4
+    prompt: What stopped Game 3 of the 1989 World Series for ten days?
+    answer: An earthquake
+    distractors: [A players' strike, A stadium fire, A power failure]
+    fact: Loma Prieta, half an hour before the first pitch, with both teams from the Bay Area and the stadium full. The broadcast feed carried the shaking live. Oakland swept San Francisco when play resumed.
+    era: 1980s
+
+  # ---- The Twentieth Century ----
+  - id: jan1-031
+    category: history-20c
+    difficulty: 2
+    prompt: Whose citizens were allowed to cross freely into the West on 9 November 1989?
+    answer: East Germany's
+    distractors: [Hungary's, Czechoslovakia's, Poland's]
+    fact: 'The announcement was a muddle: a spokesman read a draft regulation and, asked when it applied, said immediately. Nobody had authorised that, and by the time anyone could correct it the crowds were already through.'
+    era: 1980s
+
+  - id: jan1-032
+    category: history-20c
+    difficulty: 3
+    prompt: In which city did the army crush a pro-democracy protest in June 1989?
+    answer: Beijing
+    distractors: [Shanghai, Guangzhou, Nanjing]
+    fact: Six weeks of occupation of Tiananmen Square ended overnight on 3 June. The death toll has never been established and the subject is still not discussable in China, where the photograph of the man and the tank is unknown to most people.
+    era: 1980s
+
+  - id: jan1-033
+    category: history-20c
+    difficulty: 3
+    prompt: Which Canadian province held a 1980 referendum on sovereignty-association?
+    answer: Quebec
+    distractors: [Ontario, Alberta, New Brunswick]
+    fact: Sixty per cent voted no. The wording asked only for a mandate to negotiate, not for independence itself, which both sides argued about for the whole campaign. A second referendum in 1995 lost by about one per cent.
+    era: 1980s
+
+  - id: jan1-034
+    category: history-20c
+    difficulty: 3
+    prompt: Which two countries fought a war from 1980 to 1988 that killed about a million people?
+    answer: Iran and Iraq
+    distractors: [India and Pakistan, Ethiopia and Somalia, Vietnam and Cambodia]
+    fact: Trench lines, gas and human-wave attacks, which is why it is often compared to the First World War. It ended with the border exactly where it had started, and both the Soviet Union and the West had armed Iraq.
+    era: 1980s
+
+  - id: jan1-035
+    category: history-20c
+    difficulty: 4
+    prompt: Which country voted in a 1975 referendum to stay in the European Community?
+    answer: The United Kingdom
+    distractors: [Denmark, Norway, Ireland]
+    fact: 'Sixty-seven per cent voted to remain, two years after joining, in a campaign that split both main parties. Norway is the trap: it had voted the other way in 1972 and stayed out.'
+    era: 1970s
+
+  - id: jan1-036
+    category: history-20c
+    difficulty: 4
+    prompt: Which leader was forced out by the People Power revolution of 1986?
+    answer: Ferdinand Marcos
+    distractors: [Suharto, Ngo Dinh Diem, Chiang Kai-shek]
+    fact: Four days of crowds on a Manila highway, after an election he had plainly stolen from the widow of the man he was accused of having killed. The Americans flew him to Hawaii. Suharto lasted another twelve years in Indonesia.
+    era: 1980s
+
+  # ---- The Natural World ----
+  - id: jan1-037
+    category: natural-world
+    difficulty: 2
+    prompt: How many hearts does an octopus have?
+    answer: Three
+    distractors: [One, Two, Four]
+    fact: Two pump blood through the gills and one through the rest of the body, and the third stops when the animal swims, which is why octopuses prefer to crawl. Their blood is blue because it carries copper rather than iron.
+    source: Open Trivia Database (opentdb.com)
+    license: CC BY-SA 4.0
+
+  - id: jan1-038
+    category: natural-world
+    difficulty: 2
+    prompt: The extinct thylacine was native to which island?
+    answer: Tasmania
+    distractors: [New Guinea, Sri Lanka, Madagascar]
+    fact: A marsupial that looked like a dog, had a pouch in both sexes and could open its jaw almost 80 degrees. A bounty paid per head from 1888 finished it; the last one died in Hobart zoo in 1936.
+    source: Open Trivia Database (opentdb.com)
+    license: CC BY-SA 4.0
+
+  - id: jan1-039
+    category: natural-world
+    difficulty: 3
+    prompt: Which fish, known only from fossils and thought extinct for millions of years, was caught alive off South Africa in 1938?
+    answer: The coelacanth
+    distractors: [The lungfish, The sturgeon, The lamprey]
+    fact: A museum curator in East London spotted it in a trawler's catch and could not get it preserved in time. It took fourteen years to find a second. Its fossil record stops about 66 million years ago, which is why it gets called a living fossil.
+
+  - id: jan1-040
+    category: natural-world
+    difficulty: 3
+    prompt: What name is given to the periodic warming of the eastern Pacific that disrupts weather worldwide?
+    answer: El Niño
+    distractors: [The Gulf Stream, The jet stream, The monsoon]
+    fact: Peruvian fishermen named it for the Christ child, because it arrived around Christmas and the anchovies left. The 1982-83 event was the first one meteorologists tracked properly, and it caught them out completely.
+    era: 1980s
+
+  - id: jan1-041
+    category: natural-world
+    difficulty: 3
+    prompt: Which mountain lost 1,300 feet of its summit in a May 1980 eruption?
+    answer: Mount St. Helens
+    distractors: [Mount Rainier, Mount Hood, Lassen Peak]
+    fact: The north face slid away first, in the largest landslide ever recorded, which uncorked the magma sideways. Fifty-seven people died, including a volcanologist who had been radioing readings out that morning.
+    era: 1980s
+
+  - id: jan1-042
+    category: natural-world
+    difficulty: 4
+    prompt: Chronic wasting disease infects which family of animals?
+    answer: Deer
+    distractors: [Cattle, Wild cats, Wild dogs]
+    fact: 'Deer, elk, moose and reindeer. It is a prion disease, like BSE in cattle and scrapie in sheep, which is what makes the cattle option hard to dismiss: same mechanism, different family.'
+    source: Open Trivia Database (opentdb.com)
+    license: CC BY-SA 4.0
+
+  # ---- Literature ----
+  - id: jan1-043
+    category: literature
+    difficulty: 2
+    prompt: In 'The Hitchhiker's Guide to the Galaxy', what is the answer to life, the universe and everything?
+    answer: "42"
+    distractors: ["7", "100", "0"]
+    fact: Douglas Adams said for years that he picked it because it was the funniest two-digit number, and denied every theory anyone offered. The joke is that the computer takes seven and a half million years and nobody wrote down the question.
+    era: 1970s
+    source: Open Trivia Database (opentdb.com)
+    license: CC BY-SA 4.0
+
+  - id: jan1-044
+    category: literature
+    difficulty: 2
+    prompt: Who wrote the 1967 horror novel 'Rosemary's Baby'?
+    answer: Ira Levin
+    distractors: [Robert Bloch, Richard Matheson, Shirley Jackson]
+    fact: He also wrote The Stepford Wives and The Boys from Brazil, and a play, Deathtrap, that ran four years on Broadway. Distractors replaced; the source offered Mary Shelley, who had been dead 116 years.
+    era: 1960s
+    source: Open Trivia Database (opentdb.com)
+    license: CC BY-SA 4.0
+
+  - id: jan1-045
+    category: literature
+    difficulty: 3
+    prompt: In 'Little Women', which of the March sisters marries Laurie?
+    answer: Amy
+    distractors: [Jo, Meg, Beth]
+    fact: Readers wanted Jo to have him and wrote to Alcott demanding it. She refused, married Jo to a middle-aged professor instead, and said she would not marry Jo to anybody just to please people.
+    source: Open Trivia Database (opentdb.com)
+    license: CC BY-SA 4.0
+
+  - id: jan1-046
+    category: literature
+    difficulty: 3
+    prompt: Which 1977 Toni Morrison novel won the National Book Critics Circle Award?
+    answer: Song of Solomon
+    distractors: [Beloved, Sula, Tar Baby]
+    fact: 'The book that made her reputation, ten years before Beloved took the Pulitzer. All three distractors are hers, which is the whole difficulty: Sula came in 1973 and Tar Baby in 1981.'
+    era: 1970s
+
+  - id: jan1-047
+    category: literature
+    difficulty: 3
+    prompt: Which novel won Salman Rushdie the 1981 Booker Prize?
+    answer: Midnight's Children
+    distractors: [The Satanic Verses, Shame, The Moor's Last Sigh]
+    fact: It was later voted the best Booker winner of the prize's first forty years. The other three are his as well. The Satanic Verses is the one everybody reaches for, and it lost the Booker in 1988.
+    era: 1980s
+
+  - id: jan1-048
+    category: literature
+    difficulty: 4
+    prompt: Which 1939 novel has a character named Homer Simpson?
+    answer: The Day of the Locust
+    distractors: [Of Mice and Men, A Separate Peace, The Big Sleep]
+    fact: Nathanael West's Hollywood novel, about a hotel bookkeeper from Iowa who comes west for his health. Matt Groening has said the name came from his own father, and that West's character was a coincidence he only learned about later.
+    source: Open Trivia Database (opentdb.com)
+    license: CC BY-SA 4.0
+
+  # ---- Medicine & The Body ----
+  - id: jan1-049
+    category: medicine
+    difficulty: 2
+    prompt: Which disease took its name from a 1976 outbreak at a Philadelphia hotel convention?
+    answer: Legionnaires' disease
+    distractors: [Lyme disease, Toxic shock syndrome, Reye's syndrome]
+    fact: 'An American Legion convention at the Bellevue-Stratford: 182 fell ill and 29 died, and the cause took six months to find. The bacterium had been breeding in the air conditioning, which changed how such systems are maintained everywhere.'
+    era: 1970s
+
+  - id: jan1-050
+    category: medicine
+    difficulty: 3
+    prompt: Which hormone did Banting and Best isolate in Toronto in 1921?
+    answer: Insulin
+    distractors: [Adrenaline, Thyroxine, Cortisone]
+    fact: The first patient was a 14-year-old boy weighing 65 pounds and expected to die within weeks. The patent was sold to the University of Toronto for one dollar, because Banting thought a doctor should not profit from it.
+    era: 1920s
+
+  - id: jan1-051
+    category: medicine
+    difficulty: 3
+    prompt: Which virus was identified in 1983 as the cause of AIDS?
+    answer: HIV
+    distractors: [HTLV-1, Hepatitis B, Cytomegalovirus]
+    fact: Found at the Pasteur Institute in Paris, and an American laboratory claimed the discovery too, which took a treaty between two governments to settle. All three distractors were seriously proposed as the cause first.
+    era: 1980s
+
+  - id: jan1-052
+    category: medicine
+    difficulty: 3
+    prompt: Which imaging technique, in clinical use from the early 1980s, uses magnetic fields rather than X-rays?
+    answer: MRI
+    distractors: [CT, PET, Ultrasound]
+    fact: It was called nuclear magnetic resonance imaging until hospitals found patients would not get into anything with 'nuclear' on it. The physics had been understood since the 1940s; the computing to turn it into a picture had not.
+    era: 1980s
+
+  - id: jan1-053
+    category: medicine
+    difficulty: 4
+    prompt: Which drug, approved in 1983, made organ transplants routine by suppressing rejection?
+    answer: Cyclosporine
+    distractors: [Prednisone, Azathioprine, Methotrexate]
+    fact: Isolated from a soil fungus collected in Norway. One-year kidney graft survival went from about half to over eighty per cent, and liver and heart programmes became viable almost overnight. Azathioprine is what it replaced.
+    era: 1980s
+
+  - id: jan1-054
+    category: medicine
+    difficulty: 4
+    prompt: Which 1982 device kept the dentist Barney Clark alive for 112 days?
+    answer: An artificial heart
+    distractors: [A heart-lung machine, A left ventricular assist device, An iron lung]
+    fact: The Jarvik-7, driven by a compressor the size of a washing machine that he was tethered to for the rest of his life. He had signed on knowing it would not save him, and asked for the switch to be turned off more than once.
+    era: 1980s
+
+  # ---- Transportation ----
+  - id: jan1-055
+    category: transportation
+    difficulty: 2
+    prompt: Which 1984 vehicle created the minivan class in America?
+    answer: The Dodge Caravan
+    distractors: [The Ford Aerostar, The Chevrolet Astro, The Volkswagen Vanagon]
+    fact: Built on a car platform so it drove like a car and fitted a garage, which is the whole idea. Chrysler was close to collapse and had bet the company on it. The three distractors all arrived afterwards, chasing it.
+    era: 1980s
+
+  - id: jan1-056
+    category: transportation
+    difficulty: 3
+    prompt: Which British car maker did Ford buy in 1989?
+    answer: Jaguar
+    distractors: [Aston Martin, Lotus, Rover]
+    fact: 'Two and a half billion dollars for a company making about 50,000 cars a year of famously uncertain reliability. Aston Martin is the trap: Ford had bought that two years earlier, and General Motors took Lotus in 1986.'
+    era: 1980s
+
+  - id: jan1-057
+    category: transportation
+    difficulty: 3
+    prompt: Which train service cut the Paris to Lyon journey to two hours from 1981?
+    answer: The TGV
+    distractors: [The Shinkansen, The InterCity 125, The Eurostar]
+    fact: 'It ran on new track built dead straight over the hills rather than around them, because the trains had the power to climb. The Shinkansen is the trap: the Japanese were seventeen years ahead, from 1964.'
+    era: 1980s
+
+  - id: jan1-058
+    category: transportation
+    difficulty: 3
+    prompt: Which 1978 American law ended federal control of airline routes and fares?
+    answer: The Airline Deregulation Act
+    distractors: [The Staggers Rail Act, The Federal Aviation Act, The Civil Aeronautics Act]
+    fact: 'Fares fell, flying stopped being a thing people dressed for, and most of the old carriers were gone within fifteen years. The Staggers Act is the trap: the same idea applied to the railroads, two years later.'
+    era: 1970s
+
+  - id: jan1-059
+    category: transportation
+    difficulty: 4
+    prompt: Which 1990 American law required new oil tankers to have double hulls?
+    answer: The Oil Pollution Act
+    distractors: [The Clean Water Act, The Jones Act, The Merchant Marine Act]
+    fact: Passed after the Exxon Valdez put eleven million gallons into Prince William Sound. Single-hulled tankers were phased out over twenty-five years, and the law also made the owner liable without limit.
+    era: 1990s
+
+  - id: jan1-060
+    category: transportation
+    difficulty: 4
+    prompt: Which 1981 sports car had gullwing doors, unpainted stainless panels and a Northern Irish factory?
+    answer: The DeLorean DMC-12
+    distractors: [The Bricklin SV-1, The Lotus Esprit, The Triumph TR7]
+    fact: 'Built at Dunmurry with British government money, to put work into Belfast. About 9,000 were made before the company collapsed. The Bricklin is the real trap: gullwing doors, a government-funded factory, and Canadian.'
+    era: 1980s
