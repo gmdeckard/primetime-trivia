@@ -24,21 +24,32 @@ import { readFileSync } from 'node:fs';
 import { loadBank } from '../src/server/content.js';
 import { DraftStore } from '../src/server/drafts.js';
 import { packPrompts } from '../src/server/packs.js';
+import { DEFAULT_MODEL, MODELS, describeError, hasCredentials } from '../src/server/author.js';
+import { produceBatch } from '../src/server/pipeline.js';
+import { OPENTDB_CATEGORIES, UNAVAILABLE_REASON } from '../src/server/trivia-db.js';
 import {
-  DEFAULT_MODEL,
-  MODELS,
-  describeError,
-  generateQuestions,
-  hasCredentials,
-  verifyQuestions,
-} from '../src/server/author.js';
-import { MAX_BATCH, type Audience, type DraftBatch, type DraftQuestion } from '../shared/packs.js';
+  MAX_BATCH,
+  type Audience,
+  type DraftBatch,
+  type DraftQuestion,
+  type SourceId,
+} from '../shared/packs.js';
 
 interface PlannedBatch {
   category: string;
   count: number;
   difficulties: Array<1 | 2 | 3 | 4>;
   guidance?: string;
+  /**
+   * Where this batch's questions come from. Defaults to 'claude'.
+   *
+   * 'opentdb' is free on the question text and still pays for the reveal
+   * lines, because the source supplies none and content.ts requires one. It
+   * also cannot reach difficulty 4 — see the note in trivia-db.ts — so a plan
+   * that asks an opentdb batch for a 4 gets its hardest instead, and the run
+   * says so rather than relabelling it.
+   */
+  source?: SourceId;
 }
 
 interface Plan {
@@ -91,6 +102,19 @@ for (const b of plan.batches) {
     console.error(`  Batch for ${b.category} asks for ${b.count}; the cap is ${MAX_BATCH}.`);
     process.exit(2);
   }
+  if (b.source && b.source !== 'claude' && b.source !== 'opentdb') {
+    console.error(`  Batch for ${b.category} names unknown source "${b.source}".`);
+    process.exit(2);
+  }
+  // Checked here rather than at the call, so a plan that asks an impossible
+  // thing of the free source fails before the paid batches ahead of it run.
+  if (b.source === 'opentdb' && !OPENTDB_CATEGORIES[b.category]?.length) {
+    console.error(
+      `  Batch for ${b.category} asks Open Trivia DB for a category it does not have.\n` +
+        `  ${UNAVAILABLE_REASON[b.category] ?? 'No counterpart in that source.'}`,
+    );
+    process.exit(2);
+  }
 }
 
 const total = plan.batches.reduce((n, b) => n + b.count, 0);
@@ -100,10 +124,30 @@ console.log('');
 console.log(`  Plan: ${plan.batches.length} batch(es), ${total} question(s) requested`);
 console.log(`  Pack: ${plan.packId}    audience: ${plan.audience}    model: ${model}`);
 console.log('');
-console.log('  ' + 'category'.padEnd(26) + 'ask   difficulties');
+console.log('  ' + 'category'.padEnd(26) + 'ask   source    difficulties');
+let cappedBatches = 0;
 for (const b of plan.batches) {
   const name = bank.categoryById.get(b.category)!.name;
-  console.log('  ' + name.padEnd(26) + String(b.count).padStart(3) + '   ' + b.difficulties.join(','));
+  const source = b.source ?? 'claude';
+  const capped = source === 'opentdb' && b.difficulties.includes(4);
+  if (capped) cappedBatches += 1;
+  console.log(
+    '  ' +
+      name.padEnd(26) +
+      String(b.count).padStart(3) +
+      '   ' +
+      source.padEnd(9) +
+      ' ' +
+      b.difficulties.join(',') +
+      (capped ? '   <- no d4 in this source' : ''),
+  );
+}
+if (cappedBatches) {
+  console.log('');
+  console.log(
+    `  ${cappedBatches} opentdb batch(es) ask for difficulty 4, which that source does not have.`,
+  );
+  console.log('  Those slots will hold its hardest instead. Move them to a claude batch to get real 4s.');
 }
 
 /**
@@ -162,8 +206,11 @@ let produced = 0;
 const failures: string[] = [];
 
 for (const [i, b] of plan.batches.entries()) {
+  const source: SourceId = b.source ?? 'claude';
   const id = `${plan.packId}-${b.category}-${String(i + 1).padStart(2, '0')}`;
-  const label = `[${i + 1}/${plan.batches.length}] ${bank.categoryById.get(b.category)!.name}`;
+  const label =
+    `[${i + 1}/${plan.batches.length}] ${bank.categoryById.get(b.category)!.name}` +
+    (source === 'opentdb' ? ' (import)' : '');
 
   const already = drafts.get(id);
   if (already) {
@@ -172,9 +219,11 @@ for (const [i, b] of plan.batches.entries()) {
     continue;
   }
 
-  console.log(`\n  ${label}: generating ${b.count}...`);
+  console.log(`\n  ${label}: ${source === 'opentdb' ? 'importing' : 'generating'} ${b.count}...`);
   try {
-    const gen = await generateQuestions(
+    // Both sources run the same pipeline the author screen uses, including
+    // the fact pass an import cannot be published without.
+    const result = await produceBatch(
       {
         audience: plan.audience,
         category: b.category,
@@ -182,29 +231,30 @@ for (const [i, b] of plan.batches.entries()) {
         difficulties: b.difficulties,
         guidance: b.guidance,
         model,
+        source,
       },
       bank,
       [...publishedPackPrompts, ...(taken.get(b.category) ?? [])],
     );
-    spentCents += gen.costCents;
+    spentCents += result.costCents;
 
-    if (!gen.questions.length) {
-      console.log(`    nothing usable came back (${gen.rejectedDuplicates.length} duplicate(s) rejected).`);
+    if (!result.questions.length) {
+      console.log(`    nothing usable came back (${result.rejectedDuplicates.length} duplicate(s) rejected).`);
       failures.push(`${id}: empty batch`);
       continue;
     }
+
+    const tally = (v: DraftQuestion['verdict']) => result.questions.filter((d) => d.verdict === v).length;
+    const rejected = result.questions.filter((q) => q.status === 'rejected').length;
     console.log(
-      `    ${gen.questions.length} draft(s), ${gen.rejectedDuplicates.length} duplicate(s) rejected. Verifying...`,
+      `    ${result.questions.length} draft(s), ${result.rejectedDuplicates.length} duplicate(s) rejected.`,
     );
-
-    const checked = await verifyQuestions(gen.questions, model);
-    spentCents += checked.costCents;
-
-    const tally = (v: DraftQuestion['verdict']) => checked.drafts.filter((d) => d.verdict === v).length;
     console.log(
       `    verdicts: ${tally('correct')} correct, ${tally('suspect')} suspect, ` +
-        `${tally('wrong')} wrong, ${tally('unchecked')} unchecked`,
+        `${tally('wrong')} wrong, ${tally('unchecked')} unchecked` +
+        (rejected ? `    ${rejected} already rejected by the fact pass` : ''),
     );
+    for (const note of result.notes) console.log(`    note: ${note}`);
 
     const batch: DraftBatch = {
       id,
@@ -212,16 +262,18 @@ for (const [i, b] of plan.batches.entries()) {
       audience: plan.audience,
       category: b.category,
       requested: b.count,
-      model,
-      costCents: gen.costCents + checked.costCents,
-      questions: checked.drafts,
-      rejectedDuplicates: gen.rejectedDuplicates,
+      model: result.model,
+      costCents: result.costCents,
+      questions: result.questions,
+      rejectedDuplicates: result.rejectedDuplicates,
+      source: result.source,
+      notes: result.notes,
     };
     drafts.save(batch);
-    produced += checked.drafts.length;
+    produced += result.questions.length;
 
     const list = taken.get(b.category) ?? [];
-    for (const q of checked.drafts) list.push(q.prompt);
+    for (const q of result.questions) list.push(q.prompt);
     taken.set(b.category, list);
 
     console.log(`    saved ${id}  (this batch: $${(batch.costCents / 100).toFixed(2)})`);

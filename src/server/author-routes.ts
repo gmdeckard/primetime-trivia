@@ -1,16 +1,9 @@
 import { randomUUID } from 'node:crypto';
 import type { IncomingMessage, ServerResponse } from 'node:http';
-import { AUDIENCES, MAX_BATCH, SOURCES, type DraftBatch, type DraftQuestion, type GenerateRequest } from '../../shared/packs.js';
-import {
-  DEFAULT_MODEL,
-  MODELS,
-  describeError,
-  generateQuestions,
-  hasCredentials,
-  verifyQuestions,
-  writeFacts,
-} from './author.js';
-import { OPENTDB_CATEGORIES, UNAVAILABLE_REASON, importQuestions } from './trivia-db.js';
+import { AUDIENCES, MAX_BATCH, SOURCES, type DraftBatch, type GenerateRequest } from '../../shared/packs.js';
+import { DEFAULT_MODEL, MODELS, describeError, hasCredentials } from './author.js';
+import { produceBatch } from './pipeline.js';
+import { OPENTDB_CATEGORIES, UNAVAILABLE_REASON } from './trivia-db.js';
 import type { Bank } from './content.js';
 import type { DraftStore } from './drafts.js';
 import { listPacks, packPrompts, publishPack } from './packs.js';
@@ -108,72 +101,10 @@ export async function handleAuthorRoute(
       const body = await readJson<GenerateRequest>(req);
       const bank = deps.bank();
       const existing = packPrompts(deps.contentDir);
-      const model = body.model ?? DEFAULT_MODEL;
 
-      let questions: DraftQuestion[];
-      let rejectedDuplicates: string[];
-      let costCents = 0;
-      const notes: string[] = [];
-
-      if (body.source === 'opentdb') {
-        // An import arrives with no reveal line, so the fact-writing pass is
-        // not optional here the way verification is elsewhere: without it the
-        // batch cannot be published at all.
-        const imported = await importQuestions(body, bank, existing);
-        questions = imported.questions;
-        rejectedDuplicates = imported.rejectedDuplicates;
-        if (imported.difficultyCapped) {
-          notes.push(
-            'Open Trivia DB has no difficulty 4. The slots that asked for one hold its hardest instead.',
-          );
-        }
-
-        const category = bank.categoryById.get(body.category);
-        const prepared = await writeFacts(
-          questions,
-          { name: category?.name ?? body.category, blurb: category?.blurb ?? '' },
-          model,
-        );
-        questions = prepared.drafts;
-        costCents += prepared.costCents;
-
-        // Only verify what still has a chance. A question the fact pass already
-        // flagged is rejected whatever the verifier thinks of it, so checking it
-        // buys nothing and costs output tokens on exactly the batches that went
-        // worst - a category the source cannot fill pays twice for the news.
-        const worthChecking = questions.filter((q) => !prepared.flags.has(q.id));
-        if (worthChecking.length) {
-          const verified = await verifyQuestions(worthChecking, model);
-          costCents += verified.costCents;
-          const byId = new Map(verified.drafts.map((d) => [d.id, d]));
-          questions = questions.map((q) => byId.get(q.id) ?? q);
-        }
-
-        // Applied after verification on purpose. The fact pass is the only
-        // thing that saw the original options against the house rule about
-        // plausible distractors, and a verifier that likes the answer must not
-        // be able to promote a question the fact pass rejected.
-        questions = questions.map((q) => {
-          const flag = prepared.flags.get(q.id);
-          if (!flag) return q;
-          return {
-            ...q,
-            status: 'rejected' as const,
-            verdictNote: [q.verdictNote, flag].map((t) => t.trim()).filter(Boolean).join(' '),
-          };
-        });
-      } else {
-        const generated = await generateQuestions(body, bank, existing);
-        questions = generated.questions;
-        rejectedDuplicates = generated.rejectedDuplicates;
-        costCents += generated.costCents;
-
-        if (questions.length) {
-          const verified = await verifyQuestions(questions, generated.model);
-          questions = verified.drafts;
-          costCents += verified.costCents;
-        }
-      }
+      const produced = await produceBatch(body, bank, existing);
+      const { questions, rejectedDuplicates, notes } = produced;
+      const costCents = produced.costCents;
 
       const batch: DraftBatch = {
         id: randomUUID(),
@@ -181,11 +112,11 @@ export async function handleAuthorRoute(
         audience: body.audience,
         category: body.category,
         requested: body.count,
-        model,
+        model: produced.model,
         costCents: Math.round(costCents * 100) / 100,
         questions,
         rejectedDuplicates,
-        source: body.source ?? 'claude',
+        source: produced.source,
         notes,
       };
       deps.drafts.save(batch);
