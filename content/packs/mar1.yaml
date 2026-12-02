@@ -58,10 +58,10 @@ questions:
   - id: mar1-005
     category: music-popular
     difficulty: 4
-    prompt: Which 1977 album did David Bowie record in Berlin with Brian Eno?
+    prompt: Which 1977 album opened David Bowie's Berlin trilogy, made with Brian Eno?
     answer: Low
     distractors: ["Station to Station", Scary Monsters, Young Americans]
-    fact: Half of it has no singing at all. He had moved to Berlin to get off cocaine and shared a flat with Iggy Pop, whose own records he produced at the same time in the same studio.
+    fact: Half of it has no singing at all. Most of it was cut at a château in France and only finished at Hansa in Berlin; of the three, only "Heroes" was made in the city start to finish. He shared a Berlin flat with Iggy Pop and produced his records at the same time.
     era: 1970s
 
   - id: mar1-006
@@ -480,10 +480,10 @@ questions:
   - id: mar1-051
     category: medicine
     difficulty: 3
-    prompt: Which 1985 technique copies a chosen piece of DNA millions of times in a tube?
+    prompt: Which technique, published in 1985, copies a chosen piece of DNA millions of times in a tube?
     answer: PCR
     distractors: [Gel electrophoresis, Southern blotting, DNA sequencing]
-    fact: Kary Mullis said the idea came to him driving to a cabin in Mendocino County and that nobody at his company believed it mattered. It is the basis of DNA fingerprinting and of every genetic test since.
+    fact: Kary Mullis said the idea came to him in 1983 driving to a cabin in Mendocino County and that nobody at his company believed it mattered. It is the basis of DNA fingerprinting and of every genetic test since.
     era: 1980s
 
   - id: mar1-052

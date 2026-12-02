@@ -67,13 +67,11 @@ questions:
   - id: jan2-005
     category: music-popular
     difficulty: 4
-    prompt: Which of these acts did not play the Wembley half of Live Aid in 1985?
+    prompt: Which band's 1981 American tour put a perfume company's name on its tickets, in the first big corporate sponsorship in rock?
     answer: The Rolling Stones
-    distractors: [Queen, Elton John, David Bowie]
-    fact: Mick Jagger played the Philadelphia stage instead, with Tina Turner, which is what makes it hard. Queen's twenty minutes at Wembley is routinely voted the best live performance ever given.
+    distractors: [The Who, Fleetwood Mac, Styx]
+    fact: Jovan, a Chicago fragrance maker, got its name on the tickets and a tour poster to sell at its counters; reports of what it paid run from one to four million dollars. The tour was the largest-grossing of 1981, around fifty million in ticket sales. Four years later Mick Jagger played Live Aid without the band, on the Philadelphia stage with Tina Turner.
     era: 1980s
-    source: Open Trivia Database (opentdb.com)
-    license: CC BY-SA 4.0
 
   - id: jan2-006
     category: music-popular

@@ -14,14 +14,14 @@ A default night therefore draws these at the shape they were written for.
 |-----|------|---------------|--------------|----------|
 | Dec1 | `content/packs/dec1.yaml` | 23 | 37 | 4 |
 | Jan1 | `content/packs/jan1.yaml` | 17 | 43 | 4 |
-| Jan2 | `content/packs/jan2.yaml` | 11 | 49 | 4 |
+| Jan2 | `content/packs/jan2.yaml` | 10 | 50 | 4 |
 | Feb1 | `content/packs/feb1.yaml` | 0 | 60 | 4 |
 | Feb2 | `content/packs/feb2.yaml` | 0 | 60 | 4 |
 | Mar1 | `content/packs/mar1.yaml` | 0 | 60 | 4 |
 | Mar2 | `content/packs/mar2.yaml` | 0 | 60 | 4 |
 
-420 questions. 51 keep prompt text from the Open Trivia Database and carry
-`source:` and `license:`; the other 369 were written here. Every `fact` line
+420 questions. 50 keep prompt text from the Open Trivia Database and carry
+`source:` and `license:`; the other 370 were written here. Every `fact` line
 was written here, because the source supplies none.
 
 **Status: not yet reviewed by a person.** Each pack header says so in

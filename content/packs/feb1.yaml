@@ -247,7 +247,7 @@ questions:
   - id: feb1-025
     category: sports
     difficulty: 2
-    prompt: Which quarterback won four Super Bowls for San Francisco in the 1980s?
+    prompt: Which quarterback won four Super Bowls for San Francisco between 1982 and 1990?
     answer: Joe Montana
     distractors: [John Elway, Dan Marino, Phil Simms]
     fact: Four for four, and he was never intercepted in any of them. He had been the 82nd pick of the 1979 draft because scouts thought his arm was too weak.

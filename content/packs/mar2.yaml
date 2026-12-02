@@ -546,8 +546,8 @@ questions:
     difficulty: 3
     prompt: Which cut of beef comes from the animal's diaphragm muscle?
     answer: Skirt steak
-    distractors: [Flank steak, Hanger steak, Flat iron]
-    fact: The hanger is the trap and is the other half of the same diaphragm, which butchers often kept for themselves. Skirt was cheap until fajitas became popular in the 1980s, and then it was not.
+    distractors: [Flank steak, Tri-tip, Flat iron]
+    fact: Skirt was cheap until fajitas became popular in the 1980s, and then it was not. Flank lies beside it but comes off the abdominal wall, and the flat iron is shoulder. The one cut that would also have been right is the hanger, the other half of the same diaphragm, which butchers kept for themselves.
     era: ""
 
   - id: mar2-059
